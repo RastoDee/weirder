@@ -1,0 +1,27 @@
+{
+  "name": "weirder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "weirder. – the universe is weirder than you think",
+  "scripts": {
+    "assets": "capacitor-assets generate --iconBackgroundColor '#6B4BFF' --iconBackgroundColorDark '#6B4BFF' --splashBackgroundColor '#6B4BFF' --splashBackgroundColorDark '#6B4BFF'",
+    "sync": "cap sync",
+    "ios": "cap open ios",
+    "android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capacitor/local-notifications": "^8.3.1",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/status-bar": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.0.0"
+  }
+}

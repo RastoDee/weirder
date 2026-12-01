@@ -1,0 +1,11 @@
+{
+  "appId": "app.weirder",
+  "appName": "weirder.",
+  "webDir": "www",
+  "backgroundColor": "#0A0A0F",
+  "ios": { "contentInset": "never" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#6B4BFF", "showSpinner": false },
+    "LocalNotifications": { "iconColor": "#6B4BFF" }
+  }
+}
