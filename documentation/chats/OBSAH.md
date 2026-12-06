@@ -53,6 +53,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - After days 1–11: Claude reworks days 12–33 alone, "bombastic" pictures, wordings and facts, understandable; then he reviews
   again. (5 Dec)
 - Day 13: cards 4, 5, 8 as in OPONENTURA.md "Kolo 4". (5 Dec)
+- The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
 After `bash src/all.sh`: the fit check for every changed card in sk, en, de; then `python3 tools/t5.py sk en de` (all cards
@@ -60,6 +61,6 @@ open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording 
 
 ## 6. Open
 - Round 4: days 14–33 card by card with him (day 14 card 1 waiting), and day 12 if he wants.
-- Release of the day 13 changes to TestFlight (Obchody) — when he asks, or with the next batch.
+- Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
 - The expert's review PDFs and our own working dumps are on his PC in `_work\` (not in this public repo).
