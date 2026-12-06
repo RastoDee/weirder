@@ -5,3 +5,10 @@ node_modules
 *.jks
 *.keystore
 *.p8
+# build outputs and caches (src/all.sh makes them again)
+__pycache__/
+src/index.html
+src/weirder.html
+src/pub/
+# private working files: on the owner's PC only, never in this public repo
+_work/

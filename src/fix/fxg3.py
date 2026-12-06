@@ -1,0 +1,10 @@
+# Hračka 11. dňa (Bell) zladená s textom: otázky, opačné odpovede, "po smere / proti".
+import importlib.util, os
+_sp = importlib.util.spec_from_file_location('_k', os.path.join(os.path.dirname(__file__), '_k.py')); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
+K = _m.loader('fxg3.py')
+F = [
+(K("Dve častice, každá má tri prepínače."), "Dve častice, každá dostane jednu z troch otázok. Na rovnakú otázku odpovedia vždy opačne. Daj prvej plán: zelená je „po smere“, červená „proti“. Dvojča má plán opačný.", "Two particles, each gets one of three questions. To the same question they always answer opposite. Give the first one a plan: green is “along”, red is “against”. Its twin has the opposite plan.", "Zwei Teilchen, jedes bekommt eine von drei Fragen. Auf dieselbe Frage antworten sie immer entgegengesetzt. Gib dem ersten einen Plan: Grün ist „mit“, Rot „gegen“. Sein Zwilling hat den umgekehrten."),
+(K("Ako často bliknú rovnako pri rôznych prepínačoch"), "Ako často odpovedia opačne pri rôznych otázkach", "How often they answer opposite to different questions", "Wie oft sie bei verschiedenen Fragen entgegengesetzt antworten"),
+(K("Všetko jednou farbou: zhoda 100 %."), "Všetko jednou farbou: opačne zakaždým, 100 %. Skutočné častice dávajú 25 %. Skús farby zmiešať.", "All one colour: opposite every time, 100 %. Real particles give 25 %. Try mixing the colours.", "Alles eine Farbe: jedes Mal entgegengesetzt, 100 %. Echte Teilchen geben 25 %. Misch die Farben."),
+(K("Nižšie než 33 % sa žiadnym plánom nedostaneš."), "Nižšie než 33 % sa žiadnym plánom nedostaneš. Skutočné častice dávajú 25 %. Aj s rovnakými otázkami je to 500 a 450 z 900, ako v texte. Hotový plán teda nemajú.", "No plan gets you below 33 %. Real particles give 25 %. Counting the same questions too, that is 500 and 450 out of 900, as in the text. So they carry no ready plan.", "Unter 33 % kommst du mit keinem Plan. Echte Teilchen geben 25 %. Mit den gleichen Fragen sind das 500 und 450 von 900, wie im Text. Einen fertigen Plan haben sie also nicht."),
+]

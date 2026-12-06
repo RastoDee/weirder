@@ -1,0 +1,55 @@
+# Appka — handover (6 Dec 2026)
+
+## 1. What this chat owns
+What the app does: the 33-day journey's flow, the toys (card 7 of every day), the checks' mechanics, the Ihrisko dňa (play
+space after a finished day), the task generator and what comes after day 33, the opening screens and the map, settings,
+language switch, the test mode and reset, reminders, sharing, vibration.
+
+Not this chat's: the wording (Obsah), the pictures (Kresby), store builds (Obchody). New toy or screen → it builds the
+mechanics, Obsah writes the texts, Kresby draws.
+
+## 2. State today
+- 33 days × 11 cards in SK/EN/DE, a toy per day, Ihrisko dňa phase 1, daily tasks, the hidden test switch. In TestFlight.
+- The app is the single page `www/index.html` in a Capacitor shell (`android/`, `ios/`): language from the phone, switch at the
+  bottom of the home screen, fonts bundled (works offline), progress also stored natively (Preferences).
+
+## 3. How it works
+- `bash src/all.sh` builds everything. `src/build.py` puts `src/index.base.html` together with `src/widgets.js` (toys),
+  `src/art.js`, `src/days.js` and `src/gen.build.js`; later steps patch the page (`deep_patch.py` deep cards, `ihrisko.py`
+  Ihrisko, `v8.py` toy overrides), then the translation build and the store build.
+- A day's cards: 1 opening, 2 tip (no right answer), 3 "Toto ti vyrazí dych", 4–5 "Prečo je to tak", 6 "Ako to vieme",
+  7 toy, 8 "Kde to stretneš", 9 check (one right answer + a reply to each option), 10 the day's star, 11 "Zajtra".
+- **Toys:** `src/widgets.js`, one section per day (`// 12` …), objects `W.<name>` with `html` and actions. Overridden in
+  `src/v8.py`: `W.box` (day 4, things sent through the slits up to a cat), `W.blur` (day 8, the shrinking box and speeds in
+  km/s), `W.pair` (day 10, two magnets), `W.bell` (day 11, devices with buttons), the qubit toy (day 22, drawn as a magnet)
+  and `W.tele` (day 23, the qubit as a magnet instead of a cat).
+- **Ihrisko dňa:** `src/ihrisko.py` — phase 1: a toy with a goal, retell the day, repetition from older stops. The day's goals
+  are in it (e.g. day 22 "Natoč qubit presne na 1 a over to 20 meraniami").
+- **Task generator:** `src/gen.js` → `src/gen.build.js` (built in) — `genBoard` makes the daily board from banks of tasks of the
+  days already seen (`seen(day)`), seeded so a day's board is stable.
+- **Test mode:** a hidden switch "Všetky dni sú otvorené · zamknúť späť" (`S.all`); in the web preview also `#vsetko`.
+- Mechanics checks: `LG=sk python3 tools/t3w.py` (all toys), `LG=sk python3 tools/t4w.py` (daily tasks),
+  `python3 tools/t6.py sk en de` (Ihrisko). All must end with `errors [] 0`.
+
+## 4. Decisions (his, newest last)
+- Not a web app: iOS and Android only; free; SK, EN, DE. (30 Nov)
+- The journey must go on after day 33: the app generates varied tasks itself and combines them by difficulty (easiest to
+  hardest, hardest to easiest…). He called it probably the most important thing. (30 Nov)
+- A day must hold enough to understand (deep format, 11 cards), not five cards in 30 seconds. (1 Dec)
+- For his testing: a version with all days open, and a reset to start from the first launch. (1 Dec)
+- The opening screen shows clearly why the app is called weirder.: "Vesmír je zvláštnejší, než si myslíš". (1 Dec)
+- Ihrisko dňa after every finished day, approved sketch: https://claude.ai/artifact/KH7xhxF7JYNrha3hpFcHAc — phase 1 built
+  (toy with a goal, retell, repetition); phase 2 (true/myth, "čo je za tým") needs new reviewed statements first. (2 Dec)
+- Toys use the same words and pictures as the cards (day 4 "obrie čiastočky", day 7 floors and rooms, day 8 box and km/s,
+  days 10–11 magnets). (2–4 Dec)
+
+## 5. How to test
+`bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
+the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
+areas around the notch, sharing) — those need his iPhone.
+
+## 6. Open
+- Check with him how far the current generator covers "after day 33" (difficulty ordering, variety) before building more.
+- Ihrisko phase 2.
+- Day 19 toy draws arrows, the cards now draw magnets (with Kresby).
+- Never verified on a real phone: sharing, vibration, the reminder, safe areas (from the repo README).

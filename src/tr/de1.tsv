@@ -1,0 +1,520 @@
+0	Karte der Verbindungen
+1	Warum leuchtet dein Display?
+2	Photon
+3	Tag 1
+4	Du schaust gerade auf Quantenphysik
+5	Das Display, auf das du schaust, würde ohne sie nicht leuchten. Komm und sieh dir an, woraus dieses Licht besteht.
+6	Deine Katze
+7	Das haut dich um
+8	Licht ist nicht durchgehend. Es kommt in Stücken.
+9	Die Stücke heißen Photonen. Aus dem Display fliegen dir jede Sekunde etwa tausendmal mehr Photonen in die Augen, als es Menschen auf der Erde gibt. Deshalb siehst du sie nie einzeln.
+10	Licht aus Punkten
+11	Probier es selbst
+12	Dimm das Licht ganz herunter
+13	Verbindung
+14	Der erste Stern auf deiner Karte
+15	Das Photon. Alles, was noch kommt, hängt daran: die Sonne, Farben, die Katze in der Kiste und Schwarze Löcher.
+16	Morgen
+17	Warum verbrennt dich die Sonne in den Bergen, obwohl du frierst?
+18	Und warum dir am Lagerfeuer heiß ist, es deine Haut aber nie verbrennt.
+19	Warum verbrennt dich die Sonne, obwohl du frierst?
+20	Tag 2
+21	Am Feuer ist dir heiß und du bekommst keinen Sonnenbrand. Auf Skiern frierst du und bekommst einen.
+22	Ein Feuer gibt genug Licht ab. Wo liegt also der Unterschied?
+23	Katze mit Brille
+24	Es geht nicht darum, wie viel Licht da ist. Es geht darum, wie stark jedes Photon ist.
+25	Farbe ist die Stärke eines Photons. Rot ist schwach, Blau stärker, Ultraviolett am stärksten. Eine Million schwache schaffen nicht, was ein starkes schafft. Verbrennen kann dich nur eines, das allein genug Kraft hat.
+26	Photonen vom schwachen Rot bis zum starken Violett
+27	Versuch, ein Elektron aus Metall zu schlagen
+28	Der zweite Stern
+29	Dafür bekam Einstein den Nobelpreis. Nicht für die Relativität. Er erklärte es, indem er die Lichtstücke von gestern ernst nahm.
+30	Kann man an zwei Orten gleichzeitig sein?
+31	{m} probiert es zuerst.
+32	Zwei Wege gleichzeitig
+33	Tag 3
+34	Ein Ball geht durch das linke Loch oder durch das rechte. Ein Elektron nicht.
+35	Das ist das Experiment, von dem Physiker sagen, dass die ganze Quantenphysik darin steckt.
+36	Katze an zwei Orten gleichzeitig
+37	Solange nichts prüft, wo es langfliegt, hat es keinen einzelnen Weg
+38	Es geht durch beide Löcher gleichzeitig, wie eine Welle. Es landet aber immer an einer Stelle, wie ein Kügelchen. Echte Katzen machen das nicht. Elektronen schon.
+39	Ein Elektron fliegt durch beide Spalte und an der Wand entstehen Streifen
+40	Schieß Elektronen einzeln ab
+41	Der dritte Stern und das erste Dreieck
+42	Mit den Photonen vom ersten Tag geht es genauso. Deshalb ist Licht Welle und Teilchen zugleich. Materie auch.
+43	Die Katze in der Kiste. Die berühmteste Katze der Physik hat es nie gegeben.
+44	Hier endet die Vorschau. Die ganze Reise hat 33 Tage.
+45	Licht, das beim Dimmen in Punkte zerfällt
+46	Noch sieht es aus wie normales Licht. Zieh nach links.
+47	Es fängt an zu rauschen. Das ist kein Displayfehler, das sind einzelne Treffer.
+48	Licht wird nicht gleichmäßig schwächer. Es tropft. Jeder Punkt ist ein Photon und niemand kann vorher wissen, wo es landet.
+49	rot
+50	orange
+51	blau
+52	ultraviolett
+53	Licht trifft auf Metall
+54	herausgeschlagene
+55	Elektronen
+56	Dreimal so viel Licht
+57	Gib dreimal so viel Licht dazu
+58	Immer noch nichts. Schwache Photonen können beliebig viele sein, ihre Stärke addiert sich nicht.
+59	Nichts.
+60	Ein rotes
+61	Ein oranges
+62	Photon ist dafür zu schwach. Gib mehr Licht dazu.
+63	Ultraviolette Photonen schlagen sie heraus und geben ihnen noch Tempo mit. Genau die verbrennen dich.
+64	Ein blaues Photon hat schon genug Kraft. Mehr Licht heißt mehr Elektronen, nicht schnellere.
+65	Die Wand, auf die Elektronen treffen
+66	an der Wand
+67	Schieß 40 ab
+68	Du beobachtest, wo sie langfliegen
+69	Beobachte, wo sie langfliegen
+70	Jedes Elektron hinterlässt einen Punkt an der Wand. Schau, was sie zusammen zeichnen.
+71	Jetzt weißt du, durch welches Loch jedes ging. Schieß weiter.
+72	Zwei Bänder. Sobald du prüfst, wo sie langfliegen, verschwinden die Streifen. Ein Gerät reicht, es braucht keinen Menschen.
+73	Bisher zufällige Punkte. Schieß weiter.
+74	Streifen. Die Punkte landen einzeln und zeichnen zusammen trotzdem eine Welle. Schalte jetzt das Beobachten ein.
+75	Kiste mit Katze
+76	Öffnungen
+77	lebendig
+78	· tot
+79	Zumachen und wieder öffnen
+80	Öffne die Kiste
+81	Tippe. Das Ergebnis einer einzelnen Öffnung lässt sich vorher nicht wissen.
+82	Lebendig.
+83	Tot.
+84	Öffne weiter, mindestens zehnmal.
+85	Einzeln ist es reiner Zufall. Zusammen nähert es sich halb und halb. Die Quantenphysik sagt nicht, was herauskommt. Sie sagt genau, wie oft.
+86	rot
+87	türkis
+88	blauviolett
+89	Die Stufen des Elektrons im Wasserstoff und seine Linien
+90	Lass das Elektron fallen
+91	Wähle, von welcher Stufe es auf die zweite fällt. Achte auf die Farbe des Photons.
+92	Der Sprung
+93	ergibt immer genau die Farbe
+94	– nie eine andere. Probier die anderen.
+95	Die drei Linien unten sind der Strichcode von Wasserstoff. An solchen Codes erkennen wir, woraus Sterne bestehen, obwohl wir nie dort waren.
+96	Stellen, an denen das Elektron gefunden wurde
+97	Blicke
+98	Einmal hinsehen
+99	200× hinsehen
+100	Jedes Mal, wenn du hinsiehst, findest du das Elektron an einer Stelle. Wo, lässt sich vorher nicht wissen.
+101	Bisher sieht es zufällig aus. Sieh oft hin.
+102	Das ist ein Atom: keine Bahn, sondern eine Wolke aus Chancen. Wo sie dicht ist, findest du das Elektron oft. Weit weg vom Kern fast nie.
+103	Wasserstoff
+104	Helium
+105	Lithium
+106	Beryllium
+107	Bor
+108	Kohlenstoff
+109	Stickstoff
+110	Sauerstoff
+111	Fluor
+112	Neon
+113	Natrium
+114	Magnesium
+115	Aluminium
+116	Silizium
+117	Phosphor
+118	Schwefel
+119	Chlor
+120	Argon
+121	Atom mit
+122	Elektronen
+123	Von vorn
+124	Elektron hinzufügen
+125	Voll
+126	Die Stufe ist voll. So ein Atom braucht nichts und verbindet sich mit niemandem. Es ist ein Edelgas.
+127	Das nächste passte nicht mehr hinein und musste eine Stufe höher. Dort ist es allein und löst sich leicht. Deshalb reagiert dieses Metall heftig.
+128	Auf jeder Stufe ist nur Platz für eine bestimmte Anzahl. Zwei gleiche Elektronen können nicht am selben Platz sein. Mit jedem Elektron kommt auch ein Proton im Kern dazu.
+129	Wie genau du wissen willst, wo es ist
+130	WO ES IST
+131	WIE SCHNELL ES FLIEGT
+132	Den Ort kennst du fast genau. Das Tempo ist zerflossen, es kann fast beliebig sein.
+133	Das Tempo kennst du fast genau. Dafür kann das Elektron fast überall sein.
+134	Beides gleichzeitig scharf gibt es nie. Das liegt nicht an einem schwachen Gerät. Das Elektron hat beide Eigenschaften nicht gleichzeitig genau.
+135	hinter der Wand
+136	Hundert Teilchen vor einer Wand
+137	Wanddicke · Chancen sind nur zur Veranschaulichung
+138	dünn
+139	mittel
+140	dick
+141	Wirf 100 Teilchen
+142	Keines hat genug Energie, um über die Wand zu kommen. Wirf sie trotzdem.
+143	Diesmal keines. Die Chance ist klein, aber nie null. Wirf noch mal.
+144	Die grünen sind hinter der Wand gelandet, obwohl ihre Energie dafür nicht reichte. Je dicker die Wand, desto steiler fällt die Chance. In der Sonne kommt so ein Kern von unzähligen durch, und das reicht.
+145	wach
+146	schläft
+147	Zwei verschränkte Katzen
+148	Blicke,
+149	jedes Mal umgekehrt
+150	Sieh deine an
+151	Deine ist links, die andere ist am anderen Ende der Welt. Sieh ein paarmal hin.
+152	Ob deine schläft, ist reiner Zufall. Weder du noch sonst jemand steuert das. Und trotzdem ist die andere immer umgekehrt, egal wie weit weg sie ist.
+153	Dein Plan
+154	Natur
+155	Zwei Teilchen, jedes hat drei Schalter. Beim gleichen Schalter blinken sie immer gleich. Gib ihnen vorab einen Plan: in welcher Farbe sie bei welchem Schalter blinken.
+156	grün
+157	Wie oft sie bei verschiedenen Schaltern gleich blinken
+158	Alles in einer Farbe: 100 % Übereinstimmung. Echte Teilchen liefern 25 %. Misch die Farben.
+159	Unter 33 % kommst du mit keinem Plan. Echte Teilchen liefern 25 %. Einen vorab vereinbarten Plan haben sie also nicht.
+160	Du
+161	1,7 Meter
+162	Zelle
+163	ein hundertstel Millimeter
+164	Wassermolekül
+165	drei zehnmillionstel Millimeter
+166	Atom
+167	ein zehnmillionstel Millimeter
+168	Kern
+169	hunderttausendmal kleiner als das Atom
+170	Protonen
+171	Neutronen
+172	Proton
+173	drei Quarks
+174	Näher ran
+175	Schritt
+176	von 6. Jeder Zoom ist ein Sprung um mehrere Nullen.
+177	Tiefer ist bisher niemand gekommen. Up-Quarks, Down-Quarks und das Elektron: Aus diesen dreien besteht alles, was je jemand berührt hat.
+178	Ein Apfel fällt vom Baum
+179	Gravitation. Sie zieht alles zu allem.
+180	Ein Magnet hält am Kühlschrank
+181	Die elektromagnetische Kraft. Ein kleiner Magnet schlägt damit die ganze Erde.
+182	Deine Hand geht nicht durch den Tisch
+183	Elektromagnetisch. Die Elektronen von Hand und Tisch stoßen sich ab.
+184	Ein Atomkern hält zusammen
+185	Die starke Kraft. Sie klebt Protonen zusammen, die sonst auseinanderfliegen würden.
+186	In der Sonne wird ein Proton zum Neutron
+187	Die schwache Kraft. Die einzige, die eine Teilchenart in eine andere verwandelt.
+188	Gravitation
+189	elektromagnetisch
+190	stark
+191	schwach
+192	FERTIG
+193	von
+194	richtig
+195	Welche Kraft macht das?
+196	Noch mal
+197	Vier Kräfte, mehr kennen wir nicht. Alles, was je passiert ist, hat eine von ihnen erledigt.
+198	Ja.
+199	Nein.
+200	Ein Feld, das beim Antippen Wellen schlägt
+201	Teilchen
+202	Tippe auf das dunkle Feld. Jedes Zittern ist ein Teilchen. Alle sind gleich, weil es nur ein Feld gibt.
+203	Elektron
+204	Positron
+205	Elektron und Positron
+206	Blitze
+207	Lass sie zusammentreffen
+208	Gleich schwer, mit entgegengesetzter Ladung. Was passiert, wenn sie sich treffen?
+209	Beide sind weg. Übrig sind zwei Photonen, die in entgegengesetzte Richtungen davonfliegen. Genau solche Paare fängt ein PET-Gerät im Krankenhaus auf und baut daraus ein Bild des Körpers.
+210	Abstand der Platten
+211	Kraft, die sie
+212	zusammendrückt
+213	Auch völlige Leere ist voll zitternder Felder. Zwischen die Platten passen fast alle Wellen, innen und außen ist es ausgeglichen.
+214	Lange Wellen passen nicht mehr zwischen die Platten. Außen gibt es mehr davon als innen und das drückt die Platten zusammen.
+215	Innen fast nichts, außen alles. Die Leere drückt die Platten zusammen. Im Labor wurde das wirklich gemessen.
+216	Eingang
+217	Ausgang
+218	Gate
+219	Strom fließt = 1
+220	kein Strom = 0
+221	Transistor
+222	Schaltungen
+223	Gate ausschalten
+224	Gate einschalten
+225	Das Silizium zwischen Eingang und Ausgang leitet nicht. Eine Spannung am Gate öffnet darin einen Weg.
+226	Schaltungen. Der Chip in deinem Handy hat Milliarden solcher Schalter und jeder schaltet milliardenfach pro Sekunde. Aus diesen Nullen und Einsen besteht diese App.
+227	Laser: Atome zwischen zwei Spiegeln
+228	gleiche
+229	Photonen
+230	Lade die Atome mit Energie
+231	Lass ein Photon los
+232	Noch ein Durchlauf zwischen den Spiegeln
+233	Von vorn
+234	Die Atome sind auf der untersten Stufe. Erst brauchen sie Energie.
+235	Geladen. Jedes Atom ist bereit, ein Photon abzugeben, es braucht nur einen Schubs.
+236	Ein Photon, das an einem geladenen Atom vorbeifliegt, zieht eine exakte Kopie von sich heraus. Aus
+237	werden
+238	Eine Lawine gleicher Photonen, alle in dieselbe Richtung und im selben Takt. Deshalb reicht ein Laserstrahl bis zum Mond.
+239	Wasserstoffkerne als kleine Magnete
+240	Schalte den großen Magneten ein
+241	Sende einen Radiopuls
+242	Die Wasserstoffkerne im Wasser deines Körpers sind kleine Magnete. Normalerweise zeigen sie irgendwohin.
+243	In einem starken Magneten drehen sich ein paar mehr in Feldrichtung. Jetzt muss man sie in Bewegung bringen.
+244	Der Puls hat sie gekippt und jetzt kreiseln sie. Dabei senden sie ein schwaches Signal, die rosa Welle unten. Daran, wie schnell es abklingt, erkennt das Gerät die Art des Gewebes.
+245	Temperatur
+246	Magnet
+247	Keramik
+248	Widerstand: normal
+249	Unter −181 °C verbinden sich die Elektronen zu Paaren und fließen ganz ohne Widerstand. Das Magnetfeld dringt nicht in die Keramik ein und der Magnet schwebt. Kein Trick.
+250	Gewöhnliche Keramik. Der Magnet liegt einfach darauf. Kühl weiter.
+251	Immer noch nichts. Die Veränderung kommt nicht allmählich, sie kommt auf einen Schlag.
+252	Wasser
+253	Alkohol
+254	Nagellackentferner
+255	wähle eine Flasche
+256	Flasche
+257	Lichtsignaturen von drei Stoffen
+258	Leuchte auf eine Flasche
+259	Was ist drin?
+260	Oben sind die bekannten Signaturen. Unten siehst du die Signatur der unbekannten Flasche. Die Muster sind nur zur Veranschaulichung, das Prinzip ist echt.
+261	Alle drei. Keine musste geöffnet werden. So werden Flüssigkeiten am Flughafen geprüft und Medikamente bei der Herstellung.
+262	Passt. Jedes Molekül schwingt in eigenen Tönen und das Licht verrät sie.
+263	Passt nicht. Vergleiche die Lage der Linien mit den Signaturen oben.
+264	Dreh das Qubit
+265	Ein Bit ist entweder 0 oder 1. Ein Qubit kann irgendwohin dazwischen zeigen. Beim Messen kommt trotzdem nur 0 oder 1 heraus.
+266	Gemessen: 0 kam
+267	×, 1 kam
+268	×. Die Richtung des Pfeils bestimmt die Chancen, nicht das Ergebnis. Ein Quantencomputer dreht die Pfeile so, dass falsche Antworten selten herauskommen.
+269	Der Pfeil steht anders, die Chancen haben sich geändert. Miss noch mal.
+270	Ein Qubit als Pfeil in einer Kugel
+271	Chance auf
+272	eine 0
+273	Alice hat eine Katze in einem exakten Quantenzustand. Sie will ihn zu Bob bringen.
+274	Zuerst teilen sie sich ein verschränktes Paar. Eine Hälfte bleibt bei Alice, die andere bei Bob.
+275	Alice misst die Katze zusammen mit ihrer Hälfte des Paars. Der ursprüngliche Zustand geht dabei verloren.
+276	Das Messergebnis sind zwei gewöhnliche Bits. Sie schickt sie Bob per Nachricht. Die ist höchstens so schnell wie das Licht.
+277	Bob passt seine Hälfte danach an. Er hat jetzt genau den Zustand, den Alice hatte. Keine Materie ist gereist und es entstand keine Kopie.
+278	ALICE
+279	BOB
+280	Teleportation eines Zustands von Alice zu Bob
+281	Schritt
+282	Nächster Schritt
+283	Auf dem Tisch
+284	Das ist deine Referenzuhr. Alles andere vergleichst du mit ihr.
+285	Dein Kopf
+286	billionstel Sekunden pro Tag. Dein Kopf ist weiter von der Erde weg als deine Füße, seine Zeit läuft einen Hauch schneller. Messbar ist das schon bei ein paar Zentimetern Höhenunterschied.
+287	milliardstel Sekunden pro Tag. Je höher, desto schwächer die Gravitation und desto schneller die Zeit.
+288	GPS-Satellit
+289	millionstel Sekunden pro Tag. Die Höhe macht ihn um 45 schneller, das Flugtempo um 7 langsamer. Ohne diese Korrektur läge deine Navigation täglich um Kilometer daneben.
+290	Tisch
+291	Zwei Uhren
+292	Unterschied
+293	Wie nah du zielst
+294	Horizont-
+295	radien
+296	Das Licht hat die Grenze überschritten und kommt nie zurück. Nicht, weil es etwas festhält. Alle Wege von dort führen nach innen.
+297	Knapp. Das Licht hat das Schwarze Loch fast umrundet und ist erst dann entkommen. Ein Stück näher und es ist weg.
+298	Die Bahn des Lichts wurde gekrümmt, aber es ist entkommen. Geh näher ran.
+299	wie die Sonne
+300	Jahre
+301	Das Universum ist bisher etwa 10
+302	Jahre alt. Ein großes Schwarzes Loch ist kälter als das leere All ringsum, im Moment wächst es also eher.
+303	wie ein Berg
+304	3 Milliarden Jahre
+305	Ein Schwarzes Loch mit der Masse von hundert Millionen Tonnen wäre kleiner als ein Atom. Und es würde immer stärker strahlen.
+306	wie ein Auto
+307	Sekundenbruchteil
+308	Weniger als eine millionstel Sekunde. Je kleiner es ist, desto heißer wird es und desto schneller verschwindet es. Der letzte Moment ist ein Blitz.
+309	Ein Schwarzes Loch, aus dem Strahlung entweicht
+310	bis es
+311	verdampft
+312	Masse des Schwarzen Lochs
+313	Wasserstoff
+314	Er entstand kurz nach dem Urknall. Er steckt in jedem Wassermolekül in dir.
+315	Helium
+316	Ein Stern verschmilzt Wasserstoff zu Helium. Daher hat er die Energie zum Leuchten.
+317	Kohlenstoff
+318	Drei Heliumkerne ergeben Kohlenstoff. Er ist die Grundlage von allem, was lebt.
+319	Sauerstoff
+320	Kohlenstoff und Helium ergeben Sauerstoff. Du atmest ihn gerade.
+321	Eisen
+322	Hier bleibt der Stern stehen. Aus Eisen gewinnt er keine Energie mehr und stürzt zusammen. Eisen hast du im Blut.
+323	Gold
+324	Es entsteht erst bei Explosionen und Zusammenstößen toter Sterne. Deshalb gibt es so wenig davon.
+325	Lass den Stern explodieren
+326	Zum schwereren Element verschmelzen
+327	13,8 Milliarden Jahre
+328	Heute. Galaxien sind weit auseinander und entfernen sich voneinander.
+329	9 Milliarden Jahre
+330	Sonne und Erde entstehen. Das Universum ist kleiner und dichter.
+331	1 Milliarde Jahre
+332	Die ersten Galaxien. Alles ist viel enger zusammengedrängt.
+333	200 Millionen Jahre
+334	Die ersten Sterne gehen an. Davor war es dunkel.
+335	380.000 Jahre
+336	Weiter zurück sieht man nicht. Das Universum war ein glühender, undurchsichtiger Nebel. Sein Licht erreicht uns bis heute aus allen Richtungen als schwache Mikrowellen.
+337	Dreh die Zeit zurück
+338	Alter des
+339	Universums
+340	Füge unsichtbare Materie hinzu
+341	am Rand gemessen: 220 km/s
+342	km/s laut
+343	deiner Galaxie
+344	Nur mit den Sternen und dem Gas, die man sieht, wäre der Rand der Galaxie langsam. In Wirklichkeit ist er viel schneller und die Galaxie fliegt trotzdem nicht auseinander.
+345	Passt. Es braucht etwa fünfmal mehr Materie, als wir sehen. Sie leuchtet nicht, man kann sie nicht anfassen und niemand weiß, woraus sie besteht. Die Zahlen sind nur zur Veranschaulichung.
+346	Immer noch zu wenig. Gib mehr dazu.
+347	Das ist schon zu viel, die Galaxie wäre schneller, als wir messen.
+348	Fünf Kräfte, wie man sie vor zweihundert Jahren kannte.
+349	Elektrizität und Magnetismus sind eine Kraft. 1865 vereint, bestätigt.
+350	Die schwache Kraft kam dazu. In den 1960ern vorgeschlagen, 1983 am CERN bestätigt.
+351	Mit der starken Kraft geht es vielleicht auch. Das ist eine Hypothese, der Beweis fehlt.
+352	Die Gravitation wehrt sich. Niemand weiß bisher, wie man sie mit den anderen vereint.
+353	Elektrizität
+354	Magnetismus
+355	schwache Kraft
+356	starke Kraft
+357	bestätigt
+358	Hypothese
+359	niemand weiß es
+360	Kräfte und ihre Vereinigung
+361	Nächste vereinen
+362	Eine schwingende Saite
+363	Ton der Saite
+364	Dieselbe Saite, ein anderer Ton. In der Stringtheorie wäre jeder Ton ein anderes Teilchen und einer davon würde die Gravitation tragen. Strings wären so klein, dass heute kein Experiment sie prüfen kann.
+365	Baum der Weltzweige
+366	Zweige
+367	der Welt
+368	Öffne noch eine Kiste
+369	Nach dieser Deutung ist die Katze nicht lebendig oder tot. Die Welt teilt sich: In einem Zweig findest du sie lebendig, im anderen tot.
+370	Jede Öffnung verdoppelt die Zahl der Zweige. In jedem gibt es eine Version von dir mit einem anderen Ergebnis.
+371	Nach
+372	Kisten. Und Messungen gibt es im Universum unzählige. Die Zweige sehen einander nicht, deshalb kann das bisher niemand prüfen.
+373	Kopenhagener
+374	Die Theorie schweigt dazu. Sie berechnet nur, was du misst.
+375	Wir wissen nicht, was genau eine Messung ist.
+376	Viele Welten
+377	Alle Ergebnisse treten ein, jedes in seinem Zweig.
+378	Unzählige Zweige der Welt.
+379	Bohmsche
+380	Das Teilchen hatte die ganze Zeit einen Ort, wir kannten ihn nur nicht.
+381	Einflüsse, die sofort über die Ferne wirken.
+382	Kollaps
+383	Die Wellenfunktion bricht wirklich von selbst zusammen.
+384	Ein neuer physikalischer Vorgang, den bisher niemand bestätigt hat.
+385	Wähle eine Deutung
+386	WAS BEI EINER MESSUNG PASSIERT
+387	WAS ES DICH KOSTET
+388	Die ersten drei liefern für jedes Experiment dieselben Zahlen, durch Messen kannst du sie nicht unterscheiden. Die vierte sagt winzige Abweichungen voraus. Man sucht sie, gefunden wurden sie bisher nicht.
+389	Die Gleichungen der Quantenphysik funktionieren. Der Streit geht darum, was sie über die Welt sagen. Jede Deutung erklärt etwas und bezahlt dafür mit etwas.
+390	eine Lücke, die sich nie schließt
+391	Zwei Finger, zwischen denen eine Lücke bleibt
+392	Ein Kern in der Sonne geht durch eine Barriere
+393	es gibt keinen Geheimplan
+394	Ein durchgestrichenes Blatt mit einem Plan
+395	Up-Quark, Down-Quark und Elektron ergeben zusammen dich
+396	eine leere Kiste zittert trotzdem
+397	Eine leere Kiste voller Zittern
+398	jedes Kästchen ist ein Schalter
+399	Ein Chip voller Schalter
+400	Aus einem Photon werden zwei und daraus vier
+401	Ein Magnet schwebt über einem Supraleiter
+402	dein Handy
+403	Ein GPS-Satellit über der Erde, seine Uhr geht schneller
+404	Von einem Stern fliegt Staub, aus dem du bestehst
+405	ein Foto des Universums im Alter von 380.000 Jahren
+406	Karte des ältesten Lichts im Universum
+407	5 % kennen wir
+408	Dunkle Materie und Dunkle Energie
+409	Kuchen des Universums: 5 Prozent normale Materie, 27 Dunkle Materie, 68 Dunkle Energie
+410	Quanten
+411	Quanten und Gravitation passen nicht zusammen
+412	Katze mit Krone
+413	Katze mit geschlossenen Augen
+414	Ist die Katze in der Kiste lebendig oder tot?
+415	Überlagerung
+416	Nur ein Gedankenexperiment
+417	Eine Katze in einer geschlossenen Kiste. Ist sie lebendig oder tot?
+418	Die Quantenphysik antwortet: Solange du die Kiste nicht öffnest, beides zugleich. Meinen die das ernst?
+419	Die berühmteste Katze der Physik hat es nie gegeben
+420	Schrödinger hat sie sich 1935 ausgedacht, um zu zeigen, wie absurd ihm das Ganze vorkam. Eine echte Katze würden Luft und Wärme verraten, bevor du blinzelst. Große Dinge verlieren das Beides-zugleich fast sofort.
+421	Eine Katze, lebendig und tot zugleich
+422	Öffne die Kiste immer wieder
+423	Gestern war das Elektron auf zwei Wegen gleichzeitig. Das hier ist dasselbe, nur bis ins Absurde getrieben. Ein Zustand aus mehreren Möglichkeiten heißt Überlagerung oder Superposition.
+424	Und warum jedes Element in einer anderen Farbe leuchtet.
+425	Warum leuchtet eine Neonröhre rot und nicht in Regenbogenfarben?
+426	Energiestufen
+427	Eine Glühbirne leuchtet in allen Farben. Eine Neonröhre nur in einer.
+428	Feuerwerk auch: Strontium ist rot, Kupfer blaugrün. Warum sucht sich jeder Stoff seine Farbe aus?
+429	Ein Elektron im Atom kann nur auf bestimmten Stufen sein
+430	Dazwischen gibt es nichts. Fällt es tiefer, gibt es ein Photon mit genau einer Farbe ab. Jedes Element hat seine Stufen woanders und leuchtet deshalb in eigenen Farben.
+431	Ein Elektron fällt zwischen Stufen und gibt ein Photon ab
+432	Erzeuge den Strichcode von Wasserstoff
+433	Am zweiten Tag kam heraus, dass Farbe die Stärke eines Photons ist. Die Höhe des Sprungs zwischen den Stufen bestimmt die Stärke und damit die Farbe. Deshalb sind es scharfe Linien und kein Regenbogen.
+434	Vergiss das Schulbild mit Kügelchen auf Bahnen.
+435	Wie sieht ein Atom wirklich aus?
+436	Wolke
+437	Das Atombild aus der Schule ist falsch
+438	Der Kern als kleine Sonne, Elektronen als Planeten auf Bahnen. Physiker haben dieses Bild vor hundert Jahren aufgegeben.
+439	Ein Elektron hat keine Bahn. Es ist eine Wolke aus Chancen.
+440	Solange du nicht hinsiehst, ist es nicht an einem Ort. Wäre der Kern eine Erbse mitten im Stadion, würde die Elektronenwolke bis zu den Tribünen reichen. Dazwischen nichts.
+441	Ein Atom als Wolke um einen winzigen Kern
+442	Such das Elektron im Wasserstoff
+443	Die Wolke ist die Überlagerung von Tag 4: Das Elektron ist an all diesen Stellen gleichzeitig. Und seine Energie ist eine der Stufen von Tag 5.
+444	Ein Atom ist fast ganz leer. Warum fällst du dann nicht hindurch?
+445	Warum fällst du nicht durch deinen Stuhl?
+446	Keine Zwillinge
+447	Du und dein Stuhl seid fast ganz leer
+448	Atome sind hauptsächlich nichts. Warum geht ihr dann nicht durcheinander hindurch wie zwei Nebelschwaden?
+449	Nichts berührt je wirklich etwas
+450	Zwei gleiche Elektronen können nicht im selben Zustand sein. Die Elektronen deiner Hand und des Stuhls lassen sich deshalb nicht aufeinanderdrücken. Was du als Berührung spürst, ist ihr Widerstand.
+451	Füge einem Atom Elektronen hinzu
+452	Die Wolken von Tag 6 füllen sich Stufe für Stufe und auf jeder ist nur Platz für ein paar Elektronen. Aus dieser einen Regel entsteht die ganze Chemie.
+453	Ende der ersten Woche. Ab jetzt klingt es nach Betrug.
+454	Kann man irgendetwas ganz genau wissen?
+455	Unschärfe
+456	Wo es ist und wie schnell es fliegt
+457	Bei einem Ball findest du beides heraus. Bei einem Elektron nicht, nicht einmal mit einem perfekten Gerät.
+458	Je genauer du den Ort kennst, desto weniger weißt du über das Tempo
+459	Es liegt nicht an ungeschicktem Messen. Das Elektron hat beide Eigenschaften nicht gleichzeitig genau. Die Natur hat eine Unschärfe eingebaut.
+460	Eine verschwommene rennende Katze
+461	Stell eines scharf und beobachte das andere
+462	An Tag 3 verhielt sich das Elektron wie eine Welle. Eine Welle, die an einem genauen Ort sitzt, hat keine klare Wellenlänge und damit kein klares Tempo. Unschärfe ist nur ein anderer Blick auf dasselbe.
+463	Nach der alten Physik dürfte sie nicht leuchten.
+464	Warum leuchtet die Sonne überhaupt?
+465	Tunnel
+466	Die Sonne dürfte nicht leuchten
+467	Als Physiker es vor hundert Jahren ausrechneten, kam heraus, dass sie dafür zu kalt ist.
+468	Kerne in der Sonne stoßen nicht zusammen. Sie tunneln.
+469	Wasserstoffkerne stoßen sich ab und nicht einmal 15 Millionen Grad reichen, um sie zusammenzubringen. Ab und zu taucht aber einer hinter einer Barriere auf, durch die er nicht hätte kommen dürfen. Jeder Sonnenstrahl hat so angefangen.
+470	Wirf Teilchen gegen eine Wand, durch die es nicht geht
+471	Die Unschärfe von gestern in der Praxis. Ein Teilchen hat keinen genauen Ort, seine Welle reicht auch hinter die Wand. Deshalb gibt es eine kleine Chance, es dort zu finden.
+472	Einstein nannte es spukhafte Fernwirkung.
+473	Können zwei Dinge an entgegengesetzten Enden der Welt voneinander wissen?
+474	Verschränkung
+475	Zwei Teilchen, ein Schicksal
+476	Du erzeugst sie zusammen und bringst sie an entgegengesetzte Enden der Welt. Du misst eines und das Ergebnis des anderen passt dazu.
+477	Sie haben nicht jedes seinen eigenen Zustand. Sie haben einen gemeinsamen.
+478	Das heißt Verschränkung. Einstein gefiel das nicht und er nannte es spukhafte Fernwirkung. Experimente haben gezeigt, dass die Natur es wirklich so macht.
+479	Sieh deine Katze an
+480	Es ist die Überlagerung von Tag 4, nur für zwei Dinge zugleich. Solange du nicht hinsiehst, ist nicht entschieden, welche schläft. Entschieden ist nur, dass sie sich unterscheiden.
+481	Und ist das Ganze nicht bloß ein Trick mit Handschuhen?
+482	Kann man so eine Nachricht schneller als das Licht schicken?
+483	Bell-Test
+484	Vielleicht haben sie sich nur vorher abgesprochen
+485	Du legst ein Paar Handschuhe in zwei Kisten. Du öffnest eine, findest den linken und weißt sofort, dass in der anderen der rechte ist. Kein Rätsel. Ist das nicht dasselbe?
+486	Eine Absprache lässt sich per Experiment ausschließen
+487	John Bell erfand 1964 einen Test, bei dem jeder vorab vereinbarte Plan eine Grenze hat. Echte Teilchen überschreiten sie. Für diese Experimente gab es 2022 den Nobelpreis. Eine Nachricht schickst du so trotzdem nicht: Jeder der beiden sieht bei sich nur Zufall.
+488	Denk dir einen Geheimplan für die Teilchen aus
+489	Die Katzen von gestern sind also keine Handschuhe. Solange du nicht hinsiehst, gibt es das Ergebnis wirklich nicht. Und trotzdem passen sie zusammen.
+490	Wir steigen in dich hinab. Bis ganz nach unten.
+491	Woraus bestehst du eigentlich?
+492	Baukasten
+493	Zerleg dich in Einzelteile
+494	Haut, Zellen, Moleküle, Atome. Und dann? Wo hört es auf?
+495	Dein ganzer Körper besteht aus drei Arten von Teilchen
+496	Up-Quark, Down-Quark und Elektron. Aus Quarks bestehen die Protonen und Neutronen in den Kernen, die Elektronen sind drum herum. Andere Teilchen gibt es, aber nicht in dir.
+497	Zoom rein, so weit es geht
+498	Das Atom von Tag 6 hat in der Mitte einen Kern. Heute sind wir hineingegangen. Unter den Quarks hat bisher niemand etwas gefunden.
+499	Ein kleiner Magnet gegen einen ganzen Planeten.
+500	Warum gewinnt ein Kühlschrankmagnet gegen die ganze Erde?
+501	Vier Kräfte
+502	Der Magnet hält. Die ganze Erde zieht ihn nach unten und verliert.
+503	Ein Stück Metall, so groß wie eine Münze, gegen einen Planeten. Da stimmt etwas nicht.
+504	Die Gravitation ist mit Abstand die schwächste der vier Kräfte
+505	Die elektrische Abstoßung zweier Protonen ist etwa 10
+506	-mal stärker als ihre Anziehung durch Gravitation. Die Gravitation gewinnt nur im Großen, weil man sie nicht abschirmen kann und sich alles addiert.
+507	so viel schwächer ist die Gravitation
+508	Ordne die Kraft dem zu, was sie tut
+509	Die Quarks von gestern hält die starke Kraft zusammen, die Elektronen am Kern die elektromagnetische. Die schwache hat die Sonne von Tag 9 in Gang gebracht. Die Gravitation hält dich auf dem Stuhl.
+510	Warum sind alle Elektronen im Universum völlig gleich?
+511	Was ist eigentlich ein Teilchen?
+512	Feld
+513	Jedes Elektron im Universum ist völlig gleich
+514	Nicht ähnlich. Gleich. Zwei lassen sich durch nichts unterscheiden. Wie kann das sein?
+515	Teilchen sind kleine Wellen auf einem Feld
+516	Das Elektronenfeld füllt das ganze Universum. Jedes Elektron ist ein kleines Zittern davon. Deshalb sind alle gleich: Es sind Wellen auf derselben Oberfläche. Für Photonen und Quarks gilt dasselbe.
+517	Eine kleine Welle auf einem Feld
+518	Bring das Feld mit dem Finger in Bewegung
+519	Das Photon von Tag 1 ist eine Welle des Lichtfelds. Die Quarks von Tag 12 sind Wellen ihrer eigenen Felder. Ende der zweiten Woche: Die Welt besteht nicht aus Kügelchen.

@@ -1,0 +1,81 @@
+# Piaty posudok (build 21): len vety, ktoré boli po zjednodušení nepravdivé. Bez nových výhrad a termínov.
+import importlib.util, os
+_sp = importlib.util.spec_from_file_location('_k', os.path.join(os.path.dirname(__file__), '_k.py')); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
+K = _m.loader('fxc1.py')
+F = [
+# deň 4: kvantová fyzika platí aj pre veľké veci, bráni im okolie
+(K("Vymyslel si ju fyzik Schrödinger"),
+ "Vymyslel si ju fyzik Schrödinger. Chcel ukázať, aké čudné by bolo, keby sa veľké veci správali ako elektróny. Skutočnú mačku nikto nikdy nevidel živú aj mŕtvu naraz.",
+ "The physicist Schrödinger made it up. He wanted to show how strange it would be if big things behaved like electrons. Nobody has ever seen a real cat alive and dead at once.",
+ "Der Physiker Schrödinger hat sie erfunden. Er wollte zeigen, wie seltsam es wäre, wenn große Dinge sich wie Elektronen verhielten. Niemand hat je eine echte Katze lebendig und tot zugleich gesehen."),
+(K("Elektrón letel prázdnom a nič sa ho nedotklo"),
+ "Elektrón letel prázdnom a nič sa ho nedotklo. Do mačky stále naráža vzduch aj svetlo. Každý náraz je stopa, ako tá včerajšia pri štrbinách. Preto mačku nikdy neuvidíš živú aj mŕtvu naraz.",
+ "The electron flew through emptiness and nothing touched it. Air and light keep hitting the cat. Every hit is a trace, like yesterday's at the slits. That is why you will never see a cat alive and dead at once.",
+ "Das Elektron flog durch Leere, nichts berührte es. Auf die Katze prallen ständig Luft und Licht. Jeder Stoß ist eine Spur, wie gestern an den Spalten. Darum siehst du eine Katze nie lebendig und tot zugleich."),
+(K("Nie. Pokiaľ vieme, platí pre všetko"),
+ "Nie. Pokiaľ vieme, platí pre všetko. Veľkým veciam v tom len bráni okolie.",
+ "No. As far as we know it holds for everything. For big things the surroundings just get in the way.",
+ "Nein. Soweit wir wissen, gilt sie für alles. Große Dinge hindert nur die Umgebung daran."),
+(K("Presne. Každý náraz je stopa"),
+ "Presne. Každý náraz je stopa. Preto mačku nikdy neuvidíš živú aj mŕtvu naraz.",
+ "Exactly. Every hit is a trace. That is why you never see a cat alive and dead at once.",
+ "Genau. Jeder Stoß ist eine Spur. Darum siehst du eine Katze nie lebendig und tot zugleich."),
+(K("Malé veci vedia byť v dvoch stavoch naraz. Veľké nie."),
+ "Malé veci vedia byť v dvoch stavoch naraz. Veľkým v tom bráni okolie.",
+ "Small things can be in two states at once. For big things the surroundings get in the way.",
+ "Kleine Dinge können in zwei Zuständen zugleich sein. Große hindert die Umgebung daran."),
+# deň 7: nie miesto, ale sedadlo
+(K("Dva elektróny nemôžu byť na tom istom mieste"),
+ "Dva elektróny v atóme nemôžu sedieť na tom istom sedadle",
+ "Two electrons in an atom cannot sit in the same seat",
+ "Zwei Elektronen im Atom können nicht auf demselben Platz sitzen"),
+(K("Je to pravidlo prírody. Na každom schode"),
+ "Je to pravidlo prírody. Predstav si, že každý schod má len pár sedadiel a na každom sedí jeden elektrón. Keď sú sedadlá plné, ďalší elektrón musí o schod vyššie.",
+ "It is a rule of nature. Imagine each step has only a few seats, with one electron in each. When the seats are full, the next electron must go one step higher.",
+ "Es ist eine Regel der Natur. Stell dir vor, jede Stufe hat nur ein paar Sitzplätze, auf jedem sitzt ein Elektron. Sind die Plätze voll, muss das nächste Elektron eine Stufe höher."),
+(K("Keď tlačíš ruku do stola"),
+ "Keď tlačíš ruku do stola, ich elektróny by si museli sadnúť na tie isté sedadlá. Nemôžu. Museli by o schod vyššie a to stojí energiu. Preto stôl neustúpi.",
+ "When you press your hand into a table, their electrons would have to sit in the same seats. They cannot. They would have to go a step higher, and that costs energy. That is why the table does not give way.",
+ "Drückst du die Hand in den Tisch, müssten ihre Elektronen auf denselben Plätzen sitzen. Das geht nicht. Sie müssten eine Stufe höher, und das kostet Energie. Darum gibt der Tisch nicht nach."),
+# deň 19: magnet nezoradí všetky jadrá
+(K("Silný magnet v prístroji všetky maličké magnety"),
+ "Silný magnet v prístroji maličké magnety v tele natočí: o trochu viac ich mieri jedným smerom než opačným. Krátka rádiová vlna ich vychýli. Keď sa vracajú späť, vysielajú slabý signál. V tuku sa vracajú inak rýchlo než vo vode. Z týchto rozdielov počítač poskladá obraz.",
+ "The strong magnet in the machine turns the tiny magnets in your body: slightly more of them point one way than the other. A short radio wave tips them. As they return, they send out a faint signal. In fat they return at a different speed than in water. From these differences a computer builds the picture.",
+ "Der starke Magnet im Gerät dreht die winzigen Magnete im Körper: Etwas mehr zeigen in eine Richtung als in die andere. Eine kurze Radiowelle kippt sie. Beim Zurückkehren senden sie ein schwaches Signal, in Fett anders schnell als in Wasser. Daraus baut der Computer das Bild."),
+# deň 23: správa letí, častica nie
+(K("Na druhom mieste už musí čakať iná častica"),
+ "Na druhom mieste už musí čakať iná častica. Tá dostane presne tie vlastnosti, aké mala pôvodná častica. Pôvodná častica ich pritom stratí. Nevznikne teda kópia a žiadna častica nikam neletí.",
+ "Another particle must already be waiting at the other place. It gets exactly the properties the original particle had. The original loses them. So no copy is made and no particle flies anywhere.",
+ "Am anderen Ort muss schon ein anderes Teilchen warten. Es bekommt genau die Eigenschaften des ursprünglichen Teilchens. Das ursprüngliche verliert sie. Es entsteht also keine Kopie, und kein Teilchen fliegt irgendwohin."),
+# deň 27: vodík je väčšina atómov tela
+(K("Skoro všetky atómy v tvojom tele vznikli vo hviezdach"),
+ "Uhlík, kyslík aj železo v tvojom tele vznikli vo hviezdach",
+ "The carbon, oxygen and iron in your body were made in stars",
+ "Kohlenstoff, Sauerstoff und Eisen in deinem Körper entstanden in Sternen"),
+(K("Výnimkou je vodík"),
+ "Vodík v tvojom tele je tu od vzniku vesmíru. Uhlík, kyslík aj železo v tvojej krvi vznikli neskôr, vo hviezdach, ktoré dávno zanikli. Si z ich popola. Doslova.",
+ "The hydrogen in your body has been here since the universe began. The carbon, oxygen and the iron in your blood were made later, in stars that died long ago. You are made of their ashes. Literally.",
+ "Der Wasserstoff in dir ist seit Beginn des Universums da. Kohlenstoff, Sauerstoff und Eisen entstanden später, in längst vergangenen Sternen. Du bist aus ihrer Asche. Wörtlich."),
+(K("Atómy v tvojom tele vznikli vo hviezdach, ktoré zanikli"),
+ "Všetko v tvojom tele okrem vodíka vzniklo vo hviezdach, ktoré zanikli skôr, než vzniklo Slnko",
+ "Everything in your body except hydrogen was made in stars that died before the Sun was born",
+ "Alles in deinem Körper außer Wasserstoff entstand in Sternen, die vor der Sonne vergingen"),
+# deň 28: nie všetky galaxie
+(K("Galaxie sú obrovské ostrovy hviezd"),
+ "Galaxie sú obrovské ostrovy hviezd. Vzdialené galaxie sa od nás všetky vzďaľujú. Kedysi teda museli byť tesne pri sebe. Vesmír bol vtedy hustý a žeravý. Svetlo z tých čias k nám letí dodnes zo všetkých strán.",
+ "Galaxies are huge islands of stars. Distant galaxies are all moving away from us. So once they must have been packed close together. The universe was dense and glowing hot then. Light from that time still reaches us from every side.",
+ "Galaxien sind riesige Inseln aus Sternen. Ferne Galaxien entfernen sich alle von uns. Früher müssen sie also dicht beieinander gewesen sein. Das Universum war damals dicht und glühend heiß. Licht aus dieser Zeit erreicht uns bis heute von allen Seiten."),
+# deň 29: dvadsatina čoho
+(K("To je všetko, čo kedy kto videl ďalekohľadom"),
+ "To je všetko, čo kedy kto videl ďalekohľadom. Spolu je to len asi dvadsatina všetkého, čo vo vesmíre je.",
+ "That is everything anyone has ever seen through a telescope. Together it is only about a twentieth of all there is in the universe.",
+ "Das ist alles, was je jemand durch ein Teleskop gesehen hat. Zusammen ist es nur etwa ein Zwanzigstel von allem, was es im Universum gibt."),
+(K("Všetko, čo vidíme, je len dvadsatina vesmíru"),
+ "Všetko, čo vidíme, je len dvadsatina toho, čo vo vesmíre je. Zvyšok nepoznáme.",
+ "Everything we see is only a twentieth of what there is in the universe. The rest is unknown to us.",
+ "Alles, was wir sehen, ist nur ein Zwanzigstel von dem, was es im Universum gibt. Den Rest kennen wir nicht."),
+# popis kresby: vek už v texte dňa nie je
+("fotka vesmíru vo veku 380-tisíc rokov", "najstaršia fotka vesmíru", "the oldest photo of the universe", "das älteste Foto des Universums"),
+# úvodná obrazovka: prečo sa appka volá weirder
+("weirder = zvláštnejší", "weirder = zvláštnejší", "that is where the name comes from", "weirder = seltsamer"),
+]

@@ -25,3 +25,8 @@ Podpisovanie a build rovnako ako pri Paintiane (Codemagic alebo Xcode / Android 
 
 ## Neoverené
 Natívny build tu nebežal. Na skutočnom telefóne treba vyskúšať: zdieľanie, vibrácie, pripomienku, bezpečné okraje pri výreze displeja.
+
+## Zdroj appky a práca v projekte Weirder
+- Celý zdroj appky (texty 33 dní, kresby, hračky, Ihrisko, preklady) je v `src/`, kontroly a pomôcky v `tools/`.
+  Build: `bash src/all.sh` → `www/index.html`.
+- Pravidlá pre chaty a agentov: `CLAUDE.md`. Kto čo vlastní: `documentation/chats/README.md`.

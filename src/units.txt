@@ -1,0 +1,1031 @@
+0	Mapa spojení
+1	Prečo ti svieti displej?
+2	Fotón
+3	Deň 1
+4	Práve sa pozeráš na kvantovú fyziku
+5	Displej, na ktorý sa dívaš, by bez nej nesvietil. Poď sa pozrieť, z čoho to svetlo je.
+6	Tvoja mačka
+7	Toto ti vyrazí dych
+8	Svetlo nie je spojité. Prichádza po kúskoch.
+9	Tie kúsky sa volajú fotóny. Z displeja ti každú sekundu vletí do očí asi tisíckrát viac fotónov, než je ľudí na Zemi. Preto ich nevidíš jednotlivo.
+10	Svetlo zložené z bodiek
+11	Dotkni sa toho
+12	Stlm svetlo až na doraz
+13	Spojenie
+14	Prvá hviezda na tvojej mape
+15	Fotón. Všetko, čo príde ďalej, sa na ňu napojí: Slnko, farby, mačka v krabici aj čierne diery.
+16	Zajtra
+17	Prečo ťa na horách spáli slnko, aj keď mrzneš?
+18	A prečo ťa pri ohni nespáli nič, hoci ti je horúco.
+19	Prečo ťa spáli slnko, aj keď mrzneš?
+20	Deň 2
+21	Pri ohni ti je horúco a nespáliš sa. Na lyžiach mrzneš a spáliš.
+22	Svetla je pri ohni dosť. Tak v čom je rozdiel?
+23	Mačka s okuliarmi
+24	Nejde o to, koľko svetla je. Ide o to, aký silný je každý fotón.
+25	Farba je sila fotónu. Červený je slabý, modrý silnejší, ultrafialový najsilnejší. Milión slabých nedokáže to, čo jeden silný. Spáli ťa len ten, čo má dosť sily sám.
+26	Fotóny od slabého červeného po silný fialový
+27	Skús vyraziť elektrón z kovu
+28	Druhá hviezda
+29	Za toto dostal Einstein Nobelovu cenu. Nie za relativitu. Vysvetlil to tak, že vzal vážne včerajšie kúsky svetla.
+30	Dá sa byť na dvoch miestach naraz?
+31	{m} to skúsi ako prvá.
+32	Dve cesty naraz
+33	Deň 3
+34	Lopta prejde ľavou dierou alebo pravou. Elektrón nie.
+35	Toto je pokus, o ktorom fyzici hovoria, že je v ňom schovaná celá kvantovka.
+36	Mačka na dvoch miestach naraz
+37	Kým nič nezisťuje, kadiaľ letí, nemá jednu dráhu
+38	Prejde oboma dierami naraz, ako vlna. Dopadne však vždy na jedno miesto, ako guľôčka. Skutočné mačky to nerobia. Elektróny áno.
+39	Elektrón letí oboma štrbinami a na stene vzniknú pruhy
+40	Strieľaj elektróny po jednom
+41	Tretia hviezda a prvý trojuholník
+42	S fotónmi z prvého dňa to funguje rovnako. Preto je svetlo vlna aj častica zároveň. A hmota tiež.
+43	Mačka v krabici. Najslávnejšia mačka fyziky nikdy neexistovala.
+44	Tu sa ukážka končí. Celá cesta má 33 dní.
+45	Svetlo, ktoré sa pri stlmení rozpadá na bodky
+46	Zatiaľ to vyzerá ako obyčajné svetlo. Ťahaj doľava.
+47	Začína zrniť. To nie je chyba displeja, to sú jednotlivé dopady.
+48	Svetlo neslabne plynulo. Kvapká. Každá bodka je jeden fotón a kam dopadne, sa vopred nedá vedieť.
+49	červené
+50	oranžové
+51	modré
+52	ultrafialové
+53	Svetlo dopadá na kov
+54	vyrazených
+55	elektrónov
+56	Svetla je trikrát viac
+57	Pridaj trikrát viac svetla
+58	Stále nič. Slabých fotónov môže byť koľkokoľvek, ich sila sa nesčíta.
+59	Nič.
+60	Červený
+61	Oranžový
+62	fotón je na to prislabý. Skús pridať svetlo.
+63	Ultrafialové fotóny ich vyrážajú a ešte im dajú rýchlosť. Presne tieto ťa spália.
+64	Modrý fotón už má dosť sily. Viac svetla znamená viac elektrónov, nie rýchlejšie.
+65	Stena, na ktorú dopadajú elektróny
+66	na stene
+67	Vystreľ 40
+68	Sleduješ, kadiaľ letia
+69	Sleduj, kadiaľ letia
+70	Každý elektrón nechá na stene jednu bodku. Sleduj, čo spolu nakreslia.
+71	Teraz vieš, ktorou dierou každý prešiel. Strieľaj ďalej.
+72	Dva pásy. Len čo zisťuješ, kadiaľ letia, pruhy zmiznú. Stačí prístroj, netreba človeka.
+73	Zatiaľ náhodné bodky. Strieľaj ďalej.
+74	Pruhy. Bodky dopadajú po jednej, a predsa spolu kreslia vlnu. Teraz zapni sledovanie.
+75	Krabica s mačkou
+76	otvorení
+77	živá
+78	· mŕtva
+79	Zavri a otvor znova
+80	Otvor krabicu
+81	Ťukni. Výsledok jedného otvorenia sa vopred nedá zistiť.
+82	Živá.
+83	Mŕtva.
+84	Otváraj ďalej, aspoň desaťkrát.
+85	Jednotlivo čistá náhoda. Spolu sa to blíži k pol na pol. Kvantovka nepovie, čo vyjde. Povie presne, ako často.
+86	červená
+87	tyrkysová
+88	modrofialová
+89	Poschodia elektrónu vo vodíku a jeho čiary
+90	Nechaj elektrón spadnúť
+91	Vyber, z ktorého poschodia spadne na druhé. Sleduj farbu fotónu.
+92	Skok
+93	dá vždy presne
+94	svetlo. Nikdy inú farbu. Skús ostatné.
+95	Tri čiary dole sú čiarový kód vodíka. Podľa takýchto kódov vieme, z čoho sú hviezdy, hoci sme pri nich nikdy neboli.
+96	Miesta, kde sa elektrón našiel
+97	pozretí
+98	Pozri sa raz
+99	Pozri sa 200×
+100	Zakaždým, keď sa pozrieš, nájdeš elektrón na jednom mieste. Kde, sa vopred nedá vedieť.
+101	Zatiaľ to vyzerá náhodne. Pozri sa veľakrát.
+102	Toto je atóm: nie dráha, ale oblak šancí. Kde je hustý, tam elektrón nájdeš často. Ďaleko od jadra skoro nikdy.
+103	vodík
+104	hélium
+105	lítium
+106	berýlium
+107	bór
+108	uhlík
+109	dusík
+110	kyslík
+111	fluór
+112	neón
+113	sodík
+114	horčík
+115	hliník
+116	kremík
+117	fosfor
+118	síra
+119	chlór
+120	argón
+121	Atóm s
+122	elektrónmi
+123	Od začiatku
+124	Pridaj elektrón
+125	Plno
+126	Poschodie je plné. Taký atóm nič nepotrebuje a s nikým sa nespája. Je to vzácny plyn.
+127	Ďalší sa dnu nezmestil, musel o poschodie vyššie. Je tam sám a ľahko sa odtrhne. Preto tento kov prudko reaguje.
+128	Na každom poschodí je miesto len pre určitý počet. Dva rovnaké elektróny na tom istom mieste byť nemôžu. S každým elektrónom pribudne aj protón v jadre.
+129	Ako presne chceš vedieť, kde je
+130	KDE JE
+131	AKO RÝCHLO LETÍ
+132	Miesto poznáš skoro presne. Rýchlosť sa rozliala, môže byť takmer hocijaká.
+133	Rýchlosť poznáš skoro presne. Zato elektrón môže byť skoro kdekoľvek.
+134	Obe naraz ostré nikdy nebudú. Nie je to slabým prístrojom. Elektrón obe vlastnosti naraz presne nemá.
+135	za stenou
+136	Sto častíc pred stenou
+137	Hrúbka steny · šance sú ilustračné
+138	tenká
+139	stredná
+140	hrubá
+141	Hoď 100 častíc
+142	Žiadna z nich nemá dosť energie, aby stenu preletela. Hoď ich aj tak.
+143	Tentoraz žiadna. Šanca je malá, ale nikdy nulová. Hoď znova.
+144	Zelené sa ocitli za stenou, hoci na ňu nemali. Čím hrubšia stena, tým prudšie šanca padá. V Slnku takto prejde jedno jadro z obrovského množstva, a stačí to.
+145	bdie
+146	spí
+147	Dve previazané mačky
+148	pozretí,
+149	zakaždým naopak
+150	Pozri sa na svoju
+151	Tvoja je vľavo, druhá je na opačnom konci sveta. Pozri sa niekoľkokrát.
+152	Či tvoja spí, je čistá náhoda. Neovládaš to ty ani nikto iný. A predsa je druhá vždy naopak, nech je akokoľvek ďaleko.
+153	Tvoj plán
+154	Príroda
+155	Dve častice, každá má tri prepínače. Pri rovnakom prepínači bliknú vždy rovnako. Daj im vopred plán: akou farbou bliknú pri ktorom prepínači.
+156	zelená
+157	Ako často bliknú rovnako pri rôznych prepínačoch
+158	Všetko jednou farbou: zhoda 100 %. Skutočné častice dávajú 25 %. Skús farby zmiešať.
+159	Nižšie než 33 % sa žiadnym plánom nedostaneš. Skutočné častice dávajú 25 %. Vopred dohodnutý plán teda nemajú.
+160	Ty
+161	1,7 metra
+162	Bunka
+163	stotina milimetra
+164	Molekula vody
+165	tri desaťmilióntiny milimetra
+166	Atóm
+167	desaťmilióntina milimetra
+168	Jadro
+169	stotisíckrát menšie než atóm
+170	protóny
+171	neutróny
+172	Protón
+173	tri kvarky
+174	Priblíž
+175	Krok
+176	zo 6. Každé priblíženie je skok o niekoľko núl.
+177	Hlbšie sa zatiaľ nikto nedostal. Kvarky u a d a elektrón: z týchto troch je všetko, čoho sa kedy kto dotkol.
+178	Jablko padá zo stromu
+179	Gravitácia. Ťahá všetko so všetkým.
+180	Magnetka drží na chladničke
+181	Elektromagnetická sila. Malá magnetka ňou pretlačí celú Zem.
+182	Ruka ti neprejde cez stôl
+183	Elektromagnetická. Elektróny ruky a stola sa odpudzujú.
+184	Jadro atómu drží pokope
+185	Silná sila. Lepí protóny, ktoré by sa inak rozleteli.
+186	V Slnku sa protón mení na neutrón
+187	Slabá sila. Jediná, čo mení jeden druh častice na iný.
+188	gravitácia
+189	elektromagnetická
+190	silná
+191	slabá
+192	HOTOVO
+193	z
+194	správne
+195	Ktorá sila to robí?
+196	Ešte raz
+197	Štyri sily, viac ich nepoznáme. Všetko, čo sa kedy stalo, zariadila jedna z nich.
+198	Áno.
+199	Nie.
+200	Pole, ktoré sa vlní po ťuknutí
+201	častíc
+202	Ťukaj do tmavého poľa. Každé zachvenie je jedna častica. Všetky sú rovnaké, lebo pole je len jedno.
+203	elektrón
+204	pozitrón
+205	Elektrón a pozitrón
+206	zábleskov
+207	Pusti ich k sebe
+208	Rovnako ťažké, s opačným nábojom. Čo sa stane, keď sa stretnú?
+209	Obe zmizli. Ostali dva fotóny, ktoré odleteli opačnými smermi. Presne tieto dvojice zachytáva prístroj PET v nemocnici a skladá z nich obraz tela.
+210	Vzdialenosť platní
+211	sila, ktorá ich
+212	tlačí k sebe
+213	Aj úplné prázdno je plné chvenia polí. Medzi platne sa zmestia skoro všetky vlny, zvonku aj zvnútra je to vyrovnané.
+214	Medzi platne sa už dlhé vlny nezmestia. Zvonku ich je viac než zvnútra a platne to tlačí k sebe.
+215	Zvnútra skoro nič, zvonku všetko. Prázdno tlačí platne k sebe. V laboratóriu to naozaj zmerali.
+216	vstup
+217	výstup
+218	brána
+219	prúd tečie = 1
+220	prúd netečie = 0
+221	Tranzistor
+222	prepnutí
+223	Vypni bránu
+224	Zapni bránu
+225	Kremík medzi vstupom a výstupom prúd nevedie. Napätie na bráne v ňom otvorí cestu.
+226	prepnutí. Čip v tvojom mobile má takýchto vypínačov miliardy a každý prepne miliardy ráz za sekundu. Z núl a jednotiek je táto appka.
+227	Laser: atómy medzi dvoma zrkadlami
+228	rovnakých
+229	fotónov
+230	Nabi atómy energiou
+231	Pusti jeden fotón
+232	Ďalší prelet medzi zrkadlami
+233	Odznova
+234	Atómy sú na spodnom poschodí. Najprv im treba dodať energiu.
+235	Nabité. Každý atóm je pripravený vypustiť fotón, stačí ho postrčiť.
+236	Fotón, čo letí okolo nabitého atómu, z neho vytiahne svoju presnú kópiu. Z
+237	je
+238	Lavína rovnakých fotónov, všetky rovnakým smerom a v rovnakom rytme. Preto lúč lasera dosvieti až na Mesiac.
+239	Jadrá vodíka ako malé magnetky
+240	Zapni veľký magnet
+241	Pošli rádiový impulz
+242	Jadrá vodíka vo vode tvojho tela sú malé magnetky. Bežne mieria hocikam.
+243	V silnom magnete sa ich o trošku viac otočí po smere poľa. Teraz ich treba rozkrútiť.
+244	Impulz ich sklopil a teraz krúžia. Pritom vysielajú slabý signál, ružová vlna dole. Z toho, ako rýchlo doznieva, prístroj spozná druh tkaniva.
+245	Teplota
+246	magnet
+247	keramika
+248	odpor: bežný
+249	Pod −181 °C sa elektróny spoja do párov a tečú bez akéhokoľvek odporu. Magnetické pole do keramiky nevnikne a magnet sa vznáša. Žiadny trik.
+250	Obyčajná keramika. Magnet na nej leží. Chlaď ďalej.
+251	Stále nič. Zmena nepríde postupne, príde naraz.
+252	voda
+253	alkohol
+254	odlakovač
+255	vyber fľašu
+256	fľaša
+257	Svetelné podpisy troch látok
+258	Posvieť na fľašu
+259	Čo v nej je?
+260	Hore sú známe podpisy. Dole uvidíš podpis neznámej fľaše. Vzory sú ilustračné, princíp je skutočný.
+261	Všetky tri. Ani jednu nebolo treba otvoriť. Takto sa kontrolujú tekutiny na letisku aj lieky pri výrobe.
+262	Sedí. Každá molekula sa chveje vlastnými tónmi a svetlo ich prezradí.
+263	Nesedí. Porovnaj polohu čiar s podpismi hore.
+264	Natoč qubit
+265	Bit je buď 0, alebo 1. Qubit môže mieriť kamkoľvek medzi. Pri meraní z neho aj tak vypadne len 0 alebo 1.
+266	Namerané: 0 padla
+267	×, 1 padla
+268	×. Smer šípky určuje šance, nie výsledok. Kvantový počítač šípky otáča tak, aby zlé odpovede vypadli zriedka.
+269	Šípka je inde, šance sa zmenili. Zmeraj znova.
+270	Qubit ako šípka v guli
+271	šanca, že
+272	vyjde 0
+273	Alica má mačku v presnom kvantovom stave. Chce ho dostať k Bobovi.
+274	Najprv si rozdelia previazaný pár. Jedna polovica ostane Alici, druhá Bobovi.
+275	Alica zmeria mačku spolu so svojou polovicou páru. Pôvodný stav tým zanikne.
+276	Výsledok merania sú dva obyčajné bity. Pošle ich Bobovi správou. Tá letí najviac rýchlosťou svetla.
+277	Bob podľa nich upraví svoju polovicu. Má presne ten stav, aký mala Alica. Hmota neletela a kópia nevznikla.
+278	ALICA
+279	BOB
+280	Teleportácia stavu od Alice k Bobovi
+281	krok
+282	Ďalší krok
+283	Na stole
+284	Toto sú tvoje základné hodiny. Všetko ostatné porovnáš s nimi.
+285	Tvoja hlava
+286	bilióntin sekundy za deň. Hlava je ďalej od Zeme než nohy, čas jej plynie o chlp rýchlejšie. Zmerateľné to je už pri rozdiele pár centimetrov.
+287	miliardtín sekundy za deň. Čím vyššie, tým slabšia gravitácia a rýchlejší čas.
+288	Družica GPS
+289	milióntin sekundy za deň. Výška ju zrýchli o 45, rýchlosť letu spomalí o 7. Bez tejto opravy by ti navigácia ušla o kilometre denne.
+290	stôl
+291	Dvoje hodín
+292	rozdiel
+293	Ako blízko mieriš
+294	polomer
+295	horizontu
+296	Svetlo prekročilo hranicu a už sa nevráti. Nie preto, že by ho niečo držalo. Všetky cesty odtiaľ vedú dnu.
+297	Tesne. Svetlo čiernu dieru skoro obehlo a až potom uniklo. Kúsok bližšie a je preč.
+298	Dráha svetla sa ohla, ale uniklo. Posúvaj bližšie.
+299	ako Slnko
+300	rokov
+301	Vesmír má zatiaľ asi 10
+302	rokov. Veľká čierna diera je chladnejšia než prázdny vesmír okolo, takže teraz skôr rastie.
+303	ako hora
+304	3 miliardy rokov
+305	Čierna diera s hmotnosťou sto miliónov ton by bola menšia než atóm. A žiarila by čoraz silnejšie.
+306	ako auto
+307	zlomok sekundy
+308	Menej než milióntina sekundy. Čím menšia, tým je horúcejšia a tým rýchlejšie mizne. Posledný okamih je záblesk.
+309	Čierna diera, z ktorej uniká žiarenie
+310	kým sa
+311	vyparí
+312	Hmotnosť čiernej diery
+313	Vodík
+314	Vznikol krátko po veľkom tresku. Je v každej molekule vody v tebe.
+315	Hélium
+316	Hviezda spája vodík na hélium. Z toho má energiu, ktorou svieti.
+317	Uhlík
+318	Tri héliá dajú uhlík. Je základom všetkého živého.
+319	Kyslík
+320	Uhlík a hélium dajú kyslík. Práve ho dýchaš.
+321	Železo
+322	Tu sa hviezda zastaví. Spájaním železa už energiu nezíska a zrúti sa. Železo máš v krvi.
+323	Zlato
+324	Vzniká až pri výbuchoch a zrážkach mŕtvych hviezd. Preto je ho tak málo.
+325	Nechaj hviezdu vybuchnúť
+326	Spoj na ťažší prvok
+327	13,8 miliardy rokov
+328	Dnes. Galaxie sú ďaleko od seba a vzďaľujú sa.
+329	9 miliárd rokov
+330	Vzniká Slnko a Zem. Vesmír je menší a hustejší.
+331	1 miliarda rokov
+332	Prvé galaxie. Všetko je natlačené oveľa bližšie.
+333	200 miliónov rokov
+334	Rozsvecujú sa prvé hviezdy. Predtým bola tma.
+335	380-tisíc rokov
+336	Ďalej nevidno. Vesmír bol žeravá nepriehľadná hmla. Jej svetlo letí k nám dodnes zo všetkých smerov ako slabé mikrovlny.
+337	Pretoč čas dozadu
+338	vek
+339	vesmíru
+340	Pridaj neviditeľnú hmotu
+341	namerané na okraji: 220 km/s
+342	km/s podľa
+343	tvojej galaxie
+344	Len z hviezd a plynu, ktoré vidno, by okraj galaxie letel pomaly. V skutočnosti letí oveľa rýchlejšie a galaxia sa pritom nerozletí.
+345	Sedí. Treba asi päťkrát viac hmoty, než vidíme. Nesvieti, nedá sa jej dotknúť a nikto nevie, z čoho je. Čísla sú ilustračné.
+346	Stále málo. Pridávaj.
+347	To je už priveľa, galaxia by letela rýchlejšie, než meriame.
+348	Päť síl, ako ich poznali pred dvesto rokmi.
+349	Elektrina a magnetizmus sú jedna sila. Spojené v roku 1865, potvrdené.
+350	Pribudla slabá sila. Navrhnuté v 60. rokoch, potvrdené v CERN-e v roku 1983.
+351	So silnou silou to možno ide tiež. Je to hypotéza, dôkaz chýba.
+352	Gravitácia odoláva. Nikto zatiaľ nevie, ako ju s ostatnými spojiť.
+353	elektrina
+354	magnetizmus
+355	slabá sila
+356	silná sila
+357	potvrdené
+358	hypotéza
+359	nikto nevie
+360	Sily a ich spájanie
+361	Spoj ďalšiu
+362	Kmitajúca struna
+363	tón struny
+364	Tá istá struna, iný tón. V teórii strún by bol každý tón iná častica a jeden z nich by niesol gravitáciu. Struny by boli také malé, že ich dnes nevieme overiť žiadnym pokusom.
+365	Strom vetiev sveta
+366	vetiev
+367	sveta
+368	Otvor ďalšiu krabicu
+369	Podľa tohto výkladu mačka nie je živá alebo mŕtva. Svet sa rozdelí: v jednej vetve ju nájdeš živú, v druhej mŕtvu.
+370	Každé otvorenie počet vetiev zdvojnásobí. V každej je jedna verzia teba s iným výsledkom.
+371	Po
+372	krabiciach. A meraní je vo vesmíre nespočetne. Vetvy sa navzájom nevidia, preto to zatiaľ nikto nevie overiť.
+373	Kodanský
+374	Teória o tom mlčí. Počíta len, čo nameriaš.
+375	Nevieme, čo presne je meranie.
+376	Mnoho svetov
+377	Nastanú všetky výsledky, každý vo svojej vetve.
+378	Nespočetne veľa vetiev sveta.
+379	Bohmov
+380	Častica mala polohu celý čas, len sme ju nepoznali.
+381	Vplyvy, ktoré pôsobia okamžite na diaľku.
+382	Kolaps
+383	Vlnová funkcia sa naozaj zrúti sama od seba.
+384	Nový fyzikálny dej, ktorý zatiaľ nikto nepotvrdil.
+385	Vyber si výklad
+386	ČO SA DEJE PRI MERANÍ
+387	ČO ŤA TO STOJÍ
+388	Prvé tri dávajú pre každý pokus rovnaké čísla, meraním ich nerozlíšiš. Štvrtý predpovedá nepatrné odchýlky. Hľadajú sa, zatiaľ sa nenašli.
+389	Rovnice kvantovky fungujú. Spor je o to, čo hovoria o svete. Každý výklad niečo vysvetlí a niečím za to zaplatí.
+390	medzera, ktorá sa nikdy nezavrie
+391	Dva prsty, medzi ktorými ostáva medzera
+392	Jadro v Slnku prechádza cez bariéru
+393	tajný plán neexistuje
+394	Preškrtnutý papier s plánom
+395	Kvark u, kvark d a elektrón dávajú dokopy teba
+396	prázdna krabica sa stále chveje
+397	Prázdna krabica plná chvenia
+398	každý štvorček je vypínač
+399	Čip plný vypínačov
+400	Jeden fotón sa mení na dva a tie na štyri
+401	Magnet sa vznáša nad supravodičom
+402	tvoj mobil
+403	Družica GPS nad Zemou, jej hodiny idú rýchlejšie
+404	Z hviezdy letí prach, z ktorého si ty
+405	fotka vesmíru vo veku 380-tisíc rokov
+406	Mapa najstaršieho svetla vo vesmíre
+407	5 % poznáme
+408	temná hmota a temná energia
+409	Koláč vesmíru: 5 percent bežnej hmoty, 27 temnej hmoty, 68 temnej energie
+410	kvantá
+411	Kvantá a gravitácia do seba nezapadajú
+412	Mačka s korunkou
+413	Mačka so zavretými očami
+414	Je mačka v krabici živá, alebo mŕtva?
+415	Superpozícia
+416	Len myšlienkový pokus
+417	Mačka zavretá v krabici. Je živá, alebo mŕtva?
+418	Kvantovka odpovedá: kým krabicu neotvoríš, oboje naraz. To myslia vážne?
+419	Najslávnejšia mačka fyziky nikdy neexistovala
+420	Schrödinger si ju v roku 1935 vymyslel, aby ukázal, aké absurdné mu to celé pripadá. Skutočnú mačku by vzduch a teplo prezradili skôr, než žmurkneš. Veľké veci strácajú oboje naraz takmer okamžite.
+421	Mačka živá aj mŕtva naraz
+422	Otváraj krabicu znova a znova
+423	Včera bol elektrón na dvoch cestách naraz. Toto je to isté, len dotiahnuté do absurdna. Stav zložený z viacerých možností sa volá superpozícia.
+424	A prečo každý prvok svieti inou farbou.
+425	Prečo neónka svieti načerveno a nie dúhovo?
+426	Schodíky
+427	Žiarovka svieti všetkými farbami. Neónka len jednou.
+428	Ohňostroj tiež: stroncium je červené, meď modrozelená. Prečo si každá látka vyberá?
+429	Elektrón v atóme môže byť len na určitých poschodiach
+430	Medzi nimi nie je nič. Keď spadne nižšie, vypustí fotón presne danej farby. Každý prvok má poschodia inde, a preto svieti vlastnými farbami.
+431	Elektrón padá medzi poschodiami a vypúšťa fotón
+432	Vyrob čiarový kód vodíka
+433	Na druhý deň sa ukázalo, že farba je sila fotónu. Výška skoku medzi poschodiami určí silu, a teda farbu. Preto sú to presné čiary, nie dúha.
+434	Zabudni na obrázok zo školy s guľôčkami na dráhach.
+435	Ako naozaj vyzerá atóm?
+436	Oblak
+437	Obrázok atómu zo školy je zle
+438	Jadro ako slniečko, elektróny ako planéty na dráhach. Fyzici ten obrázok opustili pred sto rokmi.
+439	Elektrón nemá dráhu. Je to oblak šancí.
+440	Kým sa nepozrieš, nie je na jednom mieste. Keby bolo jadro hrášok uprostred štadióna, oblak elektrónov by siahal až po tribúny. Medzi tým nič.
+441	Atóm ako oblak okolo malého jadra
+442	Hľadaj elektrón vo vodíku
+443	Oblak je superpozícia zo 4. dňa: elektrón je na všetkých tých miestach naraz. A jeho energia je jedno z poschodí z 5. dňa.
+444	Atóm je skoro celý prázdny. Tak prečo ním neprepadneš?
+445	Prečo sa neprepadneš cez stoličku?
+446	Žiadne dvojičky
+447	Ty aj stolička ste skoro celé prázdne
+448	Atómy sú hlavne nič. Tak prečo cez seba neprejdete ako dva oblaky hmly?
+449	Nič sa ničoho naozaj nedotýka
+450	Dva rovnaké elektróny nemôžu byť v tom istom stave. Elektróny tvojej ruky a stoličky sa preto nedajú natlačiť na seba. Čo cítiš ako dotyk, je ich odpor.
+451	Pridávaj elektróny do atómu
+452	Oblaky zo 6. dňa sa plnia po poschodiach a na každom je miesto len pre pár elektrónov. Z tohto jediného pravidla je celá chémia.
+453	Koniec prvého týždňa. Ďalej to začne znieť ako podvod.
+454	Dá sa niečo vedieť úplne presne?
+455	Neurčitosť
+456	Kde je a ako rýchlo letí
+457	Pri lopte to zistíš oboje. Pri elektróne nie, ani s dokonalým prístrojom.
+458	Čím presnejšie poznáš miesto, tým menej vieš o rýchlosti
+459	Nie je to nešikovnosť merania. Elektrón obe vlastnosti naraz presne nemá. Príroda má v sebe zabudovanú neostrosť.
+460	Rozmazaná bežiaca mačka
+461	Zaostri na jedno a sleduj druhé
+462	Na 3. deň sa elektrón správal ako vlna. Vlna, ktorá je na presnom mieste, nemá jasnú dĺžku, a teda ani rýchlosť. Neurčitosť je len iný pohľad na to isté.
+463	Podľa starej fyziky by nemalo svietiť.
+464	Prečo vôbec svieti Slnko?
+465	Tunel
+466	Slnko by nemalo svietiť
+467	Keď to fyzici pred sto rokmi spočítali, vyšlo im, že je na to primálo horúce.
+468	Jadrá v Slnku sa nezrazia. Pretunelujú sa.
+469	Jadrá vodíka sa odpudzujú a ani 15 miliónov stupňov nestačí, aby sa k sebe dostali. Občas sa však jedno ocitne za bariérou, cez ktorú prejsť nemalo. Každý slnečný lúč sa začal takto.
+470	Hoď častice o stenu, cez ktorú sa nedá
+471	Včerajšia neurčitosť v praxi. Častica nemá presné miesto, jej vlna presahuje aj za stenu. Preto je tam malá šanca ju nájsť.
+472	Einstein tomu hovoril strašidelné pôsobenie na diaľku.
+473	Môžu o sebe vedieť dve veci na opačných koncoch sveta?
+474	Previazanie
+475	Dve častice, jeden osud
+476	Vyrobíš ich spolu a rozvezieš na opačné konce sveta. Zmeriaš jednu a výsledok druhej s ňou ladí.
+477	Nemajú každá svoj stav. Majú jeden spoločný.
+478	Volá sa to previazanie. Einsteinovi sa to nepáčilo a hovoril tomu strašidelné pôsobenie na diaľku. Pokusy ukázali, že príroda to tak naozaj robí.
+479	Pozri sa na svoju mačku
+480	Je to superpozícia zo 4. dňa, len pre dve veci naraz. Kým sa nepozrieš, nie je rozhodnuté, ktorá spí. Rozhodnuté je len to, že každá inak.
+481	A nie je to celé len trik s rukavicami?
+482	Dá sa tak poslať správa rýchlejšie než svetlo?
+483	Bellov test
+484	Možno sa len vopred dohodli
+485	Dáš do dvoch krabíc pár rukavíc. Otvoríš jednu, nájdeš ľavú a hneď vieš, že v druhej je pravá. Žiadna záhada. Nie je to to isté?
+486	Dohoda sa dá vylúčiť pokusom
+487	John Bell v roku 1964 vymyslel test, v ktorom má každý vopred dohodnutý plán svoju hranicu. Skutočné častice ju prekračujú. Za tieto pokusy bola v roku 2022 Nobelova cena. Správu tým aj tak nepošleš: každý z dvojice vidí u seba len náhodu.
+488	Vymysli časticiam tajný plán
+489	Včerajšie mačky teda nie sú rukavice. Kým sa nepozrieš, výsledok naozaj neexistuje. A predsa spolu ladia.
+490	Zostúpime do teba. Až na dno.
+491	Z čoho vlastne si?
+492	Stavebnica
+493	Rozober sa na súčiastky
+494	Koža, bunky, molekuly, atómy. A potom? Kde to končí?
+495	Celé tvoje telo je z troch druhov častíc
+496	Kvark u, kvark d a elektrón. Z kvarkov sú protóny a neutróny v jadrách, elektróny sú okolo. Ostatné častice existujú, ale v tebe nie sú.
+497	Približuj, kým sa dá
+498	Atóm zo 6. dňa má v strede jadro. Dnes sme doň vošli. Pod kvarkami zatiaľ nikto nič nenašiel.
+499	Malá magnetka proti celej planéte.
+500	Prečo magnetka na chladničke vyhrá nad celou Zemou?
+501	Štyri sily
+502	Magnetka drží. Celá Zem ju ťahá dole a prehráva.
+503	Kúsok kovu veľký ako minca proti planéte. Niečo tu nesedí.
+504	Gravitácia je zďaleka najslabšia zo štyroch síl
+505	Elektrické odpudzovanie dvoch protónov je asi 10
+506	-krát silnejšie než ich gravitačná príťažlivosť. Gravitácia vyhráva len vo veľkom, lebo sa nedá odtieniť a všetka sa sčíta.
+507	toľkokrát je gravitácia slabšia
+508	Priraď silu k tomu, čo robí
+509	Včerajšie kvarky drží pokope silná sila, elektróny pri jadre elektromagnetická. Slabá rozbehla Slnko z 9. dňa. Gravitácia drží teba na stoličke.
+510	Prečo sú všetky elektróny vo vesmíre úplne rovnaké?
+511	Čo je vlastne častica?
+512	Pole
+513	Každý elektrón vo vesmíre je úplne rovnaký
+514	Nie podobný. Rovnaký. Dva sa nedajú rozlíšiť ničím. Ako je to možné?
+515	Častice sú vlnky na poli
+516	Celý vesmír vypĺňa elektrónové pole. Každý elektrón je jeho malé zachvenie. Preto sú všetky rovnaké: sú to vlnky na tej istej hladine. To isté platí pre fotóny aj kvarky.
+517	Vlnka na poli
+518	Rozvlň pole prstom
+519	Fotón z 1. dňa je vlnka svetelného poľa. Kvarky z 12. dňa sú vlnky svojich polí. Koniec druhého týždňa: svet nie je z guľôčok.
+520	Existuje naozaj, alebo len vo filmoch?
+521	Existuje antihmota naozaj?
+522	Antihmota
+523	Antihmota znie ako výmysel scenáristov
+524	V skutočnosti ju lekári používajú každý deň. A trochu jej vyrába aj tvoje ovocie.
+525	Antihmotu vyrába aj banán
+526	Draslík v ňom je slabo rádioaktívny a občas vyžiari pozitrón, antičasticu elektrónu. Ku každej častici existuje antičastica s opačným nábojom. Keď sa stretnú, zmiznú.
+527	Mačka a antimačka
+528	Nechaj časticu stretnúť antičasticu
+529	Každá častica zo stavebnice z 12. dňa má svoju antičasticu. Prečo je vesmír z hmoty a nie z antihmoty, nikto nevie.
+530	Vyber z krabice úplne všetko. Čo ostane?
+531	Čo je v úplnom prázdne?
+532	Vákuum
+533	Vyber z krabice všetko. Aj vzduch, aj svetlo.
+534	Ostane nič. Alebo nie?
+535	Prázdno nie je nič
+536	Polia z 14. dňa tam ostanú a nikdy nie sú úplne pokojné. Dve kovové platne vo vákuu sa k sebe pritiahnu samy od seba. Tlačí ich to, čo má byť prázdne.
+537	Približuj platne v prázdne
+538	Ak sú častice vlnky na poli, prázdno je pole bez vlniek. Lenže neurčitosť z 8. dňa mu nedovolí byť úplne pokojné.
+539	Miliardy vypínačov menších než vírus.
+540	Čo je vnútri tvojho mobilu?
+541	Čip
+542	Všetko, čo mobil vie, sú nuly a jednotky
+543	Fotky, hudba, táto appka. Niekto tie nuly a jednotky musí prepínať.
+544	Miliardy vypínačov, každý menší než vírus
+545	Volajú sa tranzistory. Fungujú len preto, že elektróny v kremíku majú poschodia z 5. dňa a nemôžu sa tlačiť na seba ako na 7. deň. Bez kvantovky by nebol žiadny čip.
+546	Prepni najmenší vypínač na svete
+547	Poschodia a pravidlo o dvojičkách spolu určia, či látka prúd vedie, alebo nie. Kremík je presne na hrane, preto sa dá prepínať.
+548	Prečo laser dosvieti na Mesiac a baterka ani cez ulicu?
+549	Prečo je laser iný než baterka?
+550	Baterka sa rozplynie po pár metroch. Laser trafí Mesiac.
+551	Astronómovia tam naozaj svietia laserom a merajú, ako ďaleko je.
+552	V laseri fotóny kopírujú samy seba
+553	Fotón, ktorý letí okolo nabitého atómu, z neho vytiahne svoju presnú kópiu. Rovnaká farba, rovnaký smer, rovnaký rytmus. Z jedného sú dva, zo dvoch štyri.
+554	Rozbehni lavínu
+555	Fotóny z 1. dňa a poschodia z 5. dňa. Fotóny sa na rozdiel od elektrónov rady tlačia do toho istého stavu. Laser je ich dav.
+556	Ako ti prístroj vidí do tela bez rezania?
+557	Ako ti magnetická rezonancia vidí do tela?
+558	Žiadne röntgenové žiarenie, žiadny rez
+559	Ľahneš si do tunela, chvíľu to búcha a lekár má obraz tvojho mozgu po vrstvách.
+560	Jadrá vodíka v tvojom tele sú malé magnetky
+561	Je to kvantová vlastnosť, volá sa spin. Vyzerá ako otáčanie, ale nič sa netočí. Prístroj magnetky rozkrúti rádiovými vlnami a počúva, ako sa vracajú.
+562	Malé magnetky mieriace rôznymi smermi
+563	Vyšetri vodu vo vlastnom tele
+564	Spin majú všetky častice zo stavebnice z 12. dňa. Je to aj dôvod pravidla o dvojičkách zo 7. dňa: do jedného miesta sa zmestia dva elektróny, jeden so spinom hore, druhý dole.
+565	Dá sa niečo vznášať bez triku?
+566	Supravodič
+567	Magnet visí vo vzduchu a nič ho nedrží
+568	Žiadne lanká, žiadny ventilátor. Stačí kúsok keramiky a poriadna zima.
+569	Niektoré látky po schladení úplne stratia odpor
+570	Prúd v nich potom tečie roky bez straty. Elektróny sa spoja do párov a správajú sa ako jeden celok. Magnetické pole do takej látky nevnikne, preto magnet nad ňou levituje.
+571	Schlaď keramiku pod magnetom
+572	Elektróny sa samy tlačiť na seba nemôžu, to je 7. deň. V pároch už áno. Tisíce miliárd párov sa potom hýbu ako jedna vlna.
+573	Ako letisko zistí, čo máš vo fľaši, bez otvorenia?
+574	Dá sa zo svetla zistiť, z čoho je vec?
+575	Podpis molekuly
+576	Skener na letisku vie, čo je vo fľaši
+577	Neotvorí ju, neovonia. Len na ňu posvieti.
+578	Každá molekula sa chveje vlastnými tónmi
+579	Atómy v nej kmitajú ako závažia na pružinách. Keď na ňu dopadne svetlo, malá časť sa vráti s trochu inou farbou. Ten posun je podpis molekuly, presný ako odtlačok prsta.
+580	Dva atómy spojené pružinou
+581	Spoznaj tri fľaše podľa svetla
+582	Aj chvenie molekuly má poschodia, ako elektrón na 5. deň. Svetlo molekule jedno poschodie energie odovzdá alebo vezme. Koniec tretieho týždňa.
+583	Počítač, ktorý neskúša odpovede po jednej.
+584	Čo je na kvantovom počítači iné?
+585	Obyčajný počítač je len veľmi rýchly
+586	Všetko robí po jednom kroku. Na niektoré úlohy by mu nestačil vek vesmíru.
+587	Neskúša všetky odpovede naraz. To je mýtus.
+588	Jeho bity sú v superpozícii a výpočet ich otáča tak, aby sa zlé odpovede navzájom vyrušili, ako tmavé pruhy z 3. dňa. Funguje to len na niektoré úlohy. Dnešné stroje sú ešte malé a chybové.
+589	Natoč qubit a zmeraj ho
+590	Qubit je mačka zo 4. dňa, ktorú vieme vyrobiť a ovládať. Výpočet je pokus s dvoma štrbinami z 3. dňa s veľmi veľa cestami.
+591	Dá sa teleportovať ako vo filmoch?
+592	Dá sa teleportovať?
+593	Teleport
+594	Kvantová teleportácia je skutočná
+595	Robí sa v laboratóriách od 90. rokov, dnes aj medzi Zemou a družicou. Len neprenáša to, čo si myslíš.
+596	Prenáša sa stav, nie hmota
+597	Na druhej strane musí častica už čakať. Prenesie sa na ňu presný stav tej pôvodnej. Originál pritom zanikne, takže kópia nevznikne. A bez obyčajnej správy to nejde, čiže nie rýchlejšie než svetlo.
+598	Mačka zmizla tu a objavila sa tam
+599	Teleportuj stav mačky krok za krokom
+600	Treba na to previazaný pár z 10. dňa. A stav, ktorý sa prenáša, je qubit zo včera. Nedá sa odmerať a prepísať, dá sa len preniesť celý.
+601	Tvoja hlava je staršia než tvoje nohy.
+602	Plynie čas všade rovnako?
+603	Čas
+604	Tvoja hlava starne rýchlejšie než nohy
+605	Nie je to obrazne. Dá sa to zmerať hodinami.
+606	Čas plynie každému inak
+607	Čím slabšia gravitácia a čím pomalší pohyb, tým rýchlejšie plynie čas. Einstein to predpovedal a dnešné atómové hodiny to namerajú už pri rozdiele výšky pár centimetrov.
+608	Porovnaj hodiny na rôznych miestach
+609	Nová vetva mapy. Toto nie je kvantovka, ale Einsteinova relativita. Tie dve teórie spolu zatiaľ nevieme spojiť. O tom bude posledný týždeň.
+610	Miesto, kde sa čas zastaví.
+611	Čo je čierna diera?
+612	Horizont
+613	Zmerané, vnútro neznáme
+614	Miesto, odkiaľ sa nevráti ani svetlo
+615	Dlho to bola len čudná predpoveď rovníc. Potom sme jednu odfotili.
+616	V roku 2019 sme uvideli tieň čiernej diery
+617	Je v galaxii vzdialenej 55 miliónov svetelných rokov a váži ako miliardy Sĺnk. Hranica, spoza ktorej niet návratu, sa volá horizont udalostí. Čo je vnútri, nevieme.
+618	Tieň čiernej diery v žeravom prstenci
+619	Pošli svetlo okolo čiernej diery
+620	Včera čas pri Zemi plynul o chlp pomalšie. Pri horizonte sa pre vzdialeného pozorovateľa zastaví úplne. Dráha, ktorú kreslíš, je skutočný výpočet z Einsteinových rovníc.
+621	Ani čierna diera nie je navždy.
+622	Vydrží čierna diera navždy?
+623	Hawkingovo žiarenie
+624	Predpoveď, zatiaľ nezmerané
+625	Z čiernej diery nič neunikne. Alebo predsa?
+626	Stephen Hawking v roku 1974 spojil dve veci, ktoré už poznáš. Výsledok prekvapil aj jeho.
+627	Čierne diery sa pomaly vyparujú
+628	Prázdno pri horizonte nie je pokojné, to vieš zo 16. dňa. Podľa Hawkinga preto čierna diera slabo žiari a stráca hmotu. Nikto to zatiaľ nezmeral, je to príliš slabé.
+629	Ako dlho vydrží čierna diera
+630	Prvé miesto na mape, kde sa stretne kvantové prázdno zo 16. dňa s horizontom zo včera. Presne tu sa kvantovka s gravitáciou háda najviac.
+631	Si doslova z hviezd. A trochu z veľkého tresku.
+632	Odkiaľ sú atómy v tvojom tele?
+633	Hviezdny prach
+634	Atómy v tebe sú staršie než Zem
+635	Niektoré sú skoro také staré ako vesmír. Ostatné sa museli niekde upiecť.
+636	Vodík v tebe pochádza z veľkého tresku. Skoro všetko ostatné z hviezd.
+637	Uhlík, kyslík aj železo v tvojej krvi vznikli vo vnútri hviezd, ktoré dávno vybuchli. Si z ich popola. Doslova.
+638	Upeč prvky vo hviezde
+639	Tunelovanie z 9. dňa rozbehne hviezdu. Tá potom spája jadrá zo stavebnice z 12. dňa na čoraz ťažšie. Bez tunelovania by neexistoval uhlík, a teda ani ty.
+640	Ako vieme, že to celé malo začiatok?
+641	Ako vieme, že vesmír mal začiatok?
+642	Veľký tresk
+643	Zmerané, prvý okamih otvorený
+644	Nikto pri tom nebol
+645	A predsa vieme, ako vesmír vyzeral, keď mal 380-tisíc rokov. Máme jeho fotku.
+646	Najstaršie svetlo vo vesmíre stále prichádza
+647	Galaxie sa od seba vzďaľujú, takže kedysi bolo všetko pri sebe, husté a žeravé. Svetlo z tej žeravej hmly letí k nám dodnes zo všetkých smerov. Čo bolo v úplne prvom okamihu, nevieme.
+648	Pretoč vesmír na začiatok
+649	Vo včerajšej žeravej hmle vznikol vodík a hélium. Zvyšok upiekli hviezdy. Koniec štvrtého týždňa. Ďalej sú už len biele miesta na mape.
+650	Všetko, čo kedy kto videl, je len dvadsatina.
+651	Z čoho je väčšina vesmíru?
+652	Temná väčšina
+653	Otvorený výskum
+654	Hviezdy, planéty, plyn, ty
+655	Všetko, čo kedy kto videl ďalekohľadom. Spolu je to asi dvadsatina vesmíru.
+656	95 percent vesmíru nepoznáme
+657	Galaxie sa točia tak rýchlo, že by sa mali rozletieť. Niečo neviditeľné ich drží: temná hmota. A rozpínanie vesmíru sa zrýchľuje, čo pripisujeme temnej energii. Čo sú zač, nevie nikto.
+658	Odváž galaxiu
+659	Temná hmota sa prezrádza len gravitáciou z 13. dňa. Medzi časticami zo stavebnice sa nenašla. Na mape pribúda prvá hviezda, pri ktorej je otáznik.
+660	Dve najlepšie teórie, aké máme, sa neznesú.
+661	Dá sa všetko zapísať jednou rovnicou?
+662	Jedna teória
+663	Máme dve teórie, ktoré nikdy nezlyhali. A neznesú sa.
+664	Kvantovka sedí na dvanásť desatinných miest. Einsteinova relativita tiež prešla každým testom. Lenže každá hovorí o svete inou rečou.
+665	Gravitácia sa s kvantami zatiaľ spojiť nedá
+666	V čiernej diere a pri veľkom tresku treba obe naraz a rovnice dávajú nezmysly. Fyzici hľadajú jednu teóriu, ktorá zvládne oboje. Zatiaľ ju nemajú.
+667	Spájaj sily do jednej
+668	Tri sily z 13. dňa sú opísané poliami zo 14. dňa. Gravitácia je zatiaľ opísaná ako zakrivenie času a priestoru. Tieto dva jazyky sa nedajú preložiť.
+669	Čo ak je každá častica len iný tón?
+670	Je svet z drobných strún?
+671	Struny
+672	Hypotéza bez dôkazu
+673	Čo ak častice nie sú body
+674	Jeden z pokusov o teóriu všetkého tvrdí, že na dne sú nepredstaviteľne malé kmitajúce struny.
+675	Každá častica by bola iný tón tej istej struny
+676	Elektrón jeden tón, kvark iný, a jeden z tónov by niesol gravitáciu. Teória potrebuje aj ďalšie rozmery priestoru, zvinuté primalé, aby sme ich videli. Je krásna. Dôkaz nemá žiadny.
+677	Zahraj na strunu
+678	Molekuly z 21. dňa kmitali vlastnými tónmi. Struny sú tá istá myšlienka o mnoho rádov hlbšie. Rozdiel: molekuly sme zmerali, struny nie.
+679	Čo ak sa pri každom meraní rozdelí celý svet?
+680	Existujú iné vesmíry?
+681	Paralelné svety
+682	Výklad, zatiaľ sa nedá overiť
+683	Krabica je otvorená a mačka je živá
+684	Čo sa stalo s tou druhou možnosťou? Podľa jedného výkladu nič. Stále tu je.
+685	Možno sa stanú všetky výsledky
+686	Podľa výkladu mnohých svetov sa pri každom meraní svet rozvetví. V každej vetve je jeden výsledok a jedna verzia teba. Rovnice to dovoľujú. Vetvy sa navzájom nevidia, takže sa to zatiaľ nedá overiť.
+687	Svet sa vetví
+688	Otváraj krabice a počítaj svety
+689	Mačka zo 4. dňa naposledy. Tento výklad berie superpozíciu doslova a nikdy ju nenechá skončiť. Je to výklad, nie nameraný fakt.
+690	Posledná zastávka. Čo z toho všetkého je skutočné?
+691	Čo je teda skutočné?
+692	Otvorená otázka
+693	Výklad a filozofia
+694	33 dní a jedna otázka ostala
+695	Vieš, čo kvantovka predpovedá. Nevieš, čo hovorí o svete. Nevie to nikto.
+696	Rovnice sú overené. Ich význam nie.
+697	Kvantová teória patrí k najpresnejšie overeným vôbec. A fyzici sa už sto rokov nezhodnú, čo sa pri meraní naozaj deje. Tu sa fyzika končí a začína sa premýšľanie.
+698	100 rokov
+699	sporu o význam kvantovky
+700	Vyber si, čomu veríš
+701	Posledná hviezda. Spája dve cesty z 3. dňa, mačku zo 4. a previazanie z 10. Mapa je celá. Biele miesta na nej sú skutočné a čakajú na niekoho.
+702	Deň
+703	Nová hviezda:
+704	Koniec cesty
+705	Najslávnejšia mačka fyziky nikdy neexistovala.
+706	Mapa je celá. Máš za sebou kvantovú fyziku od displeja po okraj vesmíru.
+707	Ostáva jedna tajná zastávka. Tá už fyzikou nie je.
+708	Tajná zastávka: vlnová funkcia vedomia
+709	Tu sa končí fyzika
+710	Všetko doteraz sa dá zmerať alebo aspoň poctivo označiť ako hypotéza
+711	To, čo nasleduje, je osobná úvaha autora. Požičiava si z fyziky slová a obrazy. Dôkazy si z nej požičať nemôže.
+712	Nie fyzika · autorova úvaha
+713	Čo ak je vedomie jedna veľká vlnová funkcia
+714	Stav častice opisuje vlnová funkcia: všetky možnosti naraz. Autor si myslí, že niečo podobné by mohlo platiť pre vedomie. Jedno spoločné, rozprestreté, so všetkými možnými „ja“ naraz.
+715	Rozprestretá vlna
+716	Narodenie ako kolaps
+717	Pri meraní sa vlna možností zbehne do jedného výsledku. V tomto obraze je narodenie taký kolaps: z rozprestretého vedomia sa stane jedno konkrétne „ja“ v jednom tele. Svet ho potom každú chvíľu drží na mieste.
+718	Vlna zbehnutá do jedného vrcholu
+719	Sen kolaps povolí. Smrť ho pustí.
+720	V spánku vnemy slabnú a „ja“ sa trochu rozplynie, preto sny nedržia tvar. Pri smrti sa vlna rozprestrie späť do celku. A z celku môže znova skolabovať inde, ako niekto iný.
+721	Vlna, ktorá sa rozplýva
+722	Nikto to nezmeral. Autor sám nevie, či tomu verí celé.
+723	Fyzika mu dala otázky a slová, nie odpoveď. Ak ťa cesta naučila jedno, tak rozlíšiť, čo je zmerané a čo je len pekná myšlienka. Toto je tá druhá.
+724	. (kvantová cesta, deň
+725	Ihrisko
+726	Späť
+727	Hraj sa, ako dlho chceš
+728	Všetky hračky zo zastávok, ktoré máš za sebou. Bez textu okolo.
+729	Zoraď od najmenšieho po najväčšie
+730	jadro atómu
+731	atóm
+732	molekula vody
+733	vírus
+734	bunka
+735	zrnko piesku
+736	človek
+737	Zem
+738	Slnko
+739	Mliečna cesta
+740	Zoraď fotóny od najslabšieho po najsilnejší
+741	rádiové vlny
+742	mikrovlny
+743	infračervené
+744	červené svetlo
+745	zelené svetlo
+746	modré svetlo
+747	röntgen
+748	gama
+749	Zoraď od najstaršieho objavu po najnovší
+750	kvantá energie (1900)
+751	fotón (1905)
+752	mačka v krabici (1935)
+753	Hawkingovo žiarenie (1974)
+754	Higgsov bozón (2012)
+755	fotka čiernej diery (2019)
+756	Zoraď od najchladnejšieho po najhorúcejšie
+757	prázdny vesmír
+758	tekutý dusík
+759	ľad
+760	tvoje telo
+761	povrch Slnka
+762	jadro Slnka
+763	Zoraď od najdávnejšieho po najnovšie
+764	veľký tresk
+765	najstaršie svetlo vesmíru
+766	prvé hviezdy
+767	vznik Slnka
+768	koniec dinosaurov
+769	prví ľudia
+770	prvý laser
+771	Zoraď sily od najslabšej po najsilnejšiu
+772	Slnko svieti, hoci je na to primálo horúce
+773	tunelovanie
+774	Neónka svieti len jednou farbou
+775	poschodia energie
+776	Neprepadneš sa cez stoličku
+777	pravidlo o dvojičkách
+778	Magnet sa vznáša nad schladenou keramikou
+779	supravodivosť
+780	Navigácia v mobile potrebuje opravu času
+781	relativita
+782	Laserový lúč sa nerozplynie ani po kilometroch
+783	kopírovanie fotónov
+784	Lekár vidí mozog bez jediného rezu
+785	spin jadier
+786	Skener spozná tekutinu vo fľaši
+787	chvenie molekúl
+788	Dve častice ladia cez pol sveta
+789	previazanie
+790	Pruhy zmiznú, keď sleduješ, kadiaľ častica letí
+791	meranie ruší superpozíciu
+792	Galaxie sa točia prirýchlo a nerozletia sa
+793	temná hmota
+794	Na horách ťa spáli slnko, aj keď mrzneš
+795	sila fotónu podľa farby
+796	Elektrón nemá miesto aj rýchlosť naraz
+797	neurčitosť
+798	Dve platne v prázdne sa samy pritiahnu
+799	chvenie prázdna
+800	Banán občas vyžiari pozitrón
+801	antihmota
+802	Čip v mobile prepína prúd miliardy ráz za sekundu
+803	tranzistor
+804	Čierna diera pomaly stráca hmotu
+805	Zlata je vo vesmíre málo
+806	zrážky mŕtvych hviezd
+807	Zo všetkých smerov prichádzajú slabé mikrovlny
+808	Všetky elektróny sú úplne rovnaké
+809	vlnky toho istého poľa
+810	Stlmené svetlo dopadá po bodkách
+811	fotóny
+812	Elektrón v atóme nemá dráhu
+813	oblak šancí
+814	Šípka medzi 0 a 1
+815	Protón sa skladá z troch menších častíc
+816	kvarky
+817	Schrödinger svojou mačkou kvantovku obhajoval
+818	Chcel ňou ukázať, aká absurdná mu pripadá.
+819	Elektrón obieha jadro po dráhe ako planéta
+820	Je to oblak šancí, dráhu nemá.
+821	Previazaním sa dá poslať správa rýchlejšie než svetlo
+822	Každý z dvojice vidí u seba len náhodu.
+823	Kvantový počítač skúša všetky odpovede naraz
+824	Necháva zlé odpovede, aby sa navzájom vyrušili.
+825	Pri teleportácii vznikne kópia
+826	Pôvodný stav pri tom zanikne.
+827	Gravitácia je najslabšia zo štyroch síl
+828	Vyhráva len vo veľkom, lebo sa všetka sčíta.
+829	Einstein dostal Nobelovu cenu za relativitu
+830	Dostal ju za vysvetlenie, ako svetlo vyráža elektróny.
+831	Svetlo dopadá po jednotlivých fotónoch
+832	Pri bežnom jase ich je priveľa, aby ich oko rozlíšilo.
+833	Pruhy zmiznú, len keď sa pozerá človek
+834	Stačí prístroj. Akákoľvek stopa o dráhe.
+835	Vákuum je úplné nič
+836	Polia v ňom ostávajú a nikdy nie sú celkom pokojné.
+837	Antihmota existuje len v teórii
+838	Lekári ju používajú pri vyšetrení PET.
+839	Čas na družici plynie inak než na Zemi
+840	GPS predbieha o 38 milióntin sekundy denne.
+841	Hawkingovo žiarenie už niekto zmeral
+842	Je to predpoveď. Je príliš slabé na dnešné prístroje.
+843	Vodík vo vode je skoro taký starý ako vesmír
+844	Vznikol krátko po veľkom tresku.
+845	Väčšinu vesmíru tvorí bežná hmota
+846	Len asi 5 percent. Zvyšok nepoznáme.
+847	Teóriu strún potvrdili pokusy
+848	Zatiaľ ju nepotvrdil žiadny.
+849	Mnoho svetov je nameraný fakt
+850	Je to výklad. Vetvy sa navzájom nevidia.
+851	Supravodič má nulový odpor
+852	Prúd v ňom tečie roky bez straty.
+853	Laser je len veľmi silná baterka
+854	Jeho fotóny sú presné kópie, baterka svieti náhodne.
+855	Magnetická rezonancia používa röntgen
+856	Používa magnet a rádiové vlny.
+857	Pri tunelovaní častica vyvŕta do steny dieru
+858	Stena ostane celá. Častica sa len s malou šancou ocitne za ňou.
+859	Neurčitosť spôsobujú nepresné prístroje
+860	Je to vlastnosť prírody, nie meradiel.
+861	Tvoje telo je z kvarkov u, d a elektrónov
+862	Tri druhy častíc na všetko, čo vidíš.
+863	Kvark sa dá vytiahnuť z protónu a pozorovať osamote
+864	Nikto nikdy nevidel kvark osamote.
+865	Každý prvok svieti vlastnými farbami
+866	Podľa nich vieme, z čoho sú hviezdy.
+867	Dva rovnaké elektróny môžu byť v tom istom stave
+868	Nemôžu. Preto je hmota pevná.
+869	Fotón modrého svetla je silnejší než červeného
+870	Farba je sila fotónu.
+871	Viac červeného svetla vyrazí z kovu viac elektrónov
+872	Slabé fotóny sa nesčítajú, nevyrazia žiadny.
+873	Každý elektrón vo vesmíre je rovnaký
+874	Sú to vlnky na tom istom poli.
+875	Častica a antičastica sa pri stretnutí zmenia na žiarenie
+876	Zmiznú a odletia dva fotóny.
+877	Vesmír sa rozpína čoraz pomalšie
+878	Rozpínanie sa zrýchľuje.
+879	Najstaršie svetlo je z čias, keď mal vesmír 380-tisíc rokov
+880	Dnes prichádza ako slabé mikrovlny.
+881	Železo v tvojej krvi vzniklo vo hviezdach
+882	Vo hviezdach, ktoré dávno vybuchli.
+883	Tranzistor je vypínač riadený napätím
+884	V mobile ich máš miliardy.
+885	Pri horizonte čiernej diery sa čas pre vzdialeného pozorovateľa zastaví
+886	Čím silnejšia gravitácia, tým pomalší čas.
+887	Kvantovú teóriu gravitácie už máme hotovú
+888	Je to jedna z najväčších otvorených úloh fyziky.
+889	Previazané častice majú jeden spoločný stav
+890	Preto ich výsledky spolu ladia.
+891	Skutočná mačka môže byť v superpozícii celé hodiny
+892	Okolie ju prezradí skôr, než žmurkneš.
+893	plné prvé poschodie a nič viac
+894	plné prvé aj druhé poschodie
+895	jediný elektrón na druhom poschodí
+896	jediný elektrón na treťom poschodí
+897	druhé poschodie zaplnené presne do polovice
+898	o jeden elektrón menej než plné druhé poschodie
+899	tri elektróny na druhom poschodí
+900	dva elektróny na treťom poschodí
+901	o jeden elektrón menej než plné tretie poschodie
+902	tretie poschodie zaplnené presne do polovice
+903	plné všetky tri poschodia
+904	voľné miesto, ťukni a zmeň súčiastku
+905	Poradie
+906	Ťukaj na položky v správnom poradí.
+907	Presne tak.
+908	Správne poradie:
+909	Čo je za tým
+910	Ktorý jav to vysvetľuje?
+911	Áno:
+912	Je to
+913	. Bolo to na
+914	. dni cesty.
+915	Pravda, alebo mýtus
+916	Pravda
+917	Mýtus
+918	Pravda.
+919	Mýtus.
+920	Postav atóm
+921	Postav atóm, ktorý má
+922	Uber
+923	Sedí. Je to
+924	Hľadaný atóm má
+925	elektrónov a je to
+926	Tipni si
+927	Stena je
+928	. Koľko zo 100 častíc sa ocitne za ňou?
+929	tvoj tip
+930	Stačí trafiť na ±
+931	. Pri tenkej stene prechádza zhruba pätina, pri hrubej skoro nič.
+932	Prešlo
+933	, tvoj tip bol
+934	V rámci tolerancie.
+935	Priemer pre túto stenu je okolo
+936	Nastav
+937	Natoč qubit tak, aby 0 padala v
+938	% meraní
+939	Natočenie qubitu
+940	Hore je istá 0, dole istá 1, v strede pol na pol. Percentá sa neukazujú, odhadni to zo šípky. Tolerancia ±
+941	Tvoja šípka dáva 0 v
+942	% meraní. Cieľ bol
+943	Ohni svetlo aspoň o
+944	° tak, aby čiernej diere ešte uniklo
+945	Čím bližšie mieriš, tým viac sa dráha ohne. O kúsok priveľa a svetlo spadne dnu.
+946	Dráha svetla pri čiernej diere
+947	Svetlo spadlo dnu. Hranica je pri 2,6-násobku polomeru horizontu.
+948	Dráha sa ohla o
+949	A uniklo.
+950	Treba aspoň
+951	Lúče
+952	Rozdeľ svetlo presne takto:
+953	Pusti svetlo
+954	Vyšlo:
+955	nič v lampách
+956	Ťukaj na ružové miesta
+957	pokus
+958	Biela dlaždica je zrkadlo, otočí lúč o roh. Fialová je delič, polovicu pustí rovno a polovicu pošle nabok. Ďalším ťuknutím súčiastku preklopíš.
+959	Sedí na
+960	. pokus.
+961	Tri pokusy sú preč. Cieľ bol
+962	od ľahkej po ťažkú
+963	od ťažkej po ľahkú
+964	na preskáčku
+965	Správne
+966	Vedľa
+967	Obťažnosť
+968	Zavrieť
+969	NEKONEČNO · ÚLOHA
+970	· SÉRIA
+971	VÝZVA DŇA ·
+972	Výsledok
+973	Ďalšia úloha
+974	Skontroluj
+975	Nekonečno
+976	Výzva dňa
+977	Najdlhšia séria bez chyby:
+978	Dnešná výzva išla
+979	Získané body:
+980	. Úroveň
+981	Úlohy sa skladajú samy, žiadne dve kolá nie sú rovnaké.
+982	Zajtra je nová. Čím vyššia úroveň, tým ťažšie úlohy dostaneš.
+983	Skopírované. Vlož to do správy.
+984	Skopíruj výsledok
+985	Nekonečný režim
+986	Domov
+987	kvantová cesta
+988	33 dní. Každý deň jedna vec, ktorá ti zmení pohľad na svet.
+989	Mačka, ktorá ide s tebou
+990	Ide s tebou mačka. Ako sa volá?
+991	mašľa
+992	Začať cestu
+993	Týždeň 1 · Svetlo a prvé čudá
+994	Týždeň 2 · Pravidlá, čo znejú ako podvod
+995	Týždeň 3 · Prázdno, antihmota a tvoj mobil
+996	Týždeň 4 · Kvantové stroje, čas a hviezdy
+997	Týždeň 5 · Okraj mapy
+998	Za mapou
+999	Tajná zastávka
+1000	Zamknuté
+1001	hotovo ·
+1002	dnešná zastávka · 2 minúty
+1003	otvorené
+1004	otvorí sa po 33 dňoch
+1005	otvorí sa zajtra
+1006	najprv deň
+1007	ty a
+1008	dni
+1009	dní
+1010	v kuse
+1011	Otvoriť tajnú zastávku
+1012	Pokračovať: deň
+1013	Na dnes hotovo. Ďalšia zastávka zajtra.
+1014	Celá cesta je za tebou.
+1015	dnes hotovo · zajtra nová
+1016	úlohy, ktoré sa skladajú samy · úroveň
+1017	Ihrisko ·
+1018	hračka
+1019	hračky
+1020	hračiek
+1021	Všetky dni sú otvorené · zamknúť späť
+1022	Otvoriť všetky dni naraz (na skúšanie)
+1023	Skopíruj dnešný fakt a pošli ho ďalej
+1024	Späť na ihrisko
+1025	Hotovo na dnes
+1026	Mám to, ďalej
+1027	Ďalej
+1028	kvantová cesta ·
+1029	nekonečno
+1030	výzva dňa

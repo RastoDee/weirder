@@ -1,0 +1,30 @@
+# Tri obrazy po 10. kole: merací prístroj so smerom (strelka), pole bez preťažených prirovnaní, priznané "tu neukážeme" (dni 20, 22). + náboj v 13. dni.
+import importlib.util, os
+_sp = importlib.util.spec_from_file_location('_k', os.path.join(os.path.dirname(__file__), '_k.py')); _m = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(_m)
+K = _m.loader('fxd8.py')
+S = lambda k, sk: (k, sk, None, None)
+F = [
+# ===== strelka a prístroj: dni 10, 11, 23
+S(K("Dve také častice sú každá na inom konci sveta"), "Dve také častice sú každá na inom konci sveta. Zmeriaš jednu a odpovie „po smere“. Čo odpovie tá druhá?"),
+S(K("Vždy opak, teda „dole“"), "Vždy opak, teda „proti“"),
+S(K("Častica je ako maličká strelka kompasu. Mieriť môže hocikam"), "Častica je ako maličká strelka kompasu. Merací prístroj má svoj smer a pýta sa strelky jedinú vec: mieriš po mojom smere, alebo proti? Odpoveď je vždy len jedna z tých dvoch. Dve častice, ktoré vznikli spolu, odpovedia rovnako natočenému prístroju vždy opačne. Fyzici tomu hovoria previazanie."),
+S(K("Strelka častice sa dá merať v troch rôznych smeroch"), "Merací prístroj sa dá natočiť tromi rôznymi smermi. To sú tri rôzne otázky a na každú častica odpovie po smere, alebo proti. Keď dostanú obe častice rovnakú otázku, odpovedia vždy opačne. To vieme zo včera. Bell sa spýtal: čo keď dostanú rôzne otázky?"),
+S(K("Čo ak si častice cestou nejako odkážu"), "Ostáva jedna možnosť: čo ak si častice cestou odkážu, akú otázku ktorá dostala? Žiadny odkaz nemôže letieť rýchlejšie než svetlo. Fyzici preto vybrali otázky náhodne až v poslednej chvíli, keď boli častice tak ďaleko od seba, že by odkaz nestihol doletieť. Vyšlo to rovnako ako predtým. V roku 2022 za to bola Nobelova cena."),
+S(K("Častica je ako maličká strelka kompasu, to vieš z 10. dňa"), "Častica je ako maličká strelka kompasu, to vieš z 10. dňa. Jej strelka môže mieriť hocikam. Pri teleportácii čaká na druhom mieste iná častica. Tá sa nastaví presne tak, ako mierila strelka pôvodnej častice. Pôvodná častica o svoje nastavenie pritom príde. Prenášaná častica sama nikam neletí."),
+S(K("Kam presne strelka mieri, nezistíš"), "Kam presne strelka mieri, nezistíš. Prístroj ti odpovie len po smere alebo proti a strelka sa pri tom navyše zmení. A čo nevieš zistiť, nevieš ani odkopírovať. Preto sa častica nedá jednoducho prečítať a poslať ďalej."),
+S(K("Odosielateľ a príjemca si vopred rozdelia dve previazané častice"), "Odosielateľ a príjemca si vopred rozdelia dve previazané častice z 10. dňa. Odosielateľ potom spraví jedno spoločné meranie na svojej polovici páru a na častici, ktorú chce preniesť. Dostane jednu zo štyroch možných odpovedí a pošle ju príjemcovi obyčajnou správou. Ten podľa nej pootočí svoju časticu a tá potom mieri presne ako pôvodná. Prečo to funguje, tu neukážeme."),
+S(K("Qubit je čiastočka a pri posielaní káblom sa ľahko stratí"), "Qubit je čiastočka a pri posielaní káblom sa ľahko stratí. Previazané páry sú všetky rovnaké, takže keď sa jeden cestou stratí, pošle sa ďalší. Až keď pár dorazí, qubit sa teleportuje, a sám pritom nikam necestuje. Prvé siete medzi mestami sa už skúšajú."),
+# ===== deň 13: náboj a magnet
+S(K("Druhá zo štyroch síl je elektrická"), "Druhá zo štyroch síl je elektrická. Pôsobí medzi časticami, ktoré majú náboj. Náboj je vlastnosť, s ktorou sa častica rodí: elektrón má záporný, protón kladný. Rovnaké náboje sa odtláčajú, opačné priťahujú. V bežných veciach je kladných aj záporných rovnako, a tak sa ich sily navonok vyrušia. Gravitácia sa nevyruší nikdy: všetko sa sčíta."),
+S(K("Elektróny sa odtláčajú, lebo majú rovnaký náboj. Aj to si"), "Magnetická sila nie je piata sila. Patrí k elektrickej a fyzici ich spolu volajú elektromagnetizmus. V magnete sú maličké strelky elektrónov z 10. dňa otočené rovnakým smerom, preto sa ich sila sčíta a nevyruší. Elektromagnetizmus drží elektróny pri jadre aj atómy pri sebe. Cítiš ho ako dotyk."),
+# ===== pole: dni 14, 15, 16
+S(K("Celý vesmír vypĺňa niečo neviditeľné, čomu fyzici hovoria pole"), "Celý vesmír vypĺňa niečo neviditeľné, čomu fyzici hovoria pole. Nemyslia tým pole s obilím. Predstav si ho ako hladinu vody, ktorá je všade. Každý elektrón je jedna vlnka na tejto hladine. Všetky elektróny sú úplne rovnaké. Prečo, to z obrázka s vodou nevidno: vychádza to až z výpočtov."),
+S(K("Wi-Fi je vlnenie poľa"), "Aj svetlo je vlnenie poľa"),
+S(K("Aj svetlo má svoje pole a fotón z 1. dňa je jeho vlnka"), "Aj svetlo má svoje pole. Fotón z 1. dňa je jedna jeho vlnka. Keď rozsvietiš lampu, vyrobíš v tom poli obrovské množstvo vlniek a tie sa rozletia po izbe."),
+S(K("Elektrón a pozitrón sú dve opačné vlnky v tom istom poli"), "Elektrón a pozitrón sú presné opaky. Keď sa stretnú, obe častice zaniknú. Nestratí sa však nič: ich hmota sa zmení na energiu a odletí ako fotóny. Že sa hmota vie zmeniť na energiu, hovorí Einsteinov vzorec E = mc². Prečo sa opaky zničia, vychádza z výpočtov, ktoré tu neukážeme."),
+S(K("Ani hladina bez vĺn nie je úplne pokojná"), "Pole bez častíc sa stále trošku chveje"),
+S(K("Vlnka je častica: dá sa spočítať a niekam letí"), "Čakal by si, že pole bez častíc je úplne nehybné. Nie je. Stále sa nepatrne chveje a zastaviť sa to nedá ničím. Častica to nie je: nedá sa to spočítať ani chytiť. Je to vlastnosť každého poľa. Fyzici ju najprv vypočítali a potom zmerali."),
+# ===== dni 20 a 22: priznane neukazujeme
+S(K("Elektróny sa odtláčajú, to vieš z 13. dňa"), "Elektróny sa odtláčajú, to vieš z 13. dňa. V silnom chlade sa však v niektorých látkach spoja do dvojíc. Dvojice sa správajú inak než osamelé elektróny: všetky tečú spolu ako jedna rieka a nárazy do atómov ich nezabrzdia. Prečo sa spoja a prečo tečú spolu, vysvetľuje kvantová fyzika výpočtom, ktorý tu neukážeme."),
+S(K("Trik je v tom, aby tá jedna odpoveď bola správna"), "Kým qubity nikto nemeria, počíta sa so všetkými možnosťami naraz. Trik je, aby na konci ostala tá správna. Na 3. deň sa vlny elektrónu niekde zosilnili a inde zrušili. Tu sa rovnako zrušia zlé odpovede a zosilní správna. Ako presne, tu neukážeme. Vieme to zatiaľ len pre pár druhov úloh."),
+]
