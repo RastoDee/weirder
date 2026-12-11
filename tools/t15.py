@@ -461,4 +461,8 @@ T15 = [
   "Skoro všetko robí jedna sila",
   "Almost everything is one force",
   None),
+ ("Nie podobný. Úplne rovnaký: váži rovnako",
+  "Nie podobný. Úplne rovnaký. Dve zrnká piesku sa vždy trošku líšia, dva elektróny nikdy: majú rovnakú hmotnosť aj rovnaký náboj. Líšiť sa môžu len tým, kde sú, ako rýchlo letia a kam mieri ich sever. Každý elektrón je totiž maličký magnet ako na 10. deň. Ako je to možné?",
+  "Not similar. Exactly the same. Two grains of sand always differ a little, two electrons never: same mass, same charge. They can differ only in where they are, how fast they fly and where their north points. Every electron is a tiny magnet, as on day 10. How can that be?",
+  "Nicht ähnlich. Völlig gleich. Zwei Sandkörner unterscheiden sich immer ein wenig, zwei Elektronen nie: gleiche Masse, gleiche Ladung. Sie können sich nur darin unterscheiden, wo sie sind, wie schnell sie fliegen und wohin ihr Nordpol zeigt. Jedes Elektron ist nämlich ein winziger Magnet wie am 10. Tag. Wie ist das möglich?"),
 ]
