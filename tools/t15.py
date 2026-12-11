@@ -465,4 +465,12 @@ T15 = [
   "Nie podobný. Úplne rovnaký. Dve zrnká piesku sa vždy trošku líšia, dva elektróny nikdy: majú rovnakú hmotnosť aj rovnaký náboj. Líšiť sa môžu len tým, kde sú, ako rýchlo letia a kam mieri ich sever. Každý elektrón je totiž maličký magnet ako na 10. deň. Ako je to možné?",
   "Not similar. Exactly the same. Two grains of sand always differ a little, two electrons never: same mass, same charge. They can differ only in where they are, how fast they fly and where their north points. Every electron is a tiny magnet, as on day 10. How can that be?",
   "Nicht ähnlich. Völlig gleich. Zwei Sandkörner unterscheiden sich immer ein wenig, zwei Elektronen nie: gleiche Masse, gleiche Ladung. Sie können sich nur darin unterscheiden, wo sie sind, wie schnell sie fliegen und wohin ihr Nordpol zeigt. Jedes Elektron ist nämlich ein winziger Magnet wie am 10. Tag. Wie ist das möglich?"),
+ ("Sú to vlnky v tom istom poli",
+  "Sú to vlnky na jednej neviditeľnej hladine, ktorá je všade",
+  "They are ripples on one invisible surface that is everywhere",
+  "Sie sind Wellen auf einer unsichtbaren Oberfläche, die überall ist"),
+ ("Líšia sa, len to nevieme zmerať",
+  "Všetky sú kópie jedného prvého elektrónu",
+  "They are all copies of one first electron",
+  "Sie sind alle Kopien eines ersten Elektrons"),
 ]

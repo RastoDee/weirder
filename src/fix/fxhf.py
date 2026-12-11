@@ -113,4 +113,6 @@ F = [
     ("Bob podľa nich upraví svoju polovicu. Má presne ten stav, aký mala Alica. Hmota neletela a kópia nevznikla.", "Bob podľa nich otočí svoju polovicu. Má presne to nastavenie, aké mal qubit u Alice. Qubit nikam neletel a kópia nevznikla.", "Following them, Bob turns his half. It has exactly the setting the qubit had at Alice's. The qubit went nowhere and no copy was made.", "Danach dreht Bob seine Hälfte. Sie hat genau die Einstellung, die das Qubit bei Alice hatte. Das Qubit reiste nirgendwohin, keine Kopie entstand."),
     ("Gravitácia sa nedá odtieniť", "Elektrická sila sa navonok vyruší. Gravitácia nie.", None, "Nur Gravitation summiert sich"),
     ("Dve sily pracujú len vnútri jadra", "Zvyšné dve sily majú dosah len vnútri jadra", "The other two forces reach only inside the nucleus", "Zwei Kräfte nur im Kern"),
+    ("Sú to vlnky na tom istom poli", "Sú to vlnky na jednej neviditeľnej hladine, ktorá je všade", "They are ripples on one invisible surface that is everywhere", "Sie sind Wellen auf einer unsichtbaren Oberfläche, die überall ist"),
+    ("Líšia sa, len to nevieme zmerať", "Všetky sú kópie jedného prvého elektrónu", "They are all copies of one first electron", "Sie sind alle Kopien eines ersten Elektrons"),
 ]
