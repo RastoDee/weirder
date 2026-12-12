@@ -42,6 +42,7 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - He tests in TestFlight with all days open (test switch) and needs a reset. (1 Dec)
 - Build numbers are TestFlight's, never Claude's own count. (4 Dec)
 - "rob test flight s tým, čo máš": a TestFlight build from main as it is, days 1–14 reviewed, later days half-way. (12 Dec)
+- No TestFlight with a half-reviewed day: "Testflight incl 20 den", then "Počkať na koniec 21. dňa" — the next build waits until day 21's review is finished. (12 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
