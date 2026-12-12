@@ -1549,4 +1549,8 @@ T15 = [
   "Každá látka zmení farbu svetla po svojom a podľa toho sa dá spoznať",
   None,
   None),
+ ("Obyčajný počítač počíta krok za krokom",
+  "Aj najrýchlejší počítač počíta krok za krokom. Rozlúštiť šifru, ktorou banka chráni tvoje platby, by mu trvalo dlhšie, než existuje vesmír.",
+  "Even the fastest computer works step by step. Cracking the code your bank uses to protect your payments would take it longer than the universe has existed.",
+  "Auch der schnellste Computer rechnet Schritt für Schritt. Den Code zu knacken, mit dem deine Bank deine Zahlungen schützt, würde länger dauern, als es das Universum gibt."),
 ]
