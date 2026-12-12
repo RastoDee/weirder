@@ -1389,4 +1389,8 @@ T15 = [
   "Je to obrovský magnet, silnejší než tie, čo dvíhajú autá na šrotovisku.",
   "It is a huge magnet, stronger than the ones that lift cars at a scrapyard.",
   "Es ist ein riesiger Magnet, stärker als die, die auf dem Schrottplatz Autos heben."),
+ ("Ľahneš si do tunela",
+  "Ľahneš si do úzkeho tunela, asi pol hodiny to hlasno búcha a lekár potom vidí tvoj mozog po tenkých vrstvách, ako krajce chleba.",
+  "You lie down in a narrow tunnel, it bangs loudly for about half an hour, and then the doctor sees your brain in thin layers, like slices of bread.",
+  "Du legst dich in einen engen Tunnel, etwa eine halbe Stunde lang hämmert es laut, und dann sieht das Ärzteteam dein Gehirn in dünnen Schichten, wie Brotscheiben."),
 ]
