@@ -505,4 +505,8 @@ T15 = [
   None,
   None,
   "Teilchen aus dem Zusammenstoß"),
+ ("Ťukaj do tmavého poľa.",
+  "Ťukaj do tmavej plochy. Každé ťuknutie dodá poľu energiu a vznikne na ňom jedna vlnka, jedna častica. Všetky sú rovnaké, lebo pole je len jedno.",
+  "Tap the dark area. Each tap gives the field energy and one ripple appears on it, one particle. They are all the same, because there is only one field.",
+  "Tippe auf die dunkle Fläche. Jedes Tippen gibt dem Feld Energie, und darauf entsteht eine Welle, ein Teilchen. Alle sind gleich, denn es gibt nur ein Feld."),
 ]
