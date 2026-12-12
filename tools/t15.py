@@ -641,4 +641,12 @@ T15 = [
   "Elektrón a pozitrón sú presné opaky. Keď sa stretnú, oba zaniknú. Celá ich hmotnosť sa zmení na energiu, zvyčajne na dva fotóny. Gram antihmoty s gramom hmoty dá toľko energie ako veľká elektráreň za dva dni. Lenže aj protón má opačný náboj než elektrón. Prečo spolu nezaniknú? Protón nie je opak elektrónu: je dvetisíckrát ťažší a je z kvarkov. Tak sa len priťahujú a tvoria atóm.",
   "The electron and the positron are exact opposites. When they meet, both vanish. All their mass turns into energy, usually two photons. A gram of antimatter with a gram of matter gives as much energy as a big power plant in two days. But a proton also has the opposite charge. Why don't they vanish? A proton is not the electron's opposite: it is 2,000 times heavier and made of quarks. So they only attract and form an atom.",
   "Elektron und Positron sind genaue Gegenstücke. Treffen sie sich, verschwinden beide. Ihre Masse wird zu Energie, meist zwei Photonen. Ein Gramm Antimaterie mit einem Gramm Materie gibt so viel Energie wie ein großes Kraftwerk in zwei Tagen. Auch ein Proton ist entgegengesetzt geladen. Warum verschwinden sie nicht? Es ist kein Gegenstück: zweitausendmal schwerer, aus Quarks. Sie ziehen sich nur an und bilden ein Atom."),
+ ("Vopred je dané len to, že budú opačné",
+  "Vopred vieš len to, že budú opačné",
+  "All you know in advance is that they will be opposite",
+  "Vorher weißt du nur, dass sie entgegengesetzt sind"),
+ ("Kam ukáže tvoja častica, nie je vopred dané.",
+  "Kam ukáže tvoja častica, nevie vopred povedať nikto. Zakaždým to vyjde inak. Isté je len to, že tá druhá ukáže opačne. Takto sa správajú previazané dvojice.",
+  "Nobody can say in advance where your particle will point. It comes out differently every time. Only one thing is certain: the other points the opposite way. That is how entangled pairs behave.",
+  "Wohin dein Teilchen zeigt, kann vorher niemand sagen. Es kommt jedes Mal anders heraus. Sicher ist nur, dass das andere umgekehrt zeigt. So verhalten sich verschränkte Paare."),
 ]
