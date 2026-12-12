@@ -1229,4 +1229,12 @@ T15 = [
   "Nabi a vybi bránu štyrikrát: 1, 0, 1, 0.",
   "Charge and discharge the gate four times: 1, 0, 1, 0.",
   "Lade und entlade das Gate viermal: 1, 0, 1, 0."),
+ ("Každé ťuknutie sú miliardy",
+  "Každé ťuknutie znamená miliardy prepnutí",
+  "Every tap means billions of flips",
+  "Jedes Tippen bedeutet Milliarden Schaltvorgänge"),
+ ("Keď ťukneš na displej, tranzistory",
+  "Keď ťukneš na displej, tranzistory sa spolu prepnú miliardykrát skôr, než sa obrazovka pohne. Celé to trvá kratšie než žmurknutie.",
+  "When you tap the screen, the transistors flip billions of times in total before the screen moves. It all takes less time than a blink.",
+  "Wenn du auf den Bildschirm tippst, schalten die Transistoren zusammen milliardenmal, bevor sich das Bild bewegt. Das dauert kürzer als ein Blinzeln."),
 ]
