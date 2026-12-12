@@ -9,8 +9,9 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 
 ## 2. State today
 - **iOS:** the app record "weirder." exists in App Store Connect (bundle id `app.weirder`, created by him on 1 Dec 2026).
-  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 38, days 13 and 14 after the card-by-card review
-  (weirder commit `c955ec8`).
+  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 39, days 1–14 after the strict second pass
+  (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
+  (`c955ec8`).
   Not sent to App Store review. To verify at the start: the newest build number in TestFlight.
 - **Android:** a debug APK and, on demand, a signed bundle are built on GitHub. Whether a Google Play listing exists is
   **not known** — ask him / check before planning a release.
@@ -26,6 +27,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   The job checks out `RastoDee/weirder` **main**, runs `npm ci`, `npx cap sync ios`, archives and uploads. The build number is
   the workflow's run number (`CURRENT_PROJECT_VERSION = github.run_number`) — read it, never count. One upload at a time.
   A commit marked `[bundle]` runs `weirder/asc_bundle.py` (bundle id and state), with `[testers]` also `asc_testers.py`.
+- In a fresh sandbox the first `bash src/all.sh` fails on a missing `/tmp/sel.json`: copy `tools/sel.json` there first.
+  The checks need `pip install playwright` (Chrome is at `/usr/bin/google-chrome`).
 - **Only empty commits** go to `weirder-ci`; never weirder code, never another branch of the Paintiano repo (CLAUDE.md rule 9).
 - **This repo's workflows** (on every push to main): `ios.yml` builds for the simulator (checks that the project compiles,
   no keys); `android.yml` builds a debug APK as an artifact; a commit marked `[aab]` builds the signed `.aab` for Google Play.
@@ -38,6 +41,7 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - He does not run git pushes himself; Claude writes to the repo. (1 Dec)
 - He tests in TestFlight with all days open (test switch) and needs a reset. (1 Dec)
 - Build numbers are TestFlight's, never Claude's own count. (4 Dec)
+- "rob test flight s tým, čo máš": a TestFlight build from main as it is, days 1–14 reviewed, later days half-way. (12 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
@@ -46,4 +50,4 @@ day in the app.
 ## 6. Open
 - Google Play: does a listing exist, who creates it, store texts and screenshots in SK/EN/DE.
 - App Store: store texts, screenshots, privacy answers, the first review — only when he decides the app is ready.
-- Release the next reviewed days to TestFlight when he asks (days 13–14 went out as build 38 on 12 Dec 2026).
+- Release the next reviewed days to TestFlight when he asks (days 13–14 went out as build 38, days 1–14 after the second pass as build 39, both 12 Dec 2026).
