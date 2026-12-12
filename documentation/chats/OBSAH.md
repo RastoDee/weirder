@@ -56,6 +56,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - Day 14, all cards, as in OPONENTURA.md "Kolo 4". (11–12 Dec: "Y")
 - Day 15, all cards (12 Dec), as in OPONENTURA.md "Kolo 4".
 - "Vlnky poľa", never "na poli"/"v poli" (sounds like a grain field; a field fills a volume, not a surface). (12 Dec)
+- The water surface is only a picture ("ako"); the real field fills all space. Introduced once (D14 K3), said once to be flat (D14 K4); never mix picture and reality. (12 Dec)
 - Day 16 from 12 Dec, card by card, as in OPONENTURA.md "Kolo 4".
 - Not many references to other days on one card ("prepchaté"); a word may be repeated when it means something there. (12 Dec)
 - One word for the thing: "častica" everywhere; "čiastočky" only once, on day 2 card 6, where the word is introduced ("Fyzici takým čiastočkám hovoria častice."). (12 Dec: "Yes")
