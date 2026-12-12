@@ -1469,4 +1469,8 @@ T15 = [
   "Stačí mráz mínus 196 stupňov a niektoré látky sa začnú správať úplne inak.",
   "A frost of minus 196 degrees is enough, and some materials start behaving completely differently.",
   "Ein Frost von minus 196 Grad genügt, und manche Stoffe verhalten sich plötzlich ganz anders."),
+ ("Fyzici polejú keramiku",
+  "Fyzici polejú keramiku tekutým dusíkom. Dusík je plyn, ktorého je vo vzduchu najviac. Pri mínus 196 stupňoch sa zmení na tekutinu. Potom nad keramiku podržia magnet a pustia ho. To, čo sa stane, vyzerá ako trik.",
+  "Physicists pour liquid nitrogen over a piece of ceramic. Nitrogen is the gas air has most of. At minus 196 degrees it turns into a liquid. Then they hold a magnet above the ceramic and let go. What happens looks like a trick.",
+  "Physiker übergießen Keramik mit flüssigem Stickstoff. Stickstoff ist das Gas, von dem die Luft am meisten enthält. Bei minus 196 Grad wird er flüssig. Dann halten sie einen Magneten über die Keramik und lassen los. Was passiert, sieht aus wie ein Trick."),
 ]
