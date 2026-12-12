@@ -1565,4 +1565,8 @@ T15 = [
   "Skúša naraz všetky možné odpovede",
   "It tries all possible answers at once",
   "Er probiert alle möglichen Antworten gleichzeitig"),
+ ("Molekula sa chveje ako závažia na pružinách",
+  "Atómy v molekule kmitajú ako závažia na pružinách",
+  "Atoms in a molecule vibrate like weights on springs",
+  "Atome im Molekül schwingen wie an Federn"),
 ]

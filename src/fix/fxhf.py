@@ -318,4 +318,5 @@ F = [
     ("Vo všetkom, je len rýchlejší", "Je rýchlejší vo všetkom, aj v hrách", "It is faster at everything, even games", "Er ist in allem schneller, sogar bei Spielen"),
     ("Len v niektorých druhoch úloh", "Je lepší len v určitých druhoch úloh", "It is better only at certain kinds of problems", "Er ist nur bei bestimmten Arten von Aufgaben besser"),
     ("Skúša všetky odpovede naraz", "Skúša naraz všetky možné odpovede", "It tries all possible answers at once", "Er probiert alle möglichen Antworten gleichzeitig"),
+    ("Molekula je ako závažia na pružinách", "Atómy v molekule kmitajú ako závažia na pružinách", "Atoms in a molecule vibrate like weights on springs", "Atome im Molekül schwingen wie an Federn"),
 ]
