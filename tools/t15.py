@@ -1457,4 +1457,12 @@ T15 = [
   "Presne. Rádiové vlny vysielajú jadrá vodíka a tie sú hlavne vo vode.",
   "Exactly. The radio waves come from hydrogen nuclei, and those are mostly in water.",
   "Genau. Die Radiowellen kommen von Wasserstoffkernen, und die stecken vor allem im Wasser."),
+ ("Jadrá vodíka v tele sú maličké magnety a prístroj",
+  "Jadrá vodíka v tele sú maličké magnety a prístroj z ich rádiových vĺn poskladá obraz.",
+  "The hydrogen nuclei in your body are tiny magnets, and the machine builds an image from their radio waves.",
+  "Wasserstoffkerne im Körper sind winzige Magnete, und das Gerät baut aus ihren Radiowellen ein Bild."),
+ ("Devätnásta hviezda.",
+  "Devätnásta hviezda. Vlastnosť, ktorá z protónu robí magnet, sa volá spin.",
+  "Nineteenth star. The property that makes a proton a magnet is called spin.",
+  "Neunzehnter Stern. Die Eigenschaft, die ein Proton zum Magneten macht, heißt Spin."),
 ]
