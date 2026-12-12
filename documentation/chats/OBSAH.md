@@ -17,7 +17,7 @@ new picture: agree the text, then hand the picture to Kresby.
   In TestFlight since 5 Dec 2026 (run after weirder commit `0911552`).
 - **Round 4 — his review of days 12–33, card by card (from 5 Dec 2026):** day 12 he answered "Okay" to the whole day; day 13
   went card by card, three cards changed (4, 5, 8). Day 14 (12 Dec) changed almost every card. Days 13 and 14 go to TestFlight together.
-- **Where to go on:** day 14 done (12 Dec); day 15 done and on `main` (12 Dec, not yet in TestFlight); day 16 done and on `main` (12 Dec, not yet in TestFlight); days 17, 18 and 19 done and on `main` (12 Dec, not yet in TestFlight); day 20 cards 1–6 agreed and on `main`; card 7 is next. Day 12: he later said he had not wanted to
+- **Where to go on:** day 14 done (12 Dec); day 15 done and on `main` (12 Dec, not yet in TestFlight); day 16 done and on `main` (12 Dec, not yet in TestFlight); days 17, 18 and 19 done and on `main` (12 Dec, not yet in TestFlight); day 20 cards 1–6 agreed and on `main` (K4/K5 reworked again 12 Dec); card 7 is next. Day 12: he later said he had not wanted to
   move on yet — ask him once whether to go through day 12 card by card.
 
 ## 3. How it works
