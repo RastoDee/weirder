@@ -1477,4 +1477,8 @@ T15 = [
   "Vznáša sa vo vzduchu",
   "It floats in the air",
   "Es schwebt in der Luft"),
+ ("Odpor je to, čo brzdí",
+  "Odpor je to, čo brzdí elektrický prúd. Časť energie prúdu sa pritom mení na teplo. Látky, ktoré po schladení odpor stratia úplne, sa volajú supravodiče. Patrí k nim ortuť, ale aj zvláštna keramika, ktorá inak vedie prúd zle. A magnet sa nad nimi vznáša: supravodič nepustí pole magnetu dnu a odtláča ho.",
+  "Resistance is what slows electric current down. Part of the current's energy turns into heat. Materials that lose their resistance completely when cooled are called superconductors. Mercury is one, but so is an odd ceramic that otherwise conducts poorly. And a magnet floats above them: the superconductor keeps the magnet's field out and pushes it away.",
+  "Widerstand bremst den elektrischen Strom. Ein Teil der Energie des Stroms wird dabei zu Wärme. Stoffe, die beim Abkühlen den Widerstand ganz verlieren, heißen Supraleiter. Dazu gehört Quecksilber, aber auch eine seltsame Keramik, die sonst schlecht leitet. Und ein Magnet schwebt über ihnen: Der Supraleiter lässt das Feld des Magneten nicht hinein und drückt es weg."),
 ]
