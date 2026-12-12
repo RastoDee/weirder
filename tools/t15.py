@@ -549,4 +549,12 @@ T15 = [
   "Opak elektrónu sa volá pozitrón. Má rovnakú hmotnosť ako elektrón, ale opačný náboj. Je to antičastica elektrónu. Kde ju nájdeš? Napríklad v banáne. Je v ňom draslík. Raz za čas v jednom z jeho jadier premení slabá sila z 13. dňa protón na neutrón a vyletí pozitrón. Banán tak vystrelí asi jeden pozitrón za hodinu či dve.",
   "The electron's opposite is called a positron. It has the same mass as an electron but the opposite charge. It is the electron's antiparticle. Where can you find one? In a banana, for example. It contains potassium. Now and then, in one of its nuclei, the weak force from day 13 turns a proton into a neutron, and a positron flies out. So a banana fires about one positron every hour or two.",
   "Das Gegenstück des Elektrons heißt Positron: gleiche Masse, entgegengesetzte Ladung. Es ist das Antiteilchen des Elektrons. Wo findest du eins? Etwa in einer Banane. Darin ist Kalium. Ab und zu macht in einem seiner Kerne die schwache Kraft vom 13. Tag aus einem Proton ein Neutron, und ein Positron fliegt heraus. Etwa eins pro ein, zwei Stunden."),
+ ("Elektrón má záporný náboj, pozitrón kladný. Hmotnosť majú",
+  "Elektrón je záporný, pozitrón kladný. Takýto opak má každá častica. Protón aj neutrón sú z kvarkov z 12. dňa a aj kvarky majú opaky, antikvarky. Z nich je antiprotón: hmotnosť má ako protón, náboj záporný. Z antikvarkov je aj antineutrón, hoci neutrón náboj nemá. Fyzici už k antiprotónu pripojili pozitrón. Vznikol atóm antivodíka.",
+  "The electron is negative, the positron positive. Every particle has such an opposite. Protons and neutrons are made of quarks from day 12, and quarks have opposites: antiquarks. They make the antiproton, with a proton's mass but negative, and the antineutron, though the neutron has no charge. A positron joined to an antiproton makes antihydrogen.",
+  "Das Elektron ist negativ, das Positron positiv. So ein Gegenstück hat jedes Teilchen. Protonen und Neutronen sind aus Quarks vom 12. Tag, und Quarks haben Gegenstücke: Antiquarks. Daraus sind das Antiproton, mit Protonenmasse, aber negativ, und das Antineutron, obwohl das Neutron ungeladen ist. Positron plus Antiproton ergibt Antiwasserstoff."),
+ ("Antičastica: rovnaká hmotnosť, opačný náboj",
+  None,
+  None,
+  "Gleiche Masse, umgekehrte Ladung"),
 ]
