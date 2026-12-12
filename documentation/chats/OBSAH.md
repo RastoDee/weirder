@@ -17,7 +17,7 @@ new picture: agree the text, then hand the picture to Kresby.
   In TestFlight since 5 Dec 2026 (run after weirder commit `0911552`).
 - **Round 4 — his review of days 12–33, card by card (from 5 Dec 2026):** day 12 he answered "Okay" to the whole day; day 13
   went card by card, three cards changed (4, 5, 8). Day 14 (12 Dec) changed almost every card. Days 13 and 14 go to TestFlight together.
-- **Where to go on:** day 14 done (12 Dec); day 15 done and on `main` (12 Dec, not yet in TestFlight); day 16 done and on `main` (12 Dec, not yet in TestFlight); days 17, 18 and 19 done and on `main` (12 Dec, not yet in TestFlight); day 20 cards 1–4 agreed and on `main`; card 5 is next. Day 12: he later said he had not wanted to
+- **Where to go on:** day 14 done (12 Dec); day 15 done and on `main` (12 Dec, not yet in TestFlight); day 16 done and on `main` (12 Dec, not yet in TestFlight); days 17, 18 and 19 done and on `main` (12 Dec, not yet in TestFlight); day 20 cards 1–5 agreed and on `main`; card 6 is next. Day 12: he later said he had not wanted to
   move on yet — ask him once whether to go through day 12 card by card.
 
 ## 3. How it works
@@ -72,7 +72,7 @@ open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording 
 ## 6. Open
 - Round 4: days 14–33 card by card with him (day 17 from card 11), and day 12 if he wants.
 - Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5"). The strict second pass of days 1–14 (every card and toy read as a 12-year-old and as a 25-year-old layperson, findings per day, his Y per day) is done and on main, 12 Dec. He will say when the same pass starts from day 15 on; until then the other content thread works card by card. The EN/DE-only wording items from the first list are fixed too (his word: "oprav určite").
-- Round 4: days 14–33 card by card with him (day 20 from card 5), and day 12 if he wants.
+- Round 4: days 14–33 card by card with him (day 20 from card 6), and day 12 if he wants.
 - Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5"). The strict second pass of days 1–14 (every card and toy read as a 12-year-old and as a 25-year-old layperson, findings per day, his Y per day) is done and on main, 12 Dec. He will say when the same pass starts from day 15 on; until then the other content thread works card by card. Still open from the first list: a few EN/DE-only wording items (he has not answered whether to fix them).
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
