@@ -1433,4 +1433,12 @@ T15 = [
   "Zapni magnet a pošli rádiové vlny.",
   "Switch on the magnet and send radio waves.",
   "Schalte den Magneten ein und sende Radiowellen."),
+ ("Preto tam nesmieš s kovom",
+  "Do prístroja nesmieš ísť s kovom",
+  "You must not go into the machine with metal",
+  "Mit Metall darfst du nicht ins Gerät"),
+ ("Magnet v prístroji je desaťtisíce",
+  "Magnet prístroja je desaťtisíckrát silnejší než magnet Zeme, ktorý otáča strelkou kompasu. Kľúče alebo nožnice by k sebe strhol ako strelu. Rádiové vlny pritom telu neškodia, nie je to žiarenie ako pri röntgene.",
+  "The machine's magnet is tens of thousands of times stronger than the Earth's magnet, which turns a compass needle. It would yank keys or scissors towards it like bullets. The radio waves do the body no harm; it is not radiation like an X-ray.",
+  "Der Magnet des Geräts ist zehntausendmal stärker als der Magnet der Erde, der die Kompassnadel dreht. Schlüssel oder Scheren würde er wie Geschosse anziehen. Die Radiowellen schaden dem Körper nicht, es ist keine Strahlung wie beim Röntgen."),
 ]
