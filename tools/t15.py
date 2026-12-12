@@ -509,4 +509,8 @@ T15 = [
   "Ťukaj do tmavej plochy. Každé ťuknutie dodá poľu energiu a vznikne na ňom jedna vlnka, jedna častica. Všetky sú rovnaké, lebo pole je len jedno.",
   "Tap the dark area. Each tap gives the field energy and one ripple appears on it, one particle. They are all the same, because there is only one field.",
   "Tippe auf die dunkle Fläche. Jedes Tippen gibt dem Feld Energie, und darauf entsteht eine Welle, ein Teilchen. Alle sind gleich, denn es gibt nur ein Feld."),
+ ("Aj svetlo má svoje pole. Fotón z 1. dňa",
+  "Aj svetlo má svoje pole, iné než elektróny. Je to to isté pole, ktoré je okolo magnetu. Fotón z 1. dňa je jedna jeho vlnka. Keď rozsvietiš lampu, vyrobí v tom poli obrovské množstvo vlniek a tie sa rozletia po izbe.",
+  "Light has its own field too, a different one from electrons. It is the same field that is around a magnet. The photon from day 1 is one ripple of it. When you switch on a lamp, it makes a huge number of ripples in that field, and they fly all over the room.",
+  "Auch Licht hat sein eigenes Feld, ein anderes als die Elektronen. Es ist dasselbe Feld, das einen Magneten umgibt. Das Photon vom 1. Tag ist eine Welle darin. Wenn du eine Lampe einschaltest, erzeugt sie in diesem Feld riesig viele Wellen, und die fliegen durchs Zimmer."),
 ]
