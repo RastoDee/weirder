@@ -57,6 +57,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - Day 15 from 12 Dec, card by card, as in OPONENTURA.md "Kolo 4".
 - Not many references to other days on one card ("prepchaté"); a word may be repeated when it means something there. (12 Dec)
 - One word for the thing: "častica" everywhere; "čiastočky" only once, on day 2 card 6, where the word is introduced ("Fyzici takým čiastočkám hovoria častice."). (12 Dec: "Yes")
+- Never "sever častice": first the tiny magnet, then "severný pól" of that magnet, everywhere. (12 Dec: "Nemôže byť sever častice. Musí to byť konzistentné.")
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
