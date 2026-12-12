@@ -158,7 +158,7 @@ W.cold = SL('Teplota', 0, function (v) {
   var T = Math.round(20 - v * 2.16), sc = T <= -181;
   var g = '<rect x="70" y="128" width="180" height="26" rx="6" fill="' + (sc ? '#8CD3FF' : '#77778C') + '"/><g' + (sc ? ' class="flo"' : '') + '><rect x="120" y="' + (sc ? 70 : 102) + '" width="80" height="26" rx="6" fill="#FF5CA8"/>' + txt(160, sc ? 88 : 120, 'magnet', 12, '#0A0A0F') + '</g>' + txt(160, 146, 'keramika', 12, '#0A0A0F');
   if (sc) g += '<path d="M110 120q50-30 100 0M96 124q64-48 128 0" stroke="#C8FF3E" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>';
-  return { svg: g, big: [T + ' °C', sc ? 'odpor: nula' : 'odpor: bežný'], say: sc ? 'Pod −181 °C sa elektróny spoja do párov a tečú bez akéhokoľvek odporu. Magnetické pole do keramiky nevnikne a magnet sa vznáša. Žiadny trik.' : T > -100 ? 'Obyčajná keramika. Magnet na nej leží. Chlaď ďalej.' : 'Stále nič. Zmena nepríde postupne, príde naraz.' };
+  return { svg: g, big: [T + ' °C', sc ? 'odpor: nula' : 'odpor: bežný'], say: sc ? 'Pod −181 °C sa elektróny spoja do dvojíc a tečú bez odporu. Pole magnetu do keramiky nevnikne a magnet sa vznáša. Žiadny trik.' : T > -100 ? 'Keramika zatiaľ vedie prúd zle a magnet na nej leží. Chlaď ďalej.' : 'Stále nič. Zmena nepríde postupne, príde naraz.' };
 });
 // 21 podpis molekuly
 var RS = [['voda', [[60, 20], [250, 70]]], ['alkohol', [[70, 62], [120, 30], [180, 44], [240, 70]]], ['odlakovač', [[50, 70], [110, 24], [150, 50], [215, 36]]]], RU = [1, 2, 0];
