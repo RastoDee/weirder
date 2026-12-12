@@ -1121,4 +1121,8 @@ T15 = [
   "Ako môže fungovať niečo také maličké?",
   "How can something so tiny work?",
   "Wie kann etwas so Winziges funktionieren?"),
+ ("Fotky, hudba aj táto appka sú zapísané",
+  "Fotky, hudba aj táto appka sú v mobile zapísané ako dlhé rady núl a jednotiek. Mobil s nimi počíta tak, že prepína maličké vypínače. Zapnutý vypínač je jednotka, vypnutý nula.",
+  "Photos, music and this app are stored in your phone as long rows of zeros and ones. The phone computes with them by flipping tiny switches. A switch that is on is a one, off is a zero.",
+  "Fotos, Musik und diese App sind im Handy als lange Reihen aus Nullen und Einsen gespeichert. Das Handy rechnet damit, indem es winzige Schalter umlegt. Ein eingeschalteter Schalter ist eine Eins, ein ausgeschalteter eine Null."),
 ]
