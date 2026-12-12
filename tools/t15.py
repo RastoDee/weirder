@@ -1545,4 +1545,8 @@ T15 = [
   "Vozidlo Perseverance jazdí po Marse od roku 2021. Svieti laserom na kamene a podľa vráteného svetla zisťuje, z čoho sú. Na Zemi sa takto overujú lieky, drahokamy aj pravosť obrazov: farby starých majstrov majú iné molekuly než dnešné.",
   "The Perseverance rover has been driving on Mars since 2021. It shines a laser at rocks and works out from the returning light what they are made of. On Earth this is how medicines, gems and even paintings are checked: old masters' paints have different molecules from today's.",
   "Der Rover Perseverance fährt seit 2021 auf dem Mars. Er leuchtet mit einem Laser auf Steine und erkennt am zurückkommenden Licht, woraus sie sind. Auf der Erde prüft man so Medikamente, Edelsteine und die Echtheit von Gemälden: Die Farben alter Meister haben andere Moleküle als heutige."),
+ ("Každá látka zmení farbu svetla po svojom, a podľa",
+  "Každá látka zmení farbu svetla po svojom a podľa toho sa dá spoznať",
+  None,
+  None),
 ]
