@@ -1377,4 +1377,12 @@ T15 = [
   "Presne. Šikmé fotóny unikli bokom už medzi zrkadlami. Ostali len tie, ktoré letia skoro rovnakým smerom.",
   "Exactly. The slanted photons escaped sideways already between the mirrors. Only those flying in almost the same direction remained.",
   "Genau. Schräge Photonen entkamen schon zwischen den Spiegeln seitlich. Übrig blieben nur die, die fast in dieselbe Richtung fliegen."),
+ ("V laseri sú všetky fotóny",
+  "V laseri majú všetky fotóny rovnakú farbu aj smer.",
+  "In a laser all photons have the same colour and direction.",
+  "Im Laser haben alle Photonen dieselbe Farbe und Richtung."),
+ ("Osemnásta hviezda.",
+  "Osemnásta hviezda. Jeden fotón vyláka kópiu, tá ďalšiu, a vznikne lúč.",
+  "Eighteenth star. One photon coaxes out a copy, that one another, and a beam is born.",
+  "Achtzehnter Stern. Ein Photon lockt eine Kopie hervor, diese die nächste, und ein Strahl entsteht."),
 ]
