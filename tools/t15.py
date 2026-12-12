@@ -701,4 +701,12 @@ T15 = [
   "Oba zanikli. Namiesto nich odleteli opačnými smermi dva fotóny. Presne tieto dvojice zachytáva nemocničný prístroj, ktorý hľadá nádory.",
   "Both vanished. In their place, two photons flew off in opposite directions. These are exactly the pairs a hospital scanner catches when it looks for tumours.",
   "Beide sind verschwunden. An ihrer Stelle flogen zwei Photonen in entgegengesetzte Richtungen davon. Genau diese Paare fängt ein Klinikgerät auf, das Tumore sucht."),
+ ("Pacient dostane látku podobnú cukru",
+  "Pacient dostane látku podobnú cukru, ktorá vysiela pozitróny. Mnohé nádory rýchlo rastú a spotrebujú viac cukru než zdravé tkanivo, a tak sa v nich tej látky nahromadí najviac. Každý pozitrón hneď narazí na niektorý elektrón v tele a obe častice zaniknú. Dva fotóny odletia takmer opačnými smermi. Prístroj okolo pacienta ich zachytí naraz. Jeden pár ukáže len čiaru, na ktorej to miesto leží. Z miliónov čiar prístroj poskladá obraz. Kde sa ich kríži najviac, tam je nádor.",
+  "The patient gets a sugar-like substance that gives off positrons. Many tumours grow fast and use more sugar, so most of it gathers there. Each positron soon hits an electron and both vanish. Two photons fly off in nearly opposite directions. A scanner around the patient catches both at once. One pair only shows a line the spot lies on. From millions of lines the scanner builds a picture. Where most cross, there is the tumour.",
+  "Der Patient bekommt einen zuckerähnlichen Stoff, der Positronen aussendet. Viele Tumore wachsen schnell und brauchen mehr Zucker, also sammelt er sich dort. Jedes Positron trifft bald ein Elektron, beide verschwinden. Zwei Photonen fliegen fast entgegengesetzt davon, ein Gerät fängt beide zugleich. Ein Paar zeigt nur eine Linie. Aus Millionen Linien entsteht ein Bild. Wo sich die meisten kreuzen, ist der Tumor."),
+ ("Lekári ňou hľadajú nádory",
+  None,
+  None,
+  "Ärzte finden so Tumore"),
 ]
