@@ -473,4 +473,12 @@ T15 = [
   "Všetky sú kópie jedného prvého elektrónu",
   "They are all copies of one first electron",
   "Sie sind alle Kopien eines ersten Elektrons"),
+ ("Sú to vlnky na jednej neviditeľnej hladine",
+  "Sú to vlnky na jednej neviditeľnej vodnej hladine, ktorá je všade",
+  "They are ripples on one invisible water surface that is everywhere",
+  "Sie sind Wellen auf einer unsichtbaren Wasseroberfläche, die überall ist"),
+ ("Celý vesmír vypĺňa niečo neviditeľné, čomu fyzici hovoria pole.",
+  "Celý vesmír vypĺňa niečo neviditeľné, čomu fyzici hovoria pole. Nemyslia tým pole s obilím. Predstav si ho ako hladinu vody, ktorá je všade. Každý elektrón je kúsok vlnenia na tejto hladine. Preto na 3. deň letel elektrón ako vlna. A všetky elektróny vesmíru sú vlnky na jednej a tej istej hladine. Hmotnosť a náboj nemá každá vlnka vlastné. Určuje ich hladina, a tá je len jedna. Preto majú všetky elektróny presne rovnakú hmotnosť aj náboj.",
+  "The whole universe is filled with something invisible that physicists call a field. Not a field of wheat. Picture it as a water surface that is everywhere. Every electron is a bit of rippling on it. That is why on day 3 the electron flew like a wave. All electrons in the universe ripple on one and the same surface. No ripple has its own mass and charge. The surface sets them, and there is only one. So all electrons have exactly the same mass and charge.",
+  "Das Universum erfüllt etwas Unsichtbares: ein Feld, aber kein Getreidefeld. Stell es dir als Wasseroberfläche vor, die überall ist. Jedes Elektron ist ein Stück Welle darauf. Darum flog es am 3. Tag wie eine Welle. Masse und Ladung hat keine Welle für sich. Die legt die Oberfläche fest, und für alle Elektronen ist es dieselbe. Darum sind alle gleich."),
 ]
