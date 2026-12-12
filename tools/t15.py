@@ -709,4 +709,12 @@ T15 = [
   None,
   None,
   "Ärzte finden so Tumore"),
+ ("Celá Zem ťahá magnetku dole gravitáciou. Magnetka sa drží",
+  "Fyzici poznajú len štyri sily. Prvá je gravitácia: ťahá magnetku dole. Druhá je elektrická sila. Magnetická sila, ktorá magnetku drží na chladničke, nie je ďalšia sila, len iná podoba elektrickej. K tretej a štvrtej sa dostaneme o pár kariet ďalej. Dva protóny sa elektricky odtláčajú a gravitáciou priťahujú. Odtláčanie je silnejšie toľkokrát, že to číslo má 36 núl.",
+  "Physicists know only four forces. The first is gravity: it pulls the magnet down. The second is the electric force. Magnetic force, which holds the magnet on the fridge, is not another force, just another form of the electric one. The third and fourth come a few cards on. Two protons push apart electrically and pull together by gravity. The push is stronger by a factor with 36 zeros.",
+  "Physiker kennen nur vier Kräfte. Die erste ist die Gravitation. Die zweite ist die elektrische Kraft. Die Magnetkraft am Kühlschrank ist keine weitere, nur eine andere Form von ihr. Die dritte und vierte folgen in ein paar Karten. Zwei Protonen stoßen sich elektrisch ab, die Gravitation zieht sie an. Das Abstoßen ist um einen Faktor mit 36 Nullen stärker."),
+ ("Gravitácia je zďaleka najslabšia zo štyroch síl",
+  None,
+  None,
+  "Gravitation: die weitaus schwächste Kraft"),
 ]
