@@ -913,4 +913,8 @@ T15 = [
   None,
   None,
   "Eine Regel der Natur für alle Elektronen: Jedes Stockwerk hat nur wenige Zimmer, und zwei Elektronen dürfen nicht im selben wohnen. Ein Zimmer ist hier kein Ort. Es ist eine der Möglichkeiten, die ein Elektron im Stockwerk hat. Zwei können nicht dieselbe wählen. Sind die unteren Zimmer besetzt, muss das nächste Elektron weiter oben wohnen."),
+ ("Tvoja ruka aj stolička sú z atómov s oblakmi elektrónov",
+  None,
+  None,
+  "Hand und Stuhl bestehen aus Atomen mit Elektronenwolken um die Kerne. Berühren sie sich, treffen zuerst diese Wolken aufeinander. Jedes Elektron hat eine elektrische Ladung. Ladung ist eine Eigenschaft des Teilchens: positiv oder negativ. Gleiche stoßen sich ab, ungleiche ziehen sich an, wie die Pole zweier Magnete. Elektronen sind alle negativ, also stoßen sie sich ab. Dazu hilft eine Regel der Natur, siehe nächste Karte. Beides spürst du als Berührung."),
 ]
