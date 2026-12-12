@@ -88,7 +88,7 @@ T15 = [
  ("Opak elektrónu sa volá pozitrón.",
   "Opak elektrónu sa volá pozitrón. Váži rovnako ako elektrón, ale má opačný náboj. Takým opakom sa hovorí antičastice a hmote z nich antihmota. V banáne je draslík. Raz za čas v jednom z jeho jadier premení slabá sila z 13. dňa protón na neutrón a vyletí pozitrón. Banán tak vystrelí asi jeden pozitrón za hodinu či dve.",
   "The opposite of the electron is called the positron. It weighs the same as an electron but has the opposite charge. Such opposites are called antiparticles, and matter made of them is antimatter. A banana contains potassium. Now and then, in one of its nuclei, the weak force from day 13 turns a proton into a neutron, and a positron flies out. So a banana fires roughly one positron every hour or two.",
-  "Das Gegenstück des Elektrons heißt Positron. Es wiegt gleich viel, ist aber entgegengesetzt geladen. Solche Gegenstücke heißen Antiteilchen, Materie aus ihnen Antimaterie. Eine Banane enthält Kalium. Ab und zu macht darin die schwache Kraft vom 13. Tag aus einem Proton ein Neutron, und ein Positron fliegt heraus. Etwa alle ein, zwei Stunden."),
+  "Das Gegenstück des Elektrons heißt Positron: gleiche Masse, entgegengesetzte Ladung. Es ist das Antiteilchen des Elektrons. Wo findest du eins? Etwa in einer Banane. Darin ist Kalium. Ab und zu macht in einem seiner Kerne die schwache Kraft vom 13. Tag aus einem Proton ein Neutron, und ein Positron fliegt heraus. Etwa eins pro ein, zwei Stunden."),
  ("Elektrón má záporný náboj, pozitrón kladný.",
   "Elektrón má záporný náboj, pozitrón kladný. Hmotnosť majú presne rovnakú. Svoje opaky majú aj kvarky, antikvarky. Preto má svoj opak aj neutrón, hoci nemá náboj: antineutrón je zložený z antikvarkov. Z pozitrónov a antiprotónov už fyzici poskladali aj atómy antivodíka.",
   "The electron has negative charge, the positron positive. Their mass is exactly the same. Quarks have opposites too, antiquarks. That is why even the neutron has an opposite, though it has no charge: the antineutron is made of antiquarks. Physicists have even built atoms of antihydrogen from positrons and antiprotons.",
@@ -545,4 +545,8 @@ T15 = [
   "Obe zaniknú a ostanú fotóny",
   "Both vanish and photons are left",
   "Beide verschwinden, Photonen bleiben"),
+ ("Opak elektrónu sa volá pozitrón.",
+  "Opak elektrónu sa volá pozitrón. Má rovnakú hmotnosť ako elektrón, ale opačný náboj. Je to antičastica elektrónu. Kde ju nájdeš? Napríklad v banáne. Je v ňom draslík. Raz za čas v jednom z jeho jadier premení slabá sila z 13. dňa protón na neutrón a vyletí pozitrón. Banán tak vystrelí asi jeden pozitrón za hodinu či dve.",
+  "The electron's opposite is called a positron. It has the same mass as an electron but the opposite charge. It is the electron's antiparticle. Where can you find one? In a banana, for example. It contains potassium. Now and then, in one of its nuclei, the weak force from day 13 turns a proton into a neutron, and a positron flies out. So a banana fires about one positron every hour or two.",
+  "Das Gegenstück des Elektrons heißt Positron: gleiche Masse, entgegengesetzte Ladung. Es ist das Antiteilchen des Elektrons. Wo findest du eins? Etwa in einer Banane. Darin ist Kalium. Ab und zu macht in einem seiner Kerne die schwache Kraft vom 13. Tag aus einem Proton ein Neutron, und ein Positron fliegt heraus. Etwa eins pro ein, zwei Stunden."),
 ]
