@@ -1401,4 +1401,12 @@ T15 = [
   "Na 10. deň sa častica správala ako maličký magnet so severným pólom. Taký magnet je aj protón. Jadro vodíka je práve jeden protón. Voda je z vodíka a kyslíka a tvoje telo je asi z dvoch tretín voda. Je v ňom teda obrovské množstvo maličkých magnetov. Prístroj ich rozkýve a počúva, ako sa upokojujú.",
   "On day 10 a particle behaved like a tiny magnet with a north pole. A proton is such a magnet too. The nucleus of hydrogen is exactly one proton. Water is made of hydrogen and oxygen, and your body is about two-thirds water. So it holds a huge number of tiny magnets. The machine sets them wobbling and listens to how they settle down.",
   "Am 10. Tag verhielt sich ein Teilchen wie ein winziger Magnet mit Nordpol. So ein Magnet ist auch ein Proton. Der Kern von Wasserstoff ist genau ein Proton. Wasser besteht aus Wasserstoff und Sauerstoff, und dein Körper ist etwa zu zwei Dritteln Wasser. Darin stecken also riesig viele winzige Magnete. Das Gerät bringt sie ins Wackeln und horcht, wie sie sich beruhigen."),
+ ("Prečo je jadro vodíka magnet",
+  "Prečo je protón magnet",
+  "Why a proton is a magnet",
+  "Warum ein Proton ein Magnet ist"),
+ ("Jadro vodíka je jeden protón. Byť",
+  "Byť maličkým magnetom je vlastnosť protónu od narodenia, tak ako jeho náboj. Fyzici jej hovoria spin. Hlbší dôvod nepozná nikto. Spin má aj elektrón. Maličké magnety v tvojom tele bežne mieria každý inam, a tak sa navzájom vyrušia. Preto tvoje telo magnet nie je.",
+  "Being a tiny magnet is something a proton has from birth, like its charge. Physicists call it spin. Nobody knows a deeper reason. Electrons have spin too. The tiny magnets in your body normally point every which way, so they cancel each other out. That is why your body is not a magnet.",
+  "Ein winziger Magnet zu sein, hat ein Proton von Geburt an, wie seine Ladung. Physiker nennen das Spin. Einen tieferen Grund kennt niemand. Spin hat auch das Elektron. Die winzigen Magnete in deinem Körper zeigen normalerweise kreuz und quer, darum heben sie sich auf. Deshalb ist dein Körper kein Magnet."),
 ]
