@@ -905,4 +905,12 @@ T15 = [
   "Na každom poschodí je len pár izieb. Izba nie je miesto, ale možnosť, a dva elektróny v nej nemôžu bývať spolu. Aby mal atóm rovnako veľa elektrónov ako protónov, s každým elektrónom pribudne aj protón v jadre.",
   "Each floor has only a few rooms. A room is not a place but a possibility, and two electrons cannot live in it together. So that the atom has as many electrons as protons, each new electron comes with a proton in the nucleus.",
   "Jedes Stockwerk hat nur wenige Zimmer. Ein Zimmer ist kein Ort, sondern eine Möglichkeit, und zwei Elektronen können nicht zusammen darin wohnen. Damit das Atom gleich viele Elektronen wie Protonen hat, kommt mit jedem Elektron ein Proton in den Kern."),
+ ("Tvoja ruka aj stolička sú z atómov s oblakmi elektrónov",
+  None,
+  "Your hand and the chair are made of atoms with clouds of electrons around their nuclei. When they touch, these clouds meet first. Every electron has an electric charge. Charge is a property of a particle and comes in two kinds: positive and negative. Like charges repel, opposite ones attract, like the poles of two magnets. All electrons are negative, so they repel. One more rule of nature helps; it is on the next card. You feel both as touch.",
+  "Hand und Stuhl bestehen aus Atomen mit Elektronenwolken um die Kerne. Berühren sie sich, treffen zuerst diese Wolken aufeinander. Jedes Elektron hat eine elektrische Ladung. Ladung ist eine Eigenschaft des Teilchens: positiv oder negativ. Gleiche stoßen sich ab, ungleiche ziehen sich an, wie die Pole zweier Magnete. Alle Elektronen sind negativ, also stoßen sie sich ab. Dazu hilft eine Regel der Natur, mehr auf der nächsten Karte. Beides spürst du als Berührung."),
+ ("Je to pravidlo prírody pre všetky elektróny. Na každom poschodí",
+  None,
+  None,
+  "Eine Regel der Natur für alle Elektronen: Jedes Stockwerk hat nur wenige Zimmer, und zwei Elektronen dürfen nicht im selben wohnen. Ein Zimmer ist hier kein Ort. Es ist eine der Möglichkeiten, die ein Elektron im Stockwerk hat. Zwei können nicht dieselbe wählen. Sind die unteren Zimmer besetzt, muss das nächste Elektron weiter oben wohnen."),
 ]
