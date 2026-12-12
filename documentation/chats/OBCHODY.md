@@ -9,7 +9,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 
 ## 2. State today
 - **iOS:** the app record "weirder." exists in App Store Connect (bundle id `app.weirder`, created by him on 1 Dec 2026).
-  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 39, days 1–14 after the strict second pass
+  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 40, days 1–21 after review and strict pass, day 22 cards 1–3 from review round 4
+  (weirder commit `adbab2e`). Before it: build 39, days 1–14 after the strict second pass
   (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
   (`c955ec8`).
   Not sent to App Store review. To verify at the start: the newest build number in TestFlight.
@@ -43,6 +44,7 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - Build numbers are TestFlight's, never Claude's own count. (4 Dec)
 - "rob test flight s tým, čo máš": a TestFlight build from main as it is, days 1–14 reviewed, later days half-way. (12 Dec)
 - No TestFlight with a half-reviewed day: "Testflight incl 20 den", then "Počkať na koniec 21. dňa" — the next build waits until day 21's review is finished; then "Treba ale počkať na ten prísny check ešte" — also its strict pass. (12 Dec)
+- Day 21 done, main already had day 22 cards 1–2: "Nahrať teraz" — build 40 went out with them. (12 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
