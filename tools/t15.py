@@ -1569,4 +1569,8 @@ T15 = [
   "Atómy v molekule kmitajú ako závažia na pružinách",
   "Atoms in a molecule vibrate like weights on springs",
   "Atome im Molekül schwingen wie an Federn"),
+ ("Obyčajný počítač ukladá každú nulu",
+  "Obyčajný počítač ukladá každú nulu alebo jednotku do jedného vypínača zo 17. dňa. Kvantový počítač namiesto neho používa qubit, čiže kvantový bit. Môže to byť jedna častica, maličký magnet. Severný pól hore znamená 0, dole 1. Qubit však môže mieriť aj šikmo, a vtedy je nulou aj jednotkou naraz. To je superpozícia zo 4. dňa.",
+  "An ordinary computer stores every zero or one in a single switch from day 17. A quantum computer uses a qubit instead, short for quantum bit. It can be a single particle, a tiny magnet. North pole up means 0, down means 1. But a qubit can also point at a slant, and then it is zero and one at once. That is the superposition from day 4.",
+  "Ein normaler Computer speichert jede Null oder Eins in einem Schalter vom 17. Tag. Ein Quantencomputer nutzt stattdessen ein Qubit, also ein Quantenbit. Das kann ein einzelnes Teilchen sein, ein winziger Magnet. Nordpol oben heißt 0, unten 1. Ein Qubit kann aber auch schräg zeigen und ist dann Null und Eins zugleich. Das ist die Superposition vom 4. Tag."),
 ]
