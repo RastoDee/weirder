@@ -537,4 +537,8 @@ T15 = [
   "Fyzici mu hovoria antičastica a z antičastíc je antihmota. Existuje naozaj, alebo len vo filmoch?",
   "Physicists call it an antiparticle, and antiparticles make up antimatter. Is it real, or only in films?",
   "Physiker nennen es Antiteilchen, und daraus besteht Antimaterie. Gibt es sie wirklich oder nur im Film?"),
+ ("V skutočnosti antihmotu lekári",
+  "Existuje naozaj. Lekári ju používajú každý deň. A trochu jej vyrába aj banán.",
+  "It is real. Doctors use it every day. And a banana makes a little of it too.",
+  "Es gibt sie wirklich. Ärzte nutzen sie jeden Tag. Und ein bisschen davon erzeugt auch eine Banane."),
 ]
