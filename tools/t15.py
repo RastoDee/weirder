@@ -1113,4 +1113,12 @@ T15 = [
   "Tri kvarky v protóne spolu vážia len asi stotinu toho, čo celý protón. Odkiaľ je zvyšok? Kvarky v protóne lietajú skoro rýchlosťou svetla a drží ich sila-gumička. V tom pohybe aj v napnutej gumičke je veľa energie. A energia podľa Einsteina niečo váži. Skoro všetko, čo vážiš, je teda energia zavretá v protónoch a neutrónoch.",
   "The three quarks in a proton together weigh only about a hundredth of the whole proton. Where does the rest come from? The quarks in a proton fly around at nearly the speed of light, held by the rubber-band force. That motion and the stretched rubber band hold a lot of energy. And energy, Einstein says, weighs something. So almost all you weigh is energy locked inside protons and neutrons.",
   "Die drei Quarks im Proton wiegen zusammen nur etwa ein Hundertstel des ganzen Protons. Woher kommt der Rest? Die Quarks im Proton rasen fast mit Lichtgeschwindigkeit herum, gehalten von der Gummiband-Kraft. In dieser Bewegung und im gespannten Gummiband steckt viel Energie. Und Energie wiegt laut Einstein etwas. Fast alles, was du wiegst, ist also Energie, eingeschlossen in Protonen und Neutronen."),
+ ("Čo je vnútri tvojho mobilu?",
+  "Tvoj mobil je plný vypínačov veľkých asi ako vírus",
+  "Your phone is full of switches about the size of a virus",
+  "Dein Handy ist voller Schalter, etwa so groß wie ein Virus"),
+ ("A ako súvisí s kvantovou",
+  "Ako môže fungovať niečo také maličké?",
+  "How can something so tiny work?",
+  "Wie kann etwas so Winziges funktionieren?"),
 ]
