@@ -1309,4 +1309,8 @@ T15 = [
   None,
   None,
   "Superposition"),
+ ("Prečo laser dosvieti na Mesiac a baterka sotva",
+  "Jeden dosvieti až na Mesiac, druhá sotva na koniec ulice.",
+  "One reaches the Moon, the other barely the end of the street.",
+  "Der eine reicht bis zum Mond, die andere kaum bis ans Ende der Straße."),
 ]
