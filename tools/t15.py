@@ -529,4 +529,12 @@ T15 = [
   "Elektrón je vlnka na neviditeľnom poli, ktoré vypĺňa celý vesmír. Pole je jedno, preto sú všetky elektróny rovnaké.",
   "An electron is a ripple on one invisible field that fills the universe. So all electrons are the same.",
   "Ein Elektron ist eine Welle im unsichtbaren Feld, das das Universum füllt. Ein Feld, also sind alle gleich."),
+ ("Existuje antihmota naozaj?",
+  "Každý elektrón má svoj opak",
+  "Every electron has an opposite",
+  "Jedes Elektron hat ein Gegenstück"),
+ ("Existuje naozaj, alebo len vo filmoch?",
+  "Fyzici mu hovoria antičastica a z antičastíc je antihmota. Existuje naozaj, alebo len vo filmoch?",
+  "Physicists call it an antiparticle, and antiparticles make up antimatter. Is it real, or only in films?",
+  "Physiker nennen es Antiteilchen, und daraus besteht Antimaterie. Gibt es sie wirklich oder nur im Film?"),
 ]
