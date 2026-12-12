@@ -1097,4 +1097,8 @@ T15 = [
   "Nie. V úplnom prázdne vzduch nie je. Tlačí chvenie poľa.",
   "No. There is no air in a complete vacuum. The trembling of the field pushes.",
   "Nein. Im völligen Vakuum gibt es keine Luft. Das Zittern des Feldes drückt."),
+ ("Ani úplné prázdno nie je nič. Ostávajú",
+  "Ani úplné prázdno nie je nič. Ostávajú v ňom polia a stále sa trochu chvejú.",
+  "Even complete emptiness is not nothing. Fields remain in it, always trembling a little.",
+  "Auch völlige Leere ist nicht nichts. In ihr bleiben Felder, und sie zittern immer ein wenig."),
 ]

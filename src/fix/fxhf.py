@@ -233,4 +233,5 @@ F = [
     ("Veľmi riedky plyn", "Tlačí ich zvyšok vzduchu", "Leftover air pushes them", "Restluft drückt sie"),
     ("Nie. Polia ostanú aj po odstránení všetkých častíc.", "Nie. Platne nie sú magnety. Stačia obyčajné kovové.", "No. The plates are not magnets. Ordinary metal ones will do.", "Nein. Die Platten sind keine Magnete. Gewöhnliche aus Metall reichen."),
     ("Nie. Vákuum platí aj vtedy, keď v ňom nie je jediný atóm.", "Nie. V úplnom prázdne vzduch nie je. Tlačí chvenie poľa.", "No. There is no air in a complete vacuum. The trembling of the field pushes.", "Nein. Im völligen Vakuum gibt es keine Luft. Das Zittern des Feldes drückt."),
+    ("Prázdnota nie je nič. Je to pole, ktoré sa chveje.", "Ani úplné prázdno nie je nič. Ostávajú v ňom polia a stále sa trochu chvejú.", "Even complete emptiness is not nothing. Fields remain in it, always trembling a little.", "Auch völlige Leere ist nicht nichts. In ihr bleiben Felder, und sie zittern immer ein wenig."),
 ]
