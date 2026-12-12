@@ -693,4 +693,12 @@ T15 = [
   "Dvaja ľudia chcú heslo, ktoré nepozná nikto iný. Rozdelia si veľa previazaných dvojíc častíc, maličkých magnetov. Každý zmeria tie svoje: severný pól ukáže hore alebo dole, náhodne. Jeden si zapíše hore, dole, dole. Druhý má vždy opak. Keby častice cestou niekto tajne zmeral, rady by už neboli presne opačné. Preto si tí dvaja kúsok radu porovnajú cez telefón. Ak je opačný, nikto neodpočúval a zvyšok je ich heslo.",
   "Two people want a key nobody else knows. They share many entangled pairs of particles, tiny magnets. Each measures their own: the north pole points up or down, at random. One writes down up, down, down. The other always gets the opposite. Had someone secretly measured them on the way, the rows would no longer be exact opposites. So they compare a bit of the row by phone. If it is opposite, nobody listened, and the rest is their key.",
   "Zwei Menschen wollen einen geheimen Schlüssel. Sie teilen viele verschränkte Teilchenpaare, winzige Magnete. Jeder misst seine: Der Nordpol zeigt zufällig nach oben oder unten. Einer notiert oben, unten, unten. Der andere hat immer das Gegenteil. Misst jemand sie unterwegs heimlich, sind die Reihen nicht mehr genau umgekehrt. Darum vergleichen sie ein Stück am Telefon. Passt es, hat niemand gelauscht. Der Rest ist ihr Schlüssel."),
+ ("Rovnako ťažké, s opačným nábojom.",
+  "Rovnaká hmotnosť, opačný náboj. Čo sa stane, keď sa stretnú?",
+  "Same mass, opposite charge. What happens when they meet?",
+  "Gleiche Masse, entgegengesetzte Ladung. Was passiert, wenn sie sich treffen?"),
+ ("Obe zmizli. Ostali dva fotóny",
+  "Oba zanikli. Namiesto nich odleteli opačnými smermi dva fotóny. Presne tieto dvojice zachytáva nemocničný prístroj, ktorý hľadá nádory.",
+  "Both vanished. In their place, two photons flew off in opposite directions. These are exactly the pairs a hospital scanner catches when it looks for tumours.",
+  "Beide sind verschwunden. An ihrer Stelle flogen zwei Photonen in entgegengesetzte Richtungen davon. Genau diese Paare fängt ein Klinikgerät auf, das Tumore sucht."),
 ]
