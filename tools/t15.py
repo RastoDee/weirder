@@ -1365,4 +1365,8 @@ T15 = [
   "Lavína rovnakých fotónov, všetky rovnakej farby a rovnakým smerom. Preto lúč lasera dosvieti až na Mesiac.",
   "An avalanche of identical photons, all the same colour and in the same direction. That is why a laser beam reaches all the way to the Moon.",
   "Eine Lawine gleicher Photonen, alle in gleicher Farbe und gleicher Richtung. Darum reicht ein Laserstrahl bis zum Mond."),
+ ("Skoro všetky dáta medzi kontinentmi",
+  "Skoro všetky dáta medzi kontinentmi letia ako záblesky lasera v sklenených vláknach tenkých ako vlas, položených na dne oceánu. Záblesk je jednotka, tma nula, ako v čipe zo 17. dňa. Svetlo baterky by sa do takého tenkého vlákna nedalo poslať, laserový lúč áno.",
+  "Almost all data between continents travels as laser flashes in glass fibres as thin as a hair, laid on the ocean floor. A flash is a one, darkness a zero, like in the chip from day 17. Torch light could not be sent into such a thin fibre; a laser beam can.",
+  "Fast alle Daten zwischen Kontinenten reisen als Laserblitze in haardünnen Glasfasern auf dem Meeresgrund. Ein Blitz ist eine Eins, Dunkelheit eine Null, wie im Chip vom 17. Tag. Taschenlampenlicht ließe sich in so eine dünne Faser nicht schicken, ein Laserstrahl schon."),
 ]
