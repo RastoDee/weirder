@@ -1061,4 +1061,12 @@ T15 = [
   "Zvnútra sa pole chveje už len málo, zvonku stále akokoľvek. Takúto silu v laboratóriu naozaj zmerali.",
   "Inside, the field barely trembles; outside, it still trembles any way. Such a force has really been measured in the lab.",
   "Drinnen zittert das Feld kaum noch, draußen weiter beliebig. Eine solche Kraft wurde im Labor wirklich gemessen."),
+ ("Najmenšie súčiastky v mobile sa môžu",
+  "Najmenšie súčiastky v mobile sa môžu zlepiť aj kvôli tejto sile",
+  None,
+  None),
+ ("V mobile sú súčiastky tenšie než vlas",
+  "V mobile je maličké závažie na pružinkách, tenšie než vlas. Podľa toho, ako sa pohne, mobil vie, ako ho otáčaš, a otočí obrazovku. Medzery medzi jeho časťami sú asi tisíckrát užšie než milimeter. Keď sa časti priblížia ešte viac, táto sila ich môže zlepiť. Inžinieri s ňou pri návrhu musia počítať.",
+  "Your phone has a tiny weight on springs, thinner than a hair. From how it moves, the phone knows how you turn it and rotates the screen. The gaps between its parts are about a thousand times narrower than a millimetre. If the parts get even closer, this force can make them stick. Engineers have to account for it in their designs.",
+  "Im Handy steckt ein winziges Gewicht an Federn, dünner als ein Haar. Daran, wie es sich bewegt, merkt das Handy, wie du es drehst, und dreht das Bild. Die Lücken zwischen den Teilen sind etwa tausendmal schmaler als ein Millimeter. Kommen sie sich noch näher, kann diese Kraft sie verkleben. Ingenieure müssen das einrechnen."),
 ]
