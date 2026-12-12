@@ -17,7 +17,7 @@ new picture: agree the text, then hand the picture to Kresby.
   In TestFlight since 5 Dec 2026 (run after weirder commit `0911552`).
 - **Round 4 — his review of days 12–33, card by card (from 5 Dec 2026):** day 12 he answered "Okay" to the whole day; day 13
   went card by card, three cards changed (4, 5, 8). Day 14 (12 Dec) changed almost every card. Days 13 and 14 go to TestFlight together.
-- **Where to go on:** day 14 done (12 Dec); day 15 cards 1–5 agreed and on `main`; card 6 is next. Day 12: he later said he had not wanted to
+- **Where to go on:** day 14 done (12 Dec); day 15 cards 1–6 agreed and on `main`; card 7 is next. Day 12: he later said he had not wanted to
   move on yet — ask him once whether to go through day 12 card by card.
 
 ## 3. How it works
@@ -64,7 +64,7 @@ After `bash src/all.sh`: the fit check for every changed card in sk, en, de; the
 open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording in the chat; he reads the app in TestFlight.
 
 ## 6. Open
-- Round 4: days 14–33 card by card with him (day 15 from card 6), and day 12 if he wants.
+- Round 4: days 14–33 card by card with him (day 15 from card 7), and day 12 if he wants.
 - Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5").
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - DE day 16 card 6 is 856 px (> 846) already on main before 11 Dec: shorten when day 16 is reviewed.

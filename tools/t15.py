@@ -649,4 +649,12 @@ T15 = [
   "Kam ukáže tvoja častica, nevie vopred povedať nikto. Zakaždým to vyjde inak. Isté je len to, že tá druhá ukáže opačne. Takto sa správajú previazané dvojice.",
   "Nobody can say in advance where your particle will point. It comes out differently every time. Only one thing is certain: the other points the opposite way. That is how entangled pairs behave.",
   "Wohin dein Teilchen zeigt, kann vorher niemand sagen. Es kommt jedes Mal anders heraus. Sicher ist nur, dass das andere umgekehrt zeigt. So verhalten sich verschränkte Paare."),
+ ("Najprv ju vypočítali, potom našli",
+  "Najprv výpočet, potom fotka",
+  "First a calculation, then a photo",
+  "Erst Rechnung, dann Foto"),
+ ("Fyzik Paul Dirac napísal rovnicu pre elektrón.",
+  "Paul Dirac v roku 1928 počítal, ako sa správa veľmi rýchly elektrón. Vyšlo mu, že musí mať aj opak. V roku 1932 ho Carl Anderson našiel. Mal nádobu s hmlou medzi pólmi magnetu. Častica, ktorá ňou preletela, nechala za sebou čiaru z kvapôčok a Anderson ju odfotil. Magnet stáča kladné častice na jednu stranu, záporné na druhú. Jedna čiara bola ako od elektrónu, len sa stáčala naopak. Bol to pozitrón.",
+  "In 1928 Paul Dirac calculated how a very fast electron behaves. It came out that it must have an opposite. In 1932 Carl Anderson found it. He had a box of mist between the poles of a magnet. A particle flying through it left a line of droplets, and Anderson photographed it. The magnet bends positive particles one way, negative ones the other. One line looked like an electron's, only it bent the other way. It was a positron.",
+  "1928 berechnete Paul Dirac, wie sich ein sehr schnelles Elektron verhält. Ergebnis: Es muss ein Gegenstück haben. 1932 fand es Carl Anderson. Er hatte Nebel zwischen den Polen eines Magneten. Jedes Teilchen hinterließ darin eine Spur aus Tröpfchen, und Anderson fotografierte sie. Der Magnet lenkt positive Teilchen zur einen Seite, negative zur anderen. Eine Spur bog wie die eines Elektrons, nur andersherum. Ein Positron."),
 ]
