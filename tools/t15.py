@@ -525,4 +525,8 @@ T15 = [
   "Nie. Elektróny vznikajú aj tam, kde žiadny atóm nebol, napríklad pri zrážke protónov v tuneli.",
   "No. Electrons also appear where there was no atom at all, for example when protons collide in the tunnel.",
   "Nein. Elektronen entstehen auch dort, wo gar kein Atom war, zum Beispiel beim Zusammenstoß von Protonen im Tunnel."),
+ ("Častica je kúsok vlnenia v neviditeľnom poli",
+  "Elektrón je vlnka na neviditeľnom poli, ktoré vypĺňa celý vesmír. Pole je jedno, preto sú všetky elektróny rovnaké.",
+  "An electron is a ripple on one invisible field that fills the universe. So all electrons are the same.",
+  "Ein Elektron ist eine Welle im unsichtbaren Feld, das das Universum füllt. Ein Feld, also sind alle gleich."),
 ]
