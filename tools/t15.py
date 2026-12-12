@@ -1505,4 +1505,8 @@ T15 = [
   "Táto sila vie zlepiť aj najmenšie súčiastky v mobile",
   "This force can also make the tiniest parts in your phone stick",
   "Diese Kraft kann auch winzige Teile im Handy verkleben"),
+ ("Keď posvietiš na látku, malá časť",
+  "Keď posvietiš na látku laserom z 18. dňa, teda svetlom jedinej farby, skoro všetko svetlo sa vráti nezmenené. Asi jeden fotón z desiatich miliónov sa však vráti s trochu inou farbou. Každá látka posunie farbu inak. Ten posun je jej podpis, presný ako odtlačok prsta.",
+  "When you shine the laser from day 18 on a substance, light of a single colour, almost all of it comes back unchanged. But about one photon in ten million comes back with a slightly different colour. Each substance shifts the colour differently. That shift is its signature, as exact as a fingerprint.",
+  "Wenn du mit dem Laser vom 18. Tag, also Licht einer einzigen Farbe, auf einen Stoff leuchtest, kommt fast alles Licht unverändert zurück. Etwa ein Photon von zehn Millionen kommt aber mit leicht anderer Farbe zurück. Jeder Stoff verschiebt die Farbe anders. Diese Verschiebung ist seine Unterschrift, genau wie ein Fingerabdruck."),
 ]
