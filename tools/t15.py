@@ -633,4 +633,8 @@ T15 = [
   "V kove sú maličké čiastočky, ktoré sa volajú elektróny. Fyzici takým čiastočkám hovoria častice. Svietili na kovovú platňu a sledovali, či z nej svetlo nejaký elektrón vyrazí. Pri tomto kove červené svetlo nevyrazilo ani jeden, ani keď svietili silnou lampou. Ultrafialové ich vyrážalo hneď, aj keď ním svietili len trošku. Či fotón elektrón vyrazí, rozhoduje jeho energia. Počet fotónov ovplyvní, koľko elektrónov vyletí.",
   None,
   None),
+ ("Pusť elektróny cez úzku štrbinu. Vtedy presne vieš",
+  "Pusť elektróny cez úzku štrbinu. Vtedy presne vieš, kde každý z nich bol: v štrbine. Pred ňou leteli všetky rovno vpred a do strán vôbec. Za ňou sa rozletia do šírky. Jeden uhýba do strany rýchlo, iný pomaly, ďalší skoro vôbec. Ako rýchlo, sa vopred nedá vedieť. Čím užšia štrbina, tým viac sa tie rýchlosti líšia.",
+  "Send electrons through a narrow slit. Then you know exactly where each one was: in the slit. Before it they all flew straight ahead, not sideways at all. After it they spread out. One drifts sideways fast, another slowly, another hardly at all. How fast cannot be known in advance. The narrower the slit, the more these speeds differ.",
+  "Schick Elektronen durch einen schmalen Spalt. Dann weißt du genau, wo jedes war: im Spalt. Davor flogen alle geradeaus, zur Seite gar nicht. Danach fächern sie sich auf. Eines weicht schnell zur Seite aus, ein anderes langsam, ein drittes fast gar nicht. Wie schnell, weiß man vorher nicht. Je enger der Spalt, desto mehr unterscheiden sich diese Geschwindigkeiten."),
 ]
