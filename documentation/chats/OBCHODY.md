@@ -9,11 +9,11 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 
 ## 2. State today
 - **iOS:** the app record "weirder." exists in App Store Connect (bundle id `app.weirder`, created by him on 1 Dec 2026).
-  TestFlight builds run on his iPhone. The newest upload: 5 Dec 2026, round 3 of the texts (weirder commit `0911552`).
+  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 38, days 13 and 14 after the card-by-card review
+  (weirder commit `c955ec8`).
   Not sent to App Store review. To verify at the start: the newest build number in TestFlight.
 - **Android:** a debug APK and, on demand, a signed bundle are built on GitHub. Whether a Google Play listing exists is
   **not known** — ask him / check before planning a release.
-- `main` holds changes newer than TestFlight (day 13 texts, 6 Dec 2026).
 
 ## 3. How it works
 - **TestFlight upload** (signed with Paintiano's App Store Connect keys, so he handles no keys):
@@ -46,4 +46,4 @@ day in the app.
 ## 6. Open
 - Google Play: does a listing exist, who creates it, store texts and screenshots in SK/EN/DE.
 - App Store: store texts, screenshots, privacy answers, the first review — only when he decides the app is ready.
-- Release the day 13 changes (and the following round-4 batches) to TestFlight when he asks.
+- Release the next reviewed days to TestFlight when he asks (days 13–14 went out as build 38 on 12 Dec 2026).
