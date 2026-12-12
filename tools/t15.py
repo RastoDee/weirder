@@ -1313,4 +1313,8 @@ T15 = [
   "Jeden dosvieti až na Mesiac, druhá sotva na koniec ulice.",
   "One reaches the Moon, the other barely the end of the street.",
   "Der eine reicht bis zum Mond, die andere kaum bis ans Ende der Straße."),
+ ("Astronómovia naozaj svietia laserom",
+  "Astronómovia naozaj svietia laserom na zrkadlá, ktoré na Mesiaci nechali astronauti. Svetlo letí tam a späť asi dve a pol sekundy. Z toho času vypočítajú vzdialenosť Mesiaca na pár milimetrov presne.",
+  "Astronomers really shine lasers at mirrors that astronauts left on the Moon. The light takes about two and a half seconds there and back. From that time they work out the Moon's distance to within a few millimetres.",
+  "Laser zielen auf Spiegel auf dem Mond. Das Licht braucht hin und zurück 2,5 Sekunden. So misst man den Abstand millimetergenau."),
 ]
