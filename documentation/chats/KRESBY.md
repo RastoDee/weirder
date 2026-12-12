@@ -40,6 +40,7 @@ in Obsah first.
 - Day 8: the long wave vs the single crest pictures swapped to match the text. (4 Dec)
 - Quarks: u green, d white; the electron blue (day 12). (5 Dec, Claude — confirm with him in round 4)
 - "Bombastické obrázky" for days 12–33. (5 Dec)
+- Book (private, not in this repo), chapter 17 laser picture: redrawn to match the app's words (floors, electron lifted up, photon lures out its copy, "trochu priepustné zrkadlo"); approved. Source and PNG live in the private book folder `_work\kniha\kresby\`. (12 Dec)
 
 ## 5. How to test
 - `python3 tools/sheet.py sk 22 23` → `/tmp/sheet/d22_sk.png`: every card of the day on one sheet.
