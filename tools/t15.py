@@ -1541,4 +1541,8 @@ T15 = [
   "Indický fyzik Čandrašékhara Venkata Raman v roku 1928 ešte laser nemal. Slnečné svetlo preto pustil cez filter, aby mu ostala jedna farba, a poslal ho do kvapaliny. Okom si všimol slabé svetlo inej farby. Za tento objav dostal v roku 1930 Nobelovu cenu ako prvý vedec z Ázie.",
   "In 1928 the Indian physicist Chandrasekhara Venkata Raman had no laser yet. So he passed sunlight through a filter to keep just one colour and sent it into a liquid. With his own eyes he spotted faint light of another colour. In 1930 he won the Nobel Prize for it, the first scientist from Asia to do so.",
   "Der indische Physiker Chandrasekhara Venkata Raman hatte 1928 noch keinen Laser. Er schickte Sonnenlicht durch einen Filter, damit nur eine Farbe blieb, und dann in eine Flüssigkeit. Mit bloßem Auge sah er schwaches Licht einer anderen Farbe. Dafür bekam er 1930 als erster Forscher aus Asien den Nobelpreis."),
+ ("Vozidlo na Marse svieti",
+  "Vozidlo Perseverance jazdí po Marse od roku 2021. Svieti laserom na kamene a podľa vráteného svetla zisťuje, z čoho sú. Na Zemi sa takto overujú lieky, drahokamy aj pravosť obrazov: farby starých majstrov majú iné molekuly než dnešné.",
+  "The Perseverance rover has been driving on Mars since 2021. It shines a laser at rocks and works out from the returning light what they are made of. On Earth this is how medicines, gems and even paintings are checked: old masters' paints have different molecules from today's.",
+  "Der Rover Perseverance fährt seit 2021 auf dem Mars. Er leuchtet mit einem Laser auf Steine und erkennt am zurückkommenden Licht, woraus sie sind. Auf der Erde prüft man so Medikamente, Edelsteine und die Echtheit von Gemälden: Die Farben alter Meister haben andere Moleküle als heutige."),
 ]
