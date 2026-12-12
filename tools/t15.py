@@ -717,4 +717,8 @@ T15 = [
   None,
   None,
   "Gravitation: die weitaus schwächste Kraft"),
+ ("Častica a antičastica môžu zaniknúť",
+  "Každá častica má svoj opak, antičasticu. Keď sa stretnú, obe zaniknú a ich energia odletí ako fotóny.",
+  "Every particle has an opposite, an antiparticle. When they meet, both vanish and their energy flies off as photons.",
+  "Jedes Teilchen hat ein Gegenstück, ein Antiteilchen. Treffen sie sich, werden beide zu Photonen."),
 ]
