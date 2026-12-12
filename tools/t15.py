@@ -1465,4 +1465,8 @@ T15 = [
   "Devätnásta hviezda. Vlastnosť, ktorá z protónu robí magnet, sa volá spin.",
   "Nineteenth star. The property that makes a proton a magnet is called spin.",
   "Neunzehnter Stern. Die Eigenschaft, die ein Proton zum Magneten macht, heißt Spin."),
+ ("Pri niektorých látkach sa stane",
+  "Stačí mráz mínus 196 stupňov a niektoré látky sa začnú správať úplne inak.",
+  "A frost of minus 196 degrees is enough, and some materials start behaving completely differently.",
+  "Ein Frost von minus 196 Grad genügt, und manche Stoffe verhalten sich plötzlich ganz anders."),
 ]
