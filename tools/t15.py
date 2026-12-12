@@ -1485,4 +1485,12 @@ T15 = [
   "Holandský fyzik Heike Kamerlingh Onnes ako prvý zmenil plyn hélium na kvapalinu. V roku 1911 ňou schladil ortuť na mínus 269 stupňov. Chladnejšie sa už skoro nedá: najnižšia možná teplota je mínus 273. Odpor ortuti naraz spadol na nulu. Neskôr v jednom pokuse tiekol prúd v krúžku zo supravodiča bez batérie dva a pol roka.",
   "Dutch physicist Heike Kamerlingh Onnes was first to turn helium gas into a liquid. In 1911 he used it to cool mercury to minus 269 degrees. It hardly gets colder: the lowest possible is minus 273. The mercury's resistance suddenly fell to zero. Later, in one test, a current ran in a superconducting ring with no battery for two and a half years.",
   "Der Physiker Heike Kamerlingh Onnes verflüssigte als Erster Helium. 1911 kühlte er damit Quecksilber auf minus 269 Grad. Kälter geht es kaum: Das Minimum ist minus 273. Der Widerstand des Quecksilbers fiel plötzlich auf null. Später floss in einem Versuch Strom in einem supraleitenden Ring zweieinhalb Jahre ohne Batterie."),
+ ("Opak elektrónu sa volá pozitrón. Má rovn",
+  "Opak elektrónu sa volá pozitrón. Má rovnakú hmotnosť ako elektrón, ale opačný náboj. Je to antičastica elektrónu. Môžeš ho volať aj antielektrón, ujalo sa však meno pozitrón, teda kladný elektrón. Kde ho nájdeš? Napríklad v banáne. Je v ňom draslík. Raz za čas slabá sila z 13. dňa premení v jednom jeho jadre protón na neutrón. Vyletí pri tom pozitrón. Banán tak vystrelí asi jeden pozitrón za hodinu či dve.",
+  None,
+  None),
+ ("Pacient dostane látku podobnú cukru, kto",
+  "Pacient dostane látku podobnú cukru, ktorá vysiela pozitróny. Mnohé nádory rýchlo rastú a spotrebujú viac cukru než zdravé tkanivo, a tak sa v nich tej látky nahromadí najviac. Každý pozitrón hneď narazí na niektorý elektrón v tele a obe častice zaniknú. Dva fotóny odletia takmer opačnými smermi. Prístroj okolo pacienta ich zachytí naraz. Dvojica ukáže len čiaru, na ktorej to miesto leží. Z miliónov čiar prístroj poskladá obraz. Kde sa ich kríži najviac, tam je nádor.",
+  None,
+  None),
 ]
