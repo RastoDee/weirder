@@ -187,4 +187,5 @@ F = [
     ("Sklo trubice je zafarbené", "Sklo trubice je červené", "The glass of the tube is red", "Das Glas der Röhre ist rot"),
     ("Plyn vie vyžiariť len niektoré farby", "Plyn v nej inak svietiť nevie", "The gas inside cannot glow any other way", "Das Gas darin kann nicht anders leuchten"),
     ("Je príliš studená na ostatné farby", "Trubica je rozžeravená dočervena", "The tube is glowing red-hot", "Die Röhre ist rot glühend heiß"),
+    ("Ostane nič. Alebo nie?", "Vznikne úplné prázdno, ešte prázdnejšie než medzi hviezdami. Neostane v ňom nič. Alebo predsa?", "You get perfect emptiness, emptier even than between the stars. Nothing is left in it. Or is it?", "Es entsteht völlige Leere, noch leerer als zwischen den Sternen. Nichts bleibt darin. Oder doch?"),
 ]

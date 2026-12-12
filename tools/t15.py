@@ -849,4 +849,8 @@ T15 = [
   "Trubica je rozžeravená dočervena",
   "The tube is glowing red-hot",
   "Die Röhre ist rot glühend heiß"),
+ ("Ostane nič. Alebo nie?",
+  "Vznikne úplné prázdno, ešte prázdnejšie než medzi hviezdami. Neostane v ňom nič. Alebo predsa?",
+  "You get perfect emptiness, emptier even than between the stars. Nothing is left in it. Or is it?",
+  "Es entsteht völlige Leere, noch leerer als zwischen den Sternen. Nichts bleibt darin. Oder doch?"),
 ]
