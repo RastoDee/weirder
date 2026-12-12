@@ -1393,4 +1393,8 @@ T15 = [
   "Ľahneš si do úzkeho tunela, asi pol hodiny to hlasno búcha a lekár potom vidí tvoj mozog po tenkých vrstvách, ako krajce chleba.",
   "You lie down in a narrow tunnel, it bangs loudly for about half an hour, and then the doctor sees your brain in thin layers, like slices of bread.",
   "Du legst dich in einen engen Tunnel, etwa eine halbe Stunde lang hämmert es laut, und dann sieht das Ärzteteam dein Gehirn in dünnen Schichten, wie Brotscheiben."),
+ ("Tip máš. Odpoveď príde o pár",
+  "Tip máš. Odpoveď nájdeš na ďalších kartách.",
+  "Guess locked in. You will find the answer on the next cards.",
+  "Tipp gespeichert. Die Antwort findest du auf den nächsten Karten."),
 ]
