@@ -62,6 +62,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - One word for the thing: "častica" everywhere; "čiastočky" only once, on day 2 card 6, where the word is introduced ("Fyzici takým čiastočkám hovoria častice."). (12 Dec: "Yes")
 - Never "sever častice": first the tiny magnet, then "severný pól" of that magnet, everywhere. (12 Dec: "Nemôže byť sever častice. Musí to byť konzistentné.")
 - A "room" (izba, day 7) is explained as "možnosť" (the day 4 word), never as "stav". (Y 12 Dec 2026)
+- Forces and waves "sa zrušia" (cancel); never "vyrušia sa" (reads as "disturb"). (Y 12 Dec 2026)
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
