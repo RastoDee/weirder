@@ -765,4 +765,8 @@ T15 = [
   "Gravitácia je najslabšia zo štyroch síl, a predsa drží pokope planéty, hviezdy aj galaxie",
   "Gravity is the weakest of the four forces, and still it holds planets, stars and galaxies together",
   "Die Gravitation ist die schwächste der vier Kräfte, und doch hält sie Planeten, Sterne und Galaxien zusammen"),
+ ("Vyber z krabice úplne všetko. Čo ostane?",
+  "Medzi hviezdami je skoro úplné prázdno. Je to naozaj nič?",
+  "Between the stars there is almost perfect emptiness. Is it really nothing?",
+  "Zwischen den Sternen ist fast völlige Leere. Ist das wirklich nichts?"),
 ]
