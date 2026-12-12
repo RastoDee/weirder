@@ -1125,4 +1125,12 @@ T15 = [
   "Fotky, hudba aj táto appka sú v mobile zapísané ako dlhé rady núl a jednotiek. Mobil s nimi počíta tak, že prepína maličké vypínače. Zapnutý vypínač je jednotka, vypnutý nula.",
   "Photos, music and this app are stored in your phone as long rows of zeros and ones. The phone computes with them by flipping tiny switches. A switch that is on is a one, off is a zero.",
   "Fotos, Musik und diese App sind im Handy als lange Reihen aus Nullen und Einsen gespeichert. Das Handy rechnet damit, indem es winzige Schalter umlegt. Ein eingeschalteter Schalter ist eine Eins, ein ausgeschalteter eine Null."),
+ ("Miliardy vypínačov, každý veľký",
+  "Viac než desať miliárd vypínačov",
+  "More than ten billion switches",
+  "Mehr als zehn Milliarden Schalter"),
+ ("Volajú sa tranzistory a v čipe",
+  "Volajú sa tranzistory. Každý je veľký asi ako vírus a v čipe dnešného mobilu ich je viac než desať miliárd. Sú z kremíka, látky, ktorá sa vyrába z piesku. Tranzistor vie prúd pustiť alebo zastaviť, ako vypínač svetla. Nemá však žiadnu páčku. Prepína ho elektrické napätie, aké dáva napríklad baterka.",
+  "They are called transistors. Each is about the size of a virus, and a modern phone's chip holds more than ten billion of them. They are made of silicon, a material made from sand. A transistor can let current through or stop it, like a light switch. But it has no lever. It is switched by electrical voltage, like the kind a battery gives.",
+  "Sie heißen Transistoren. Jeder ist etwa so groß wie ein Virus, und im Chip eines heutigen Handys sind über zehn Milliarden. Sie sind aus Silizium, das aus Sand gewonnen wird. Ein Transistor kann Strom durchlassen oder stoppen, wie ein Lichtschalter. Einen Hebel hat er aber nicht. Er wird durch elektrische Spannung geschaltet, wie sie etwa eine Batterie liefert."),
 ]
