@@ -56,6 +56,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - Day 14, all cards, as in OPONENTURA.md "Kolo 4". (11–12 Dec: "Y")
 - Day 15 from 12 Dec, card by card, as in OPONENTURA.md "Kolo 4".
 - Not many references to other days on one card ("prepchaté"); a word may be repeated when it means something there. (12 Dec)
+- One word for the thing: "častica" everywhere; "čiastočky" only once, on day 2 card 6, where the word is introduced ("Fyzici takým čiastočkám hovoria častice."). (12 Dec: "Yes")
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
@@ -64,6 +65,8 @@ open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording 
 
 ## 6. Open
 - Round 4: days 14–33 card by card with him (day 15 from card 5), and day 12 if he wants.
+- Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5").
+- Round 4: days 14–33 card by card with him (day 15 from card 3), and day 12 if he wants.
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - DE day 16 card 6 is 856 px (> 846) already on main before 11 Dec: shorten when day 16 is reviewed.
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
