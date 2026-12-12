@@ -1249,4 +1249,8 @@ T15 = [
   "Nie. Kov vedie prúd oveľa lepšie. Práve preto sa v ňom prúd nedá zastaviť.",
   "No. Metal conducts much better. That is exactly why current in it cannot be stopped.",
   "Nein. Metall leitet viel besser. Genau deshalb lässt sich der Strom darin nicht stoppen."),
+ ("Sedemnásta hviezda. Koľko",
+  "Sedemnásta hviezda. Prečo sú elektróny v kremíku viazané len slabo, vysvetľujú poschodia, ktoré poznáš z 5. dňa.",
+  "Seventeenth star. Why electrons in silicon are only weakly bound is explained by the floors you know from day 5.",
+  "Siebzehnter Stern. Warum Elektronen im Silizium nur schwach gebunden sind, erklären die Stockwerke, die du vom 5. Tag kennst."),
 ]
