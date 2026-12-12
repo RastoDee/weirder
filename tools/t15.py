@@ -1533,4 +1533,8 @@ T15 = [
   "Pravidlo zo 7. dňa: dva elektróny nesmú bývať v jednej izbe. Spojená dvojica je však jedna nová častica. Nesie v sebe dvakrát „nesmú“, a ako mínus krát mínus je plus, platí pre ňu „smú“. Do jednej izby sa ich natlačia miliardy miliárd a ako prúd sa spolu pohnú drôtom. Do atómu narazí vždy len jedna dvojica a zabrzdila by sa, len keby ju náraz z izby vykopol. V chlade sú nárazy slabé, a tak prúd nič nebrzdí.",
   None,
   None),
+ ("Väčšina fotónov sa od molekuly",
+  "Niektorý fotón molekulu pri náraze rozkmitá silnejšie a odovzdá jej kúsok svojej energie. Fotón s menšou energiou je červenší, preto odletí s trochu posunutou farbou. Kmitanie molekuly má poschodia, ako elektrón v atóme na 5. deň. Fotón jej odovzdá presne rozdiel medzi dvoma poschodiami. Ten závisí od rytmu molekuly, a tak je pre každú iný.",
+  "Some photons hitting a molecule make it vibrate harder and give it a little energy. A photon with less energy is redder, so it flies off with a slightly shifted colour. A molecule's vibration has floors, like the electron in the atom on day 5. The photon gives exactly the gap between two floors. It depends on the molecule's rhythm, so it differs for each.",
+  "Manches Photon bringt ein Molekül beim Aufprall stärker zum Schwingen und gibt ihm etwas Energie ab. Ein Photon mit weniger Energie ist röter, darum fliegt es mit leicht verschobener Farbe weiter. Die Schwingung des Moleküls hat Stockwerke, wie das Elektron im Atom am 5. Tag. Das Photon gibt genau den Abstand zwischen zwei Stockwerken ab. Der hängt vom Rhythmus des Moleküls ab und ist für jedes anders."),
 ]
