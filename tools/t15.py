@@ -1385,4 +1385,8 @@ T15 = [
   "Osemnásta hviezda. Jeden fotón vyláka kópiu, tá ďalšiu, a vznikne lúč.",
   "Eighteenth star. One photon coaxes out a copy, that one another, and a beam is born.",
   "Achtzehnter Stern. Ein Photon lockt eine Kopie hervor, diese die nächste, und ein Strahl entsteht."),
+ ("Ako ti prístroj vidí do tela",
+  "Je to obrovský magnet, silnejší než tie, čo dvíhajú autá na šrotovisku.",
+  "It is a huge magnet, stronger than the ones that lift cars at a scrapyard.",
+  "Es ist ein riesiger Magnet, stärker als die, die auf dem Schrottplatz Autos heben."),
 ]
