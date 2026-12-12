@@ -881,4 +881,8 @@ T15 = [
   "Stojí na mieste kúsok od jadra",
   "It sits still a little way from the nucleus",
   "Es steht still, ein Stück vom Kern entfernt"),
+ ("V krabici ostanú polia zo 14. dňa.",
+  "Keď z krabice vyberieš všetky častice, pole zo 14. dňa v nej ostane. Pole sa odstrániť nedá. A nie je ani úplne pokojné. Stále sa trochu chveje, aj keď v ňom nie je ani jedna častica. Toto chvenie má merateľnú silu: dokáže pritlačiť k sebe dve kovové platne.",
+  "When you take every particle out of the box, the field from day 14 stays in it. A field cannot be removed. And it is not perfectly still either. It always quivers a little, even with not a single particle in it. This quivering has a force you can measure: it can press two metal plates together.",
+  "Nimmst du alle Teilchen aus der Kiste, bleibt das Feld vom 14. Tag darin. Ein Feld lässt sich nicht entfernen. Und es ist auch nicht ganz ruhig. Es zittert immer ein wenig, auch ohne ein einziges Teilchen. Dieses Zittern hat eine messbare Kraft: Es kann zwei Metallplatten aneinanderdrücken."),
 ]
