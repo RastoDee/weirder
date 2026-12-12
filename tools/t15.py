@@ -1013,4 +1013,8 @@ T15 = [
   "Desiata hviezda. Vedia tie dve častice o sebe? To nevie nikto.",
   "Tenth star. Do the two particles know about each other? Nobody knows.",
   "Zehnter Stern. Wissen die zwei Teilchen voneinander? Das weiß niemand."),
+ ("Daj do prázdna dve kovové platne",
+  "Daj do prázdna dve kovové platne tesne k sebe. Medzi nimi sa pole svetla môže chvieť len tak, aby sa zmestilo do medzery, ako tóny na strune gitary. Zvonku sa chveje akokoľvek, a tak zvonku tlačí na platne viac chvenia než zvnútra. Pri medzere stotisíckrát užšej než milimeter tlačí asi ako vzduch okolo nás. Casimir tú silu vypočítal v roku 1948, presne ju zmerali v roku 1997.",
+  "Put two metal plates close together in a vacuum. Between them the light field can only tremble in ways that fit the gap, like notes on a guitar string. Outside it trembles any way, so more trembling pushes from outside. With a gap 100,000 times narrower than a millimetre, it pushes about as hard as air. Casimir calculated this in 1948; it was measured precisely in 1997.",
+  "Stell zwei Metallplatten im Vakuum dicht zusammen. Dazwischen kann das Lichtfeld nur so zittern, dass es in die Lücke passt, wie Töne auf einer Gitarrensaite. Draußen zittert es beliebig, also drückt von außen mehr Zittern. Ist die Lücke 100 000-mal schmaler als ein Millimeter, drückt es etwa wie Luft. Casimir berechnete das 1948, genau gemessen 1997."),
 ]
