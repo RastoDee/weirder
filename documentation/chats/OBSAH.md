@@ -17,7 +17,7 @@ new picture: agree the text, then hand the picture to Kresby.
   In TestFlight since 5 Dec 2026 (run after weirder commit `0911552`).
 - **Round 4 — his review of days 12–33, card by card (from 5 Dec 2026):** day 12 he answered "Okay" to the whole day; day 13
   went card by card, three cards changed (4, 5, 8). These three changes are on `main` but **not yet in TestFlight**.
-- **Where to go on:** day 14, cards 1–4 agreed and on `main` (12 Dec); card 5 is next. Day 12: he later said he had not wanted to
+- **Where to go on:** day 14, cards 1–5 agreed and on `main` (12 Dec); card 6 is next. Day 12: he later said he had not wanted to
   move on yet — ask him once whether to go through day 12 card by card.
 
 ## 3. How it works
@@ -53,7 +53,8 @@ new picture: agree the text, then hand the picture to Kresby.
 - After days 1–11: Claude reworks days 12–33 alone, "bombastic" pictures, wordings and facts, understandable; then he reviews
   again. (5 Dec)
 - Day 13: cards 4, 5, 8 as in OPONENTURA.md "Kolo 4". (5 Dec)
-- Day 14 cards 1–4 as in OPONENTURA.md "Kolo 4". (11 Dec: "Y")
+- Day 14 cards 1–5 as in OPONENTURA.md "Kolo 4". (11–12 Dec: "Y")
+- Not many references to other days on one card ("prepchaté"); a word may be repeated when it means something there. (12 Dec)
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
@@ -61,7 +62,7 @@ After `bash src/all.sh`: the fit check for every changed card in sk, en, de; the
 open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording in the chat; he reads the app in TestFlight.
 
 ## 6. Open
-- Round 4: days 14–33 card by card with him (day 14 from card 5), and day 12 if he wants.
+- Round 4: days 14–33 card by card with him (day 14 from card 6), and day 12 if he wants.
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - DE day 16 card 6 is 856 px (> 846) already on main before 11 Dec: shorten when day 16 is reviewed.
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
