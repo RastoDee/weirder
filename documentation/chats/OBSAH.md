@@ -66,7 +66,6 @@ open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording 
 ## 6. Open
 - Round 4: days 14–33 card by card with him (day 15 from card 5), and day 12 if he wants.
 - Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5").
-- Round 4: days 14–33 card by card with him (day 15 from card 3), and day 12 if he wants.
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - DE day 16 card 6 is 856 px (> 846) already on main before 11 Dec: shorten when day 16 is reviewed.
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
