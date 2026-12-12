@@ -497,4 +497,12 @@ T15 = [
   "Vlna na vode môže byť akokoľvek slabá. Vlna na poli elektrónov nie: buď je to jeden celý elektrón, alebo nič. Pol elektrónu nikto nikdy nezachytil. Je to ako so svetlom: keď ho stlmíš, fotóny neoslabnú, len ich letí menej. Vlnka elektrónu môže byť dlhá aj krátka a letieť rôzne rýchlo. Hmotnosť a náboj má však vždy rovnaké.",
   "A wave on water can be as weak as you like. A wave on the electron field cannot: it is either one whole electron or nothing. Nobody has ever caught half an electron. It is like light: dim it and the photons do not get weaker, fewer of them fly. An electron's ripple can be long or short and fly at different speeds. But its mass and charge are always the same.",
   "Eine Welle auf Wasser kann beliebig schwach sein. Im Elektronenfeld nicht: Da ist ein ganzes Elektron oder nichts. Ein halbes hat noch niemand eingefangen. Wie beim Licht: Gedimmt werden Photonen nicht schwächer, es fliegen nur weniger. Die Welle eines Elektrons kann lang oder kurz und verschieden schnell sein. Masse und Ladung bleiben gleich."),
+ ("V kruhovom tuneli dlhom 27 kilometrov",
+  "V kruhovom tuneli dlhom 27 kilometrov fyzici zrazia dva protóny skoro rýchlosťou svetla. Zo zrážky vyletia stovky nových častíc, ktoré tam predtým neboli. Energia zrážky rozvlnila polia rôznych častíc a vznikli v nich nové vlnky. Medzi nimi aj elektróny. Sú presne rovnaké ako elektróny, ktoré vznikli pri zrode vesmíru, lebo pole elektrónov je stále to isté.",
+  "In a ring-shaped tunnel 27 kilometres long, physicists smash two protons together at nearly the speed of light. Hundreds of new particles fly out of the collision that were not there before. The energy of the crash set the fields of different particles rippling, and new ripples appeared in them. Electrons among them. They are exactly like the electrons made when the universe was born, because the electron field is still the same one.",
+  "In einem 27 km langen Ringtunnel stoßen Physiker zwei Protonen fast mit Lichtgeschwindigkeit zusammen. Heraus fliegen Hunderte neuer Teilchen, die vorher nicht da waren. Die Energie hat die Felder verschiedener Teilchen in Wellen versetzt. Darunter sind auch Elektronen, genau wie die aus der Geburt des Universums: Das Elektronenfeld ist dasselbe."),
+ ("Častice sa dajú vyrobiť zrážkou",
+  None,
+  None,
+  "Teilchen aus dem Zusammenstoß"),
 ]
