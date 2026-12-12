@@ -124,7 +124,7 @@ W.anni = { html: function (s) { var n = s.n || 0, go = s.go;
     say(n === 0 ? 'Rovnako ťažké, s opačným nábojom. Čo sa stane, keď sa stretnú?' : 'Obe zmizli. Ostali dva fotóny, ktoré odleteli opačnými smermi. Presne tieto dvojice zachytáva prístroj PET v nemocnici a skladá z nich obraz tela.'); },
   act: function (a, v, s) { s.go = true; s.n = (s.n || 0) + 1; } };
 // 16 prázdno medzi platňami
-W.plates = SL('Vzdialenosť platní', 80, function (v) {
+W.plates = SL('Vzdialenosť platní', 100, function (v) {
   var d = 24 + v * 1.5, x1 = 160 - d / 2, x2 = 160 + d / 2, g = '', k = Math.max(0, Math.floor(d / 28)), F = Math.round(Math.pow(174 / d, 4));
   for (var i = 0; i < 6; i++) { g += wav(8, 28 + i * 27, Math.max(14, x1 - 22), '#8C7CFF', 3) + wav(x2 + 12, 28 + i * 27, Math.max(14, 300 - x2), '#8C7CFF', 3); }
   for (var j = 0; j < Math.min(k, 6); j++) g += wav(x1 + 8, 40 + j * 22, d - 18, '#C8FF3E', 3);
