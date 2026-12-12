@@ -541,4 +541,8 @@ T15 = [
   "Existuje naozaj. Lekári ju používajú každý deň. A trochu jej vyrába aj banán.",
   "It is real. Doctors use it every day. And a banana makes a little of it too.",
   "Es gibt sie wirklich. Ärzte nutzen sie jeden Tag. Und ein bisschen davon erzeugt auch eine Banane."),
+ ("Obe zaniknú a ostane žiarenie",
+  "Obe zaniknú a ostanú fotóny",
+  "Both vanish and photons are left",
+  "Beide verschwinden, Photonen bleiben"),
 ]

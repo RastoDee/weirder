@@ -181,4 +181,5 @@ Zdroj: /home/claude/tools/t15.py → fix/fxhf.py (gen15.py), kresby art3.js/art.
 - D14 K10 hviezda má odpovedať na otázku dňa → DOHODA (12. 12. 2026, „Y“): „Elektrón je vlnka na neviditeľnom poli, ktoré vypĺňa celý vesmír. Pole je jedno, preto sú všetky elektróny rovnaké.“ EN/DE kratšie (zmestiť sa). ZAPRACOVANÉ.
 - D14 K11 upútavka (nadpis = text, „antihmota“ bez väzby) → DOHODA (12. 12. 2026, „Y“): nadpis „Každý elektrón má svoj opak“, text „Fyzici mu hovoria antičastica a z antičastíc je antihmota. Existuje naozaj, alebo len vo filmoch?“ (neprezrádza tip D15). ZAPRACOVANÉ.
 - D14 hotový (12. 12. 2026, celý v repozitári, spolu s D13 ešte nie v TestFlighte). Ďalej: D15 K1.
-- D15 K1 má priamo odpovedať na včerajšiu upútavku → DOHODA (12. 12. 2026, „Y“): „Existuje naozaj. Lekári ju používajú každý deň. A trochu jej vyrába aj banán.“ (nadpis ostáva). ZAPRACOVANÉ. Ďalej: D15 K2.
+- D15 K1 má priamo odpovedať na včerajšiu upútavku → DOHODA (12. 12. 2026, „Y“): „Existuje naozaj. Lekári ju používajú každý deň. A trochu jej vyrába aj banán.“ (nadpis ostáva). ZAPRACOVANÉ.
+- D15 K2 tip: „žiarenie“ hmlisté (rádioaktivita, Wi-Fi) → DOHODA (12. 12. 2026, „Y“): „Obe zaniknú a ostanú fotóny“. ZAPRACOVANÉ. Ďalej: D15 K3.

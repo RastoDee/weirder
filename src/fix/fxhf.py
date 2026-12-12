@@ -126,4 +126,5 @@ F = [
     ("Existuje antihmota naozaj?", "Každý elektrón má svoj opak", "Every electron has an opposite", "Jedes Elektron hat ein Gegenstück"),
     ("Existuje naozaj, alebo len vo filmoch?", "Fyzici mu hovoria antičastica a z antičastíc je antihmota. Existuje naozaj, alebo len vo filmoch?", "Physicists call it an antiparticle, and antiparticles make up antimatter. Is it real, or only in films?", "Physiker nennen es Antiteilchen, und daraus besteht Antimaterie. Gibt es sie wirklich oder nur im Film?"),
     ("V skutočnosti ju lekári používajú každý deň. A trochu jej vyrába aj tvoje ovocie.", "Existuje naozaj. Lekári ju používajú každý deň. A trochu jej vyrába aj banán.", "It is real. Doctors use it every day. And a banana makes a little of it too.", "Es gibt sie wirklich. Ärzte nutzen sie jeden Tag. Und ein bisschen davon erzeugt auch eine Banane."),
+    ("Zmiznú a ostane žiarenie", "Obe zaniknú a ostanú fotóny", "Both vanish and photons are left", "Beide verschwinden, Photonen bleiben"),
 ]
