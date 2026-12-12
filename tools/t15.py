@@ -1321,4 +1321,12 @@ T15 = [
   "Letí rýchlejšie",
   "It travels faster",
   "Es fliegt schneller"),
+ ("V laseri fotón vyrobí svoju",
+  "Fotón vyláka z atómu svoju kópiu",
+  "A photon coaxes a copy of itself out of an atom",
+  "Ein Photon lockt seine Kopie hervor"),
+ ("Na 5. deň elektrón v atóme vyskočil",
+  "Z 5. dňa vieš, že elektrón na vyššom poschodí po chvíľke zoskočí a vyletí fotón. Zvyčajne zoskočí sám od seba. Zoskok sa však dá aj vyvolať. Keď popri atóme preletí fotón presne takej farby, akú dáva ten zoskok, elektrón zoskočí hneď. Nový fotón je presná kópia prvého: má rovnakú farbu aj smer. Prvý fotón pritom nič nestratí, energiu dal elektrón. Z jedného fotónu sú dva, z dvoch štyri.",
+  "From day 5 you know that an electron on a higher floor soon jumps down and a photon flies out. Usually it jumps on its own, but the jump can be triggered. If a photon of exactly that jump's colour passes, the electron jumps at once. The new photon is an exact copy: same colour, same direction. The electron gave the energy. One photon becomes two, two become four.",
+  "Vom 5. Tag weißt du: Ein Elektron im höheren Stockwerk springt bald herunter, und ein Photon fliegt heraus. Meist von selbst, doch der Sprung lässt sich auslösen. Fliegt ein Photon genau in seiner Farbe vorbei, springt das Elektron sofort. Das neue Photon ist eine exakte Kopie: gleiche Farbe, gleiche Richtung. Die Energie gab das Elektron. Aus einem Photon werden zwei, aus zwei vier."),
 ]
