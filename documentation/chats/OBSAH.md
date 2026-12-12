@@ -71,7 +71,7 @@ open), and for toy texts `LG=sk python3 tools/t3w.py`. Show him the new wording 
 
 ## 6. Open
 - Round 4: days 14–33 card by card with him (day 17 from card 8), and day 12 if he wants.
-- Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5").
+- Round 5 (12 Dec): the check of days 1–14 against the bar "material for ministries of education"; the list of findings is on his PC, `_work\kontrola_dni_1-14_2026-12-12.md`; he goes through them one by one (OPONENTURA.md "Kolo 5"). The strict second pass of days 1–14 (every card and toy read as a 12-year-old and as a 25-year-old layperson, findings per day, his Y per day) is done and on main, 12 Dec. He will say when the same pass starts from day 15 on; until then the other content thread works card by card. Still open from the first list: a few EN/DE-only wording items (he has not answered whether to fix them).
 - Release of the day 13 changes to TestFlight together with the next reviewed days (his decision, 6 Dec).
 - Agents for a rewritten day (README): Čitateľ 12, Čitateľ 20, Fyzik-oponent, Strážca pojmov.
 - The expert's review PDFs and our own working dumps are on his PC in `_work\` (not in this public repo).
