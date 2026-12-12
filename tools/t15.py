@@ -1525,4 +1525,12 @@ T15 = [
   "Molekula je niekoľko atómov spojených dokopy. Spoje medzi nimi pružia, takže atómy stále kmitajú ako závažia na pružinách. Ťažké závažie na mäkkej pružine kmitá pomaly, ľahké na tuhej rýchlo. Každá molekula má iné atómy aj spoje, a tak kmitá vlastným rytmom.",
   "A molecule is a few atoms joined together. The bonds between them are springy, so the atoms keep vibrating like weights on springs. A heavy weight on a soft spring swings slowly, a light one on a stiff spring fast. Each molecule has different atoms and bonds, so it vibrates in its own rhythm.",
   "Ein Molekül sind ein paar verbundene Atome. Die Bindungen zwischen ihnen federn, also schwingen die Atome ständig wie Gewichte an Federn. Ein schweres Gewicht an einer weichen Feder schwingt langsam, ein leichtes an einer harten schnell. Jedes Molekül hat andere Atome und Bindungen und schwingt daher in seinem eigenen Rhythmus."),
+ ("V chlade sa elektróny v supravodiči spoj",
+  "V chlade sa elektróny v supravodiči spoja do dvojíc, hoci sa odtláčajú. Jeden elektrón letí pomedzi kladné jadrá a priťahuje ich. Jadrá sa za ním na chvíľu stiahnu bližšie k sebe a spolu pritiahnu druhý elektrón. Také spojenie je slabé a v teple ho chvejúce sa atómy roztrhnú. V medi zas jadrá elektróny skoro neťahajú, a tak sa nespárujú ani v chlade. Čo ich drží v keramike, presne nevieme.",
+  None,
+  None),
+ ("Pravidlo zo 7. dňa: dva elektróny nesmú ",
+  "Pravidlo zo 7. dňa: dva elektróny nesmú bývať v jednej izbe. Spojená dvojica je však jedna nová častica. Nesie v sebe dvakrát „nesmú“, a ako mínus krát mínus je plus, platí pre ňu „smú“. Do jednej izby sa ich natlačia miliardy miliárd a ako prúd sa spolu pohnú drôtom. Do atómu narazí vždy len jedna dvojica a zabrzdila by sa, len keby ju náraz z izby vykopol. V chlade sú nárazy slabé, a tak prúd nič nebrzdí.",
+  None,
+  None),
 ]
