@@ -4,7 +4,7 @@ import i18n_units as U
 U.INCLUDE |= {'napr. Kvarka', 'napr. Bodka', 'Bodka', 'farba', 'Zajtra', '{m} svieti.', 'weirder', 'Jas', 'Zmeraj 20×', 'Farba = sila'}
 STORE = os.environ.get('STORE') == '1'
 if os.path.exists('tr/deep.json'): U.INCLUDE |= set(json.load(open('tr/deep.json'))['include'])
-for _f in ('tr/ihrisko.json', 'tr/v8.json'):
+for _f in ('tr/ihrisko.json', 'tr/v8.json', 'tr/pomalsie.json'):
     if os.path.exists(_f): U.INCLUDE |= set(json.load(open(_f))['include'])
 html = open('index.html').read()
 pre, rest = html.split('<script>', 1); js, post = rest.split('</script>', 1)
@@ -42,7 +42,7 @@ OV = json.load(open('tr/overrides.json'))
 if os.path.exists('tr/deep.json'):
     DP = json.load(open('tr/deep.json'))
     for lang in ('en', 'de'): OV[lang].update(DP[lang])
-for _f in ('tr/ihrisko.json', 'tr/v8.json'):
+for _f in ('tr/ihrisko.json', 'tr/v8.json', 'tr/pomalsie.json'):
     if os.path.exists(_f):
         IP = json.load(open(_f))
         for lang in ('en', 'de'): OV[lang].update(IP[lang])

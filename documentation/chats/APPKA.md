@@ -28,8 +28,13 @@ mechanics, Obsah writes the texts, Kresby draws.
 - **Task generator:** `src/gen.js` → `src/gen.build.js` (built in) — `genBoard` makes the daily board from banks of tasks of the
   days already seen (`seen(day)`), seeded so a day's board is stable.
 - **Test mode:** a hidden switch "Všetky dni sú otvorené · zamknúť späť" (`S.all`); in the web preview also `#vsetko`.
+- **„Ešte raz, pomalšie“:** `src/pomalsie.py` (build step after v8) adds the button „Pomalšie“ in the top row of a card,
+  beside the close cross (so the card's height does not change), and a sheet from the bottom with a title, 3–5 numbered
+  steps and a „Zo života“ box. Only on the cards listed in `src/pomalsie_texty.py` (key (day, card) from 1, SK/EN/DE
+  together; Obsah/Oponentúra write the texts after his Y). The build stops if a language or the 3–5 steps are missing.
 - Mechanics checks: `LG=sk python3 tools/t3w.py` (all toys), `LG=sk python3 tools/t4w.py` (daily tasks),
-  `python3 tools/t6.py sk en de` (Ihrisko). All must end with `errors [] 0`.
+  `python3 tools/t6.py sk en de` (Ihrisko), `python3 tools/t7.py sk en de` (the „Pomalšie“ button and sheet on every
+  card 4–6). All must end with `errors [] 0`.
 
 ## 4. Decisions (his, newest last)
 - Not a web app: iOS and Android only; free; SK, EN, DE. (30 Nov)
@@ -43,12 +48,20 @@ mechanics, Obsah writes the texts, Kresby draws.
 - Toys use the same words and pictures as the cards (day 4 "obrie čiastočky", day 7 floors and rooms, day 8 box and km/s,
   days 10–11 magnets). (2–4 Dec)
 
+- „Ešte raz, pomalšie“ (13 Dec, his idea, approved with Y): not on every card, only on chosen hard cards (mostly
+  „Prečo je to tak“). A small button „Pomalšie“ beside the cross; a sheet from the bottom, the same thing retold in plain
+  words: 3–5 numbered steps and one example from life, no 846 px limit. The card's own text stays complete and is not
+  lengthened — the sheet is a second try, not a continuation. Approved look: `appka/pomalsie/` in the project files.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
 areas around the notch, sharing) — those need his iPhone.
 
 ## 6. Open
+- „Pomalšie“: built and tested, no texts yet (`src/pomalsie_texty.py` empty, so the button shows nowhere). Texts and the
+  list of cards come from Oponentúra after his Y (candidates D22 K5, D23 K5, D24 K5). Android back button does not close
+  the sheet yet (the app has no back-button handling at all). Not seen on a real phone.
 - Check with him how far the current generator covers "after day 33" (difficulty ordering, variety) before building more.
 - Ihrisko phase 2.
 - Day 19 toy draws arrows, the cards now draw magnets (with Kresby).

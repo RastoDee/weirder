@@ -1,0 +1,23 @@
+{
+"include": [
+"Ešte raz, pomalšie",
+"Pomalšie",
+"Rozumiem, späť na kartu",
+"Zavrieť",
+"Zo života"
+],
+"en": {
+"Pomalšie": "Slower",
+"Ešte raz, pomalšie": "Once more, slowly",
+"Zo života": "In real life",
+"Rozumiem, späť na kartu": "Got it, back to the card",
+"Zavrieť": "Close"
+},
+"de": {
+"Pomalšie": "Langsamer",
+"Ešte raz, pomalšie": "Noch einmal, langsamer",
+"Zo života": "Aus dem Alltag",
+"Rozumiem, späť na kartu": "Verstanden, zurück zur Karte",
+"Zavrieť": "Schließen"
+}
+}
