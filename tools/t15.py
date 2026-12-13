@@ -2145,4 +2145,12 @@ T15 = [
   "Pusť si rast vesmíru pospiatky: galaxie sa približujú a vesmír je všade hustejší a horúcejší, ako vzduch stláčaný v pumpe. Pred necelými 14 miliardami rokov bol taký žeravý, že elektróny nevydržali v atómoch. Lietali voľne a svetlo do nich stále narážalo: vesmír bol žiariaca hmla. Tomuto horúcemu začiatku sa hovorí veľký tresk. Nebol to výbuch na jednom mieste, dialo sa to všade naraz. Čo bolo pred ním, nevieme.",
   None,
   None),
+ ("Fyzici zmerali, ako rýchlo obiehajú hviezdy v galaxiách",
+  "Ako vieme o niečom, čo nevidno? Jeho gravitácia zanecháva tri stopy. Prvá: hviezdy na okraji galaxií letia prirýchlo. Druhá: svetlo sa pri galaxii ohne, ako pri čiernej diere z 25. dňa. Ohýba sa viac, než by dokázali hviezdy, ktoré vidíme. Tretia: v najstaršom svetle z 28. dňa sú škvrny. Ich vzor prezrádza, koľko je vo vesmíre akej hmoty. Všetky tri stopy dávajú to isté: hmota z atómov je asi dvadsatina všetkého. Časticu temnej hmoty však ešte nikto nezachytil.",
+  "How do we know about the unseen? Its gravity leaves three traces. One: stars at the edges of galaxies move too fast. Two: light bends near a galaxy, as near the black hole on day 25, more than the stars we see could bend it. Three: the oldest light from day 28 has spots. Their pattern shows how much of each kind of matter there is. All three agree: matter made of atoms is a twentieth of everything. Yet nobody has caught a dark matter particle.",
+  "Woher wissen wir von Unsichtbarem? Seine Gravitation hinterlässt drei Spuren. Erstens: Sterne am Rand von Galaxien fliegen zu schnell. Zweitens: Licht wird nahe Galaxien gebogen wie am Schwarzen Loch von Tag 25, stärker, als es sichtbare Sterne könnten. Drittens: Das älteste Licht von Tag 28 hat Flecken. Ihr Muster verrät, wie viel es von welcher Materie gibt. Alle drei ergeben: Nur ein Zwanzigstel von allem ist aus Atomen. Ein Teilchen Dunkler Materie fing noch niemand ein."),
+ ("Tri rôzne merania hovoria to isté",
+  "Tri rôzne merania hovoria to isté",
+  "Three traces, one answer",
+  "Drei Spuren"),
 ]
