@@ -1813,4 +1813,12 @@ T15 = [
   "Čierne diery vyšli z Einsteinových rovníc už v roku 1916. Sám Einstein neveril, že naozaj existujú. O sto rokov neskôr sme jednu odfotili.",
   "Black holes came out of Einstein's equations as early as 1916. Einstein himself did not believe they really exist. A hundred years later we photographed one.",
   "Schwarze Löcher ergaben sich schon 1916 aus Einsteins Gleichungen. Einstein selbst glaubte nicht, dass es sie wirklich gibt. Hundert Jahre später haben wir eines fotografiert."),
+ ("Čierna diera je miesto, kde je natlačené",
+  "Čierna diera je miesto, kde je obrovské množstvo hmoty natlačené v maličkom priestore. Okolo nej je hranica, spoza ktorej sa už nič nevráti, ani svetlo. Preto je čierna. Fotka z roku 2019 ukazuje žeravý plyn, ktorý okolo nej krúži, a v jeho strede tmavý tieň. Táto čierna diera leží v cudzej galaxii a váži ako 6,5 miliardy Sĺnk. Čo je vnútri čiernej diery, nevieme.",
+  "A black hole is a place where a huge amount of matter is squeezed into a tiny space. Around it is a boundary beyond which nothing returns, not even light. That is why it is black. The 2019 photo shows glowing gas circling it, with a dark shadow in the middle. This one lies in another galaxy and weighs as much as 6.5 billion Suns. What is inside a black hole, we do not know.",
+  "In einem Schwarzen Loch steckt riesig viel Materie auf winzigem Raum. Um es liegt eine Grenze, hinter der nichts zurückkommt, auch kein Licht. Darum ist es schwarz. Das Foto von 2019 zeigt glühendes Gas, das es umkreist, mit einem dunklen Schatten in der Mitte. Dieses Loch liegt in einer fremden Galaxie und wiegt wie 6,5 Milliarden Sonnen. Was innen ist, wissen wir nicht."),
+ ("V roku 2019 sme uvideli tieň",
+  "V roku 2019 sme uvideli tieň čiernej diery",
+  "In 2019 we saw the shadow of a black hole",
+  "2019: Schatten eines Schwarzen Lochs"),
 ]
