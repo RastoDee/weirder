@@ -1657,4 +1657,12 @@ T15 = [
   "Presná kópia častice",
   "An exact copy of the particle",
   "Eine genaue Kopie des Teilchens"),
+ ("Vezmi qubit z 22. dňa, maličký magnet, ktorého severný pól mieri šikmo. Tomu",
+  "Vezmi qubit z 22. dňa, maličký magnet, ktorého severný pól mieri šikmo. Tomu, kam presne mieri, budeme hovoriť nastavenie. Pri teleportácii čaká inde, hoci aj tisíc kilometrov ďaleko, iná častica. Dostane presne také nastavenie, aké mal qubit, a qubit ho pritom stratí. Samotná častica nikam neletí.",
+  "Take a qubit from day 22, a tiny magnet whose north pole points at a slant. Where exactly it points we will call its setting. In teleportation another particle waits elsewhere, even a thousand kilometres away. It receives exactly the setting the qubit had, and the qubit loses it. The particle itself goes nowhere.",
+  "Nimm ein Qubit vom 22. Tag, einen winzigen Magneten, dessen Nordpol schräg zeigt. Wohin genau er zeigt, nennen wir Einstellung. Bei der Teleportation wartet woanders, auch tausend Kilometer weit weg, ein anderes Teilchen. Es bekommt genau die Einstellung des Qubits, und das Qubit verliert sie. Das Teilchen selbst reist nirgendwohin."),
+ ("Neprenáša sa častica, ale jej nastavenie",
+  "Neprenáša sa častica, ale jej nastavenie",
+  "What travels is not the particle but its setting",
+  "Nicht das Teilchen reist, sondern seine Einstellung"),
 ]
