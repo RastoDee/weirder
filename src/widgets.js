@@ -153,13 +153,32 @@ W.gate = { html: function (s) { var on = s.on, n = s.n || 0, g = '<rect x="20" y
   return panel(g, 'Tranzistor') + bigrow(n, 'prepnutí') + tog('sw', on ? 'Vypni bránu' : 'Zapni bránu', on, 1) +
     say(n < 4 ? 'Kremík medzi vstupom a výstupom prúd nevedie. Napätie na bráne v ňom otvorí cestu.' : 'Počet tvojich prepnutí: ' + n + '. ' + 'Čip v tvojom mobile má takýchto vypínačov miliardy a každý sa vie prepnúť až miliardykrát za sekundu. Z núl a jednotiek je táto appka.'); },
   act: function (a, v, s) { s.on = !s.on; s.n = (s.n || 0) + 1; } };
-// 18 laser
-W.laser = { html: function (s) { var p = s.p || 0, pump = s.pump, g = '<rect x="24" y="40" width="10" height="110" rx="3" fill="#fff"/><rect x="286" y="40" width="10" height="110" rx="3" fill="#fff" opacity=".5"/>';
-  for (var i = 0; i < 8; i++) g += '<circle cx="' + (62 + i % 4 * 62) + '" cy="' + (70 + Math.floor(i / 4) * 52) + '" r="11" fill="' + (pump && !(p > 1 && i < Math.log2(p)) ? '#C8FF3E' : '#33333F') + '"/>';
-  for (var j = 0; j < Math.min(p, 8); j++) g += wav(46 + j % 2 * 30, 84 + j * 4, 200, '#FF5A4D', 2.5);
-  if (p >= 64) g += '<path class="pop" d="M296 95h24" stroke="#FF5A4D" stroke-width="12" stroke-linecap="round"/>';
-  return panel(g, 'Laser: atómy medzi dvoma zrkadlami') + bigrow(p, 'rovnakých<br>fotónov') + tog('step', !pump ? 'Nabi atómy energiou' : p === 0 ? 'Pusti jeden fotón' : p < 64 ? 'Ďalší prelet medzi zrkadlami' : 'Odznova', null, 1) +
-    say(!pump ? 'Atómy sú na spodnom poschodí. Najprv im treba dodať energiu.' : p === 0 ? 'Nabité. Každý atóm je pripravený vypustiť fotón, stačí ho postrčiť.' : p < 64 ? 'Fotón, čo letí okolo nabitého atómu, z neho vytiahne svoju presnú kópiu. Z ' + p / 2 + ' je ' + p + '.' : 'Lavína rovnakých fotónov, všetky rovnakým smerom a v rovnakom rytme. Preto lúč lasera dosvieti až na Mesiac.'); },
+// 18 laser: fotón naozaj lieta medzi zrkadlami; pri nabitom atóme z neho vyletí presná kópia, lavína rastie pred očami
+W.laser = { html: function (s) { var p = s.p || 0, pump = s.pump;
+  return '<canvas id="cv" width="700" height="420" aria-label="Laser: atómy medzi dvoma zrkadlami"></canvas>' + bigrow(p, 'rovnakých<br>fotónov') + tog('step', !pump ? 'Nabi atómy energiou' : p === 0 ? 'Pusti jeden fotón' : p < 64 ? 'Ďalší prelet medzi zrkadlami' : 'Odznova', null, 1) +
+    say(!pump ? 'Atómy sú na spodnom poschodí. Najprv im treba dodať energiu.' : p === 0 ? 'Nabité. Každý atóm je pripravený vypustiť fotón, stačí ho postrčiť.' : p === 1 ? 'Prvý fotón letí medzi zrkadlami. Keď preletí okolo nabitého atómu, vyláka z neho svoju kópiu.' : p < 64 ? 'Fotón, čo letí okolo nabitého atómu, z neho vytiahne svoju presnú kópiu. Z ' + p / 2 + ' je ' + p + '.' : 'Lavína rovnakých fotónov, všetky rovnakým smerom a v rovnakom rytme. Preto lúč lasera dosvieti až na Mesiac.'); },
+  run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'), p = s.p || 0, pump = s.pump, p0 = p > 1 ? p / 2 : 0, t0 = 0, L = 74, R = 626, AX = [], k;
+    for (k = 0; k < 8; k++) AX.push([150 + k % 4 * 133, 150 + Math.floor(k / 4) * 120]);
+    var used = p > 1 ? Math.log2(p) : 0, used0 = p0 > 1 ? Math.log2(p0) : 0;
+    function lane(j, n) { return n <= 1 ? 210 : 70 + (j + .5) / n * 280; }
+    function f(tm) { if (!t0) t0 = tm; var a = (tm - t0) / 1000, j;
+      x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 420);
+      // zrkadlá: vľavo plné, vpravo priepustné
+      x.fillStyle = '#fff'; x.fillRect(L - 22, 50, 14, 320); x.globalAlpha = .5; x.fillRect(R + 8, 50, 14, 320); x.globalAlpha = 1;
+      // prvý prelet: zľava doprava za 1,3 s, potom fotóny ďalej kmitajú medzi zrkadlami spolu
+      var pass = Math.min(1, a / 1.3), bx = p ? L + pass * (R - L) : -99, n = p;
+      if (p > 1 && pass < 1) n = Math.round(p0 + p0 * Math.min(1, (bx - 150) / 400 + .001));
+      if (p && pass >= 1) { var q = ((a - 1.3) / 1.3) % 2; bx = q < 1 ? R - q * (R - L) : L + (q - 1) * (R - L); }
+      n = Math.max(p ? 1 : 0, Math.min(p, n));
+      AX.forEach(function (c, i) { var lit = pump && !(p > 1 && i < (pass < 1 ? used0 + (used - used0) * Math.min(1, Math.max(0, (bx - c[0]) / 40 + 1)) : used));
+        if (lit) { var gr = x.createRadialGradient(c[0], c[1], 0, c[0], c[1], 38); gr.addColorStop(0, 'rgba(200,255,62,.45)'); gr.addColorStop(1, 'rgba(200,255,62,0)'); x.fillStyle = gr; x.beginPath(); x.arc(c[0], c[1], 38, 0, 7); x.fill(); }
+        x.fillStyle = lit ? '#C8FF3E' : '#33333F'; x.beginPath(); x.arc(c[0], c[1], 22, 0, 7); x.fill(); });
+      // fotóny: krátke červené vlnky, všetky v rovnakom rytme
+      var vis = Math.min(n, 32); x.strokeStyle = '#FF5A4D'; x.lineWidth = vis > 16 ? 3 : 5; x.lineCap = 'round';
+      for (j = 0; j < vis; j++) { var y = lane(j, vis); x.beginPath(); for (var u = -60; u <= 0; u += 2) { var xx = bx + u, yy = y + 10 * Math.sin(u / 6 - a * 20); u === -60 ? x.moveTo(xx, yy) : x.lineTo(xx, yy); } x.stroke(); }
+      if (p >= 64) { x.globalAlpha = .6 + .4 * Math.sin(a * 8); x.fillStyle = '#FF5A4D'; x.fillRect(R + 22, 180, 78, 60); x.globalAlpha = 1; }
+      raf = requestAnimationFrame(f); }
+    stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { if (!s.pump) s.pump = true; else if (!s.p) s.p = 1; else if (s.p < 64) s.p *= 2; else { s.p = 0; s.pump = false; } } };
 // 19 magnetická rezonancia
 W.mri = { html: function (s) { var st = s.st || 0, g = '';

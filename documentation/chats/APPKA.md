@@ -69,6 +69,11 @@ mechanics, Obsah writes the texts, Kresby draws.
   small behind it (the picture of card 4). The sentence under the toy appears only after the flight. Texts unchanged.
   The start of the toy review (13 Dec, his Y): one toy at a time, a preview first, into the app only after his Y.
 
+- Day 18 toy `W.laser` (13 Dec, his Y): a canvas. Pumped atoms glow; one photon (a red wavelet) flies between the
+  mirrors; at each pass copies come out of the charged atoms, all flying together in one rhythm; used atoms go dark; at 64
+  a beam leaves through the right mirror. New sentence at the first photon (was „Z 0.5 sú 1“): „Prvý fotón letí medzi
+  zrkadlami. Keď preletí okolo nabitého atómu, vyláka z neho svoju kópiu.“
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
