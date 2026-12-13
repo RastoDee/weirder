@@ -1793,4 +1793,8 @@ T15 = [
   "miliardtín sekundy za deň. Vrchol je takmer 9 kilometrov nad morom. Čím ďalej od stredu Zeme, tým rýchlejšie čas plynie.",
   "billionths of a second per day. The summit is almost 9 kilometres above sea level. The farther from the Earth's centre, the faster time runs.",
   "milliardstel Sekunden pro Tag. Der Gipfel liegt fast 9 Kilometer über dem Meer. Je weiter vom Erdmittelpunkt, desto schneller läuft die Zeit."),
+ ("Porovnaj stôl so všetkými",
+  "Porovnaj podlahu so všetkými tromi miestami.",
+  "Compare the floor with all three places.",
+  "Vergleiche den Boden mit allen drei Orten."),
 ]
