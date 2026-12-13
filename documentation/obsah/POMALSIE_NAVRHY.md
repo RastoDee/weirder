@@ -36,3 +36,11 @@ Poznámka: Rasto sa pri karte pýtal „No a čo z toho vyplýva?“ – pomohol
 Zo života: (doplniť.)
 
 Poznámka: Rasto sa pýtal „Sú to dvojice častíc, to chvenie poľa?“ a chcel, aby zaznel fotón aj názov Hawkingovo žiarenie.
+
+## Ďalší kandidáti z oponentúry dní 29–33 (13. 12., zatiaľ len poznámky, čo má okno vysvetliť)
+
+- **D29 K6 (tri stopy temnej hmoty):** tretia stopa je na karte len tvrdenie. Okno: prečo vzor škvŕn v najstaršom svetle prezrádza, koľko je akej hmoty (hmla sa chvela ako zvuk; temná hmota len priťahuje, hmota z atómov sa aj tlačí späť; z veľkosti škvŕn sa dá vyčítať pomer).
+- **D29 K7 (hračka):** Rasto: „Čo tam má vidieť? Bude pridávať, a keď je na 220, tak čo?“ Pomohlo päť krokov: galaxia sa váži rýchlosťou; z viditeľného vychádza 90 km/s; namerané 220; pridávam neviditeľnú hmotu; pri päťnásobku sedí.
+- **D31 K4 (struna nie je bod):** Rasto namietol dva elektróny, ktoré sa odpudzujú. Pomohlo: jedna častica a jej gravitácia, Zem má povrch, bod nie. Do okna patrí aj vypustená veta: rovnaké nekonečno je pri elektrickej sile a tam ho fyzici vedia odstrániť, pri gravitácii ten postup zlyhá.
+- **D31 K5 (gravitón):** Rasto: „Čo znamená jeden tón vyzerá ako gravitácia?“ Pomohlo: každý spôsob kmitania = iná častica; jeden z nich sa správa presne ako kúsok gravitačnej vlny; nikto ho tam nevložil.
+- **D33 K5 (tri výklady):** Rasto: „To je nový fakt.“ a „Čo znamená, že elektrón vedie vlna?“ Pomohli štyri kroky: dve skutočné veci, častica a vlna; vlna prejde oboma štrbinami a spraví vzor; častica letí jednou a vlna ju unáša ako prúd loďku; preto dopadá tam, kde je vlna silná. Zdôrazniť, že je to tvrdenie výkladu, nie zmeraný fakt.
