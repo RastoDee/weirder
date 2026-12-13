@@ -2373,4 +2373,12 @@ T15 = [
   "Posledná zastávka. Štyri výklady, žiadny víťaz.",
   "The last stop. Four interpretations, no winner.",
   "Der letzte Halt. Vier Deutungen, kein Sieger."),
+ ("Prešiel si 33 dní kvantovej fyziky.",
+  "Máš za sebou 32 dní kvantovej fyziky a toto je posledný. Ostáva otázka, ktorú sme stále odkladali: čo z toho všetkého je naozaj skutočné?",
+  "You have 32 days of quantum physics behind you, and this is the last one. One question remains that we kept putting off: what of all this is actually real?",
+  "Du hast 32 Tage Quantenphysik hinter dir, und dies ist der letzte. Es bleibt die Frage, die wir immer aufgeschoben haben: Was von alldem ist wirklich real?"),
+ ("Kvantová fyzika patrí k najpresnejšie overeným teóriám.",
+  "Kvantová fyzika patrí k najpresnejšie overeným teóriám. Na tom, čo vypočíta, sa zhodnú všetci. A predsa sa fyzici už sto rokov sporia, čo sa pri meraní naozaj deje. Už v roku 1927 sa o to prel Albert Einstein s dánskym fyzikom Nielsom Bohrom a nedohodli sa nikdy.",
+  "Quantum physics is among the most precisely tested theories. Everyone agrees on what it calculates. And yet physicists have argued for a hundred years about what really happens in a measurement. As early as 1927 Albert Einstein argued about it with the Danish physicist Niels Bohr, and they never agreed.",
+  "Die Quantenphysik gehört zu den am genauesten geprüften Theorien. Über das, was sie ausrechnet, sind sich alle einig. Und doch streiten Physiker seit hundert Jahren, was bei einer Messung wirklich geschieht. Schon 1927 stritt Albert Einstein darüber mit dem dänischen Physiker Niels Bohr, und einig wurden sie sich nie."),
 ]
