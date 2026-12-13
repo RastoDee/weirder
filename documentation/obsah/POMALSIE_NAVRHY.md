@@ -72,7 +72,7 @@ Zo života: Tleskni. Presne vieš, kedy zvuk zaznel, ale zaspievať ho nevieš, 
 
 V čom je pomalšie: karta sa spolieha na obrázok; okno povie, prečo na presnú rýchlosť treba veľa vrcholov a prečo to nie je chyba merania.
 
-## D11 K5 – Prečo plán nestačí
+## D11 K5 – Prečo plán nestačí (ODLOŽENÉ 13. 12.: Rasto „nezrozumiteľné, pretlačidlované“; schválená je verzia s Emou a Filipom v src/pomalsie_texty.py; druhý odložený pokus bol „lístok“ s vypísanými tromi možnosťami a dvoma druhmi lístkov)
 1. Čo vieme: keď obaja stlačia rovnaké tlačidlo, vyjde vždy opak. Najjednoduchšie vysvetlenie by bolo, že častice si pri rozlúčke dohodli plán, odpoveď na každé tlačidlo vopred. Ako rukavice.
 2. Plán jednej častice sú tri odpovede, napríklad 1: hore, 2: hore, 3: dole. Druhá musí mať všade opak: dole, dole, hore. Inak by pri rovnakých tlačidlách nevychádzal vždy opak.
 3. Odpovede sú len dve, hore a dole, a tlačidlá tri. V každom pláne sa preto aspoň dve tlačidlá zhodujú. V našom sú to 1 a 2.
