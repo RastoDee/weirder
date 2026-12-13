@@ -1669,4 +1669,12 @@ T15 = [
   "Hľadáš správny kľúč z ôsmich. Kľúče sú ako osem miest na stene z 3. dňa a stĺpik ukazuje, aká silná je tam vlna. Na začiatku je všade rovnaká (1). Zámok vyskúša všetky kľúče naraz a vlnu pri správnom obráti, stĺpik mieri dolu (2). Počítač potom zoslabí to, čo je rovnaké ako väčšina, a zosilní to, čo sa líši. Obrátená vlna narastie, ostatné sa zmenšia (3). Po dvoch kolách meranie ukáže správny kľúč takmer isto.",
   None,
   None),
+ ("Nastavenie sa nedá zmerať ani odkopírovať",
+  "Nedá sa zmerať ani skopírovať",
+  "No measuring, no copying",
+  "Weder messen noch kopieren"),
+ ("Prečo nastavenie jednoducho nezmeriaš a nepošleš správou?",
+  "Prečo nastavenie jednoducho nezmeriaš a nepošleš správou? Meranie sa vie spýtať len jedno: hore, alebo dole? Šikmý magnet ukáže jedno z toho a natočí sa tým smerom. Pôvodný smer je preč. Z tisícky kópií qubitu by sa dal zistiť: každú zmeriaš a spočítaš, koľkokrát vyšla nula. Lenže kópiu neznámeho nastavenia nespraví žiadny prístroj. V roku 1982 to dokázali William Wootters a Wojciech Zurek. Ani laser z 18. dňa nekopíruje dokonale.",
+  "Why not just measure the setting and send it in a message? A measurement asks only one thing: up or down? A slanted magnet shows one and turns that way. The old direction is gone. A thousand copies of the qubit would reveal it: measure each and count the zeros. But no device can copy an unknown setting. William Wootters and Wojciech Zurek proved it in 1982. Even the day 18 laser does not copy perfectly.",
+  "Warum die Einstellung nicht messen und per Nachricht schicken? Eine Messung fragt nur eins: oben oder unten? Ein schräger Magnet zeigt eins davon und dreht sich dorthin. Die alte Richtung ist weg. Tausend Kopien des Qubits würden sie verraten: Miss jede und zähl die Nullen. Doch kein Gerät kann eine unbekannte Einstellung kopieren. Das bewiesen 1982 William Wootters und Wojciech Zurek. Auch der Laser vom 18. Tag kopiert nicht perfekt."),
 ]
