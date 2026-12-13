@@ -2033,4 +2033,8 @@ T15 = [
   "Nakresli bodky na balón a nafúkni ho. Každá bodka sa vzďaľuje od všetkých ostatných a žiadna nie je v strede. Čím sú dve bodky od seba ďalej, tým viac gumy medzi nimi rastie, a tým rýchlejšie sa vzďaľujú. Tak je to aj s galaxiami: samy nikam neletia, rastie priestor medzi nimi. Rastúci priestor cestou naťahuje aj vlny ich svetla. Svetlo s dlhšími vlnami je červenšie, preto je svetlo vzdialených galaxií posunuté k červenej.",
   "Draw dots on a balloon and blow it up. Every dot moves away from all the others and none is at the centre. The farther apart two dots are, the more rubber grows between them, and the faster they separate. Galaxies are the same: they do not fly anywhere, the space between them grows. The growing space also stretches the waves of their light on the way. Light with longer waves is redder, so the light of distant galaxies is shifted towards red.",
   "Male Punkte auf einen Ballon und blas ihn auf. Jeder Punkt entfernt sich von allen anderen, keiner ist die Mitte. Je weiter zwei Punkte auseinander sind, desto mehr Gummi wächst zwischen ihnen und desto schneller entfernen sie sich. So auch Galaxien: Sie fliegen nirgendwohin, der Raum zwischen ihnen wächst. Er dehnt unterwegs auch die Wellen ihres Lichts. Licht mit längeren Wellen ist röter, darum ist das Licht ferner Galaxien zum Roten verschoben."),
+ ("V strede Zeme",
+  "V čiernej diere",
+  "In a black hole",
+  "In einem Schwarzen Loch"),
 ]
