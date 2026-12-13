@@ -1,4 +1,6 @@
-# Texty okna „Pomalšie“ – pracovné návrhy (neschválené)
+# Texty okna „Pomalšie“ – pracovné a odložené návrhy
+
+STAV 13. 12. 2026 večer: všetkých 13 schválených okien je po Rastovom Y v `src/pomalsie_texty.py` (SK/EN/DE). Schválené znenie je tam; tu ostávajú pôvodné návrhy a odložené verzie. Bez zmeny prešli D3, D4, D8, D20, D21, D23; doplnené D19 (krok 5), D22 (krok 1); prepísané D11, D16, D24, D25, D26.
 
 Rasto 13. 12. 2026: texty „Pomalšie“ sa píšu priebežne popri oponentúre kariet, podľa toho, ako sa o kartách bavíme (čo mu nebolo jasné, ktoré vysvetlenie pomohlo). Musia byť ľudskou rečou, pre 12-ročného priaznivca fyziky aj 25-ročného laika. Okno je rozširujúca plocha: zmestí sa doň viac textu než na kartu. Prejdeme ich spolu až po 33. dni; dovtedy sú to len návrhy a do `src/pomalsie_texty.py` nejdú. Pri prechode ukázať vždy kartu aj okno pod sebou a povedať, v čom je okno pomalšie.
 
@@ -26,7 +28,7 @@ Zo života: Na mape vyzerá trasa lietadla z Európy do Ameriky ako oblúk cez G
 
 Poznámka: Rasto sa pri karte pýtal „No a čo z toho vyplýva?“ – pomohol krok 3 (ohnutie zvnútra vyzerá ako sila).
 
-## D26 K4 – Odkiaľ sa berie žiarenie čiernej diery
+## D26 K4 – Odkiaľ sa berie žiarenie čiernej diery (ODLOŽENÉ 13. 12.: opakovalo kartu; schválená verzia s riekou a vodopádom je v src/pomalsie_texty.py)
 1. Z vnútra čiernej diery neunikne nič. To stále platí.
 2. Prázdny priestor však nie je úplne pokojný. Pole sa v ňom stále trochu chveje (16. deň).
 3. Ľudia si to chvenie kreslia ako dvojice častíc, ktoré na okamih vzniknú a hneď zase zaniknú. Je to obrázok toho istého chvenia.
