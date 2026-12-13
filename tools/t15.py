@@ -1905,4 +1905,12 @@ T15 = [
   "Energia žiarenia sa nevzala z ničoho: zaplatila ju čierna diera. A keďže energia niečo váži, ako sme videli na 12. deň, čierna diera je čoraz ľahšia a menšia. Podľa výpočtu žiari menšia čierna diera silnejšie, takže sa zmenšuje čoraz rýchlejšie. Čo sa stane na úplnom konci, nevieme.",
   "The energy of the radiation did not come from nothing: the black hole paid for it. And since energy weighs something, as we saw on day 12, the black hole grows ever lighter and smaller. According to the calculation a smaller black hole glows more strongly, so it shrinks faster and faster. What happens at the very end, we do not know.",
   "Die Energie der Strahlung kam nicht aus dem Nichts: Das Schwarze Loch hat sie bezahlt. Und weil Energie etwas wiegt, wie wir am 12. Tag sahen, wird das Schwarze Loch immer leichter und kleiner. Laut Rechnung strahlt ein kleineres Schwarzes Loch stärker, also schrumpft es immer schneller. Was ganz am Ende geschieht, wissen wir nicht."),
+ ("Nevieme to. Je to výpočet",
+  "Je to výpočet, nie meranie",
+  "A calculation, not a measurement",
+  "Eine Rechnung, keine Messung"),
+ ("Čierna diera, ktorá váži ako Slnko, by žiarila tak slabo",
+  "Čierna diera, ktorá váži ako Slnko, by žiarila tak slabo, že to žiadny prístroj nezachytí. V laboratóriu však fyzici vyrobili napodobeninu: prúd tekutiny, ktorý tečie rýchlejšie, než sa v ňom šíri zvuk. Zvuk z neho neunikne, ako svetlo z čiernej diery. V roku 2019 pri takom zvukovom horizonte namerali žiarenie, aké Hawking predpovedal. Dôkaz o skutočných čiernych dierach to nie je, výpočtu to však pridáva na dôvere.",
+  "A black hole as heavy as the Sun would glow so faintly that no instrument could detect it. In the lab, though, physicists have built an imitation: a stream of fluid that flows faster than sound travels in it. Sound cannot escape from it, like light from a black hole. In 2019 they measured, at such a sound horizon, the radiation Hawking predicted. It is no proof about real black holes, but it adds trust in the calculation.",
+  "Ein Schwarzes Loch, so schwer wie die Sonne, würde so schwach strahlen, dass kein Gerät es misst. Im Labor bauten Physiker aber eine Nachbildung: eine Strömung, schneller als der Schall in ihr. Schall entkommt daraus nicht, so wie Licht aus einem Schwarzen Loch. 2019 maßen sie an so einem Schallhorizont die Strahlung, die Hawking vorhersagte. Kein Beweis für echte Schwarze Löcher, aber es stärkt das Vertrauen in die Rechnung."),
 ]
