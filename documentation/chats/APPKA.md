@@ -79,6 +79,9 @@ mechanics, Obsah writes the texts, Kresby draws.
   slow, Everest faster, GPS fastest), loop of 12 days. New labels „deň“ and „rozdiel je zväčšený“ (EN day / difference
   magnified, DE Tag / Unterschied vergrößert). The big number and the sentences unchanged.
 
+- Day 25 toy `W.bh` (13 Dec, his Y): light really flies along the path (a white dot with a lime tail, SVG animateMotion,
+  repeating); it escapes, bends round, or runs to the horizon and vanishes. The path stays lime (dimmer). Texts unchanged.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe

@@ -245,7 +245,9 @@ function ray(b) { var u = 1 / 30, du = Math.sqrt(Math.max(0, 1 / (b * b) - u * u
 W.bh = SL('Ako blízko mieriš', 100, function (v) {
   var b = 1.6 + v * .064, r = ray(b), d = '', S = 10.5;
   r.pts.forEach(function (p, i) { if (i % 6 === 0) { var X = 200 + p[0] * S, Y = 95 + p[1] * S; if (X > -40 && X < 360 && Y > -40 && Y < 230) d += (d ? 'L' : 'M') + X.toFixed(1) + ' ' + Y.toFixed(1); } });
-  return { svg: '<circle cx="200" cy="95" r="' + 1.5 * S + '" stroke="#55556A" stroke-width="2" stroke-dasharray="3 6"/><circle cx="200" cy="95" r="' + S + '" fill="#000" stroke="#FF5CA8" stroke-width="3"/><path d="' + d + '" stroke="#C8FF3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+  var nseg = d.split('L').length, dur = Math.max(1.2, nseg / 45).toFixed(2);
+  return { svg: '<circle cx="200" cy="95" r="' + 1.5 * S + '" stroke="#55556A" stroke-width="2" stroke-dasharray="3 6"/><circle cx="200" cy="95" r="' + S + '" fill="#000" stroke="#FF5CA8" stroke-width="3"/><path d="' + d + '" stroke="#C8FF3E" stroke-width="3" stroke-opacity=".6" stroke-linecap="round" stroke-linejoin="round"/>'
+      + [5, 4, 3, 2, 1, 0].map(function (k) { return '<circle r="' + (k ? 5 - k * .6 : 6) + '" fill="' + (k ? '#C8FF3E' : '#fff') + '" opacity="' + (1 - k * .15).toFixed(2) + '"><animateMotion dur="' + dur + 's" begin="' + (k * .05).toFixed(2) + 's" repeatCount="indefinite" path="' + d + '"/></circle>'; }).join(''),
     big: [b.toFixed(1).replace('.', ',') + '×', 'polomer<br>horizontu'], say: r.cap ? 'Svetlo prekročilo hranicu a už sa nevráti. Nie preto, že by ho niečo držalo. Všetky cesty odtiaľ vedú dnu.' : r.turns > 4.2 ? 'Tesne. Svetlo čiernu dieru skoro obehlo a až potom uniklo. Kúsok bližšie a je preč.' : 'Dráha svetla sa ohla, ale uniklo. Posúvaj bližšie.' };
 });
 // 26 vyparovanie
