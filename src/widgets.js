@@ -215,7 +215,7 @@ var RW = [[0, '13,8 miliardy rokov', 'Dnes. Galaxie sú ďaleko od seba a vzďa�
 W.rewind = SL('Pretoč čas dozadu', 0, function (v) {
   // okno je stále rovnako veľký kúsok vesmíru: galaxie sa k sebe len približujú a okno sa zapĺňa hustejšie, žiadny stred
   var k = Math.exp(-Math.min(v, 75) * .017), W0 = 320 * k, H0 = 190 * k, st = RW[0];
-  var warm = Math.max(0, Math.min(1, (v - 60) / 15)), fade = Math.max(0, Math.min(1, (88 - v) / 8)), fog = Math.max(0, Math.min(1, (v - 91) / 6));
+  var warm = Math.max(0, Math.min(1, (v - 60) / 15)), fade = Math.max(0, Math.min(1, (93 - v) / 2)), fog = Math.max(0, Math.min(1, (v - 94.5) / 2.5));
   var col = 'rgb(255,' + Math.round(255 - warm * 45) + ',' + Math.round(255 - warm * 193) + ')', rad = (v >= 75 ? 1.6 : 4.6 * Math.sqrt(k) * (1 - warm * .35)).toFixed(2);
   var g = '<rect x="0" y="0" width="320" height="190" rx="14" fill="#0A0A0F"/>';
   if (fade > 0) {
