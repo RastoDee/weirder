@@ -25,3 +25,14 @@ Poznámka: Rasto sa pri karte pýtal „Prečo šikmo? Ako to myslíš?“ – k
 Zo života: (doplniť, napr. dve lietadlá, ktoré letia z rovníka rovno na sever.)
 
 Poznámka: Rasto sa pri karte pýtal „No a čo z toho vyplýva?“ – pomohol krok 3 (ohnutie zvnútra vyzerá ako sila).
+
+## D26 K4 – Odkiaľ sa berie žiarenie čiernej diery
+1. Z vnútra čiernej diery neunikne nič. To stále platí.
+2. Prázdny priestor však nie je úplne pokojný. Pole sa v ňom stále trochu chveje (16. deň).
+3. Ľudia si to chvenie kreslia ako dvojice častíc, ktoré na okamih vzniknú a hneď zase zaniknú. Je to obrázok toho istého chvenia.
+4. Tesne pri horizonte sa to pokazí: jedna častica z dvojice spadne za horizont, druhá ostane vonku sama a nemá s kým zaniknúť.
+5. Tá, čo ostala, odletí preč ako skutočná častica, najčastejšie fotón. To je Hawkingovo žiarenie. Nevyletelo zvnútra, vzniklo tesne nad horizontom.
+
+Zo života: (doplniť.)
+
+Poznámka: Rasto sa pýtal „Sú to dvojice častíc, to chvenie poľa?“ a chcel, aby zaznel fotón aj názov Hawkingovo žiarenie.
