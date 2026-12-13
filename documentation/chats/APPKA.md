@@ -93,6 +93,11 @@ mechanics, Obsah writes the texts, Kresby draws.
 - Day 4 toy `W.box` (13 Dec, his Y): the dots land one by one (about 4 s), so the stripes (or one blurred heap) form before
   the eyes; „pásiky: áno / nie“ appears only at 70 %. A wrapper `W.box.run` in `src/v8.py`. Texts unchanged.
 
+- Toys of days 5, 6, 10 set in motion (13 Dec, his Y, group B „len rozhýbať“, texts unchanged): D5 the electron falls
+  from the chosen floor, then the photon flies out and its line lights up in the code; D6 the looks appear gradually over
+  ~2 s, the newest ringed (`s.sh` = how many are already shown); D10 (`src/v8.py`) both magnets spin and stop together,
+  the labels appear after the stop.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe

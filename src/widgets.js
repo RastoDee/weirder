@@ -25,15 +25,23 @@ var JMP = [['3 → 2', '#FF5A4D', 'červená', 250, 110], ['4 → 2', '#3EE0D0',
 W.levels = { html: function (s) {
   var seen = s.seen || [], cur = s.cur, g = '';
   [[2, 150], [3, 110], [4, 76], [5, 54]].forEach(function (l) { g += '<path d="M40 ' + l[1] + 'h150" stroke="#fff" stroke-width="3" stroke-linecap="round"/>' + txt(26, l[1] + 4, l[0], 12, '#B9B9C6'); });
-  if (cur !== undefined) { var j = JMP[cur]; g += '<path class="pop" d="M115 ' + j[4] + 'V144" stroke="' + j[1] + '" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><circle cx="115" cy="150" r="8" fill="#fff"/>' + '<g class="pop">' + wav(200, 100, 84, j[1], 5) + '</g>'; } else g += '<circle cx="115" cy="54" r="8" fill="#fff"/>';
-  g += '<rect x="20" y="166" width="280" height="18" rx="5" fill="#16161F"/>'; seen.forEach(function (i) { g += '<rect x="' + (20 + JMP[i][3]) + '" y="166" width="5" height="18" fill="' + JMP[i][1] + '"/>'; });
+  if (cur !== undefined) { var j = JMP[cur]; g += '<path d="M115 ' + j[4] + 'V144" stroke="' + j[1] + '" stroke-width="4" stroke-dasharray="2 8" stroke-linecap="round"/><circle cx="115" cy="' + j[4] + '" r="8" fill="#fff"><animate attributeName="cy" values="' + j[4] + ';' + j[4] + ';150" keyTimes="0;.4;1" dur=".9s" fill="freeze"/></circle>' + '<g opacity="0">' + wav(120, 140, 84, j[1], 5) + '<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.8;1" begin=".9s" dur="1.1s" fill="freeze"/><animateTransform attributeName="transform" type="translate" from="0 0" to="90 22" begin=".9s" dur="1.1s" fill="freeze"/></g>'; } else g += '<circle cx="115" cy="54" r="8" fill="#fff"/>';
+  g += '<rect x="20" y="166" width="280" height="18" rx="5" fill="#16161F"/>'; seen.forEach(function (i) { g += '<rect x="' + (20 + JMP[i][3]) + '" y="166" width="5" height="18" fill="' + JMP[i][1] + '"' + (i === cur ? ' opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.8s" dur=".3s" fill="freeze"/></rect>' : '/>'); });
   return panel(g, 'Poschodia elektrónu vo vodíku a jeho čiary') + '<div class="sg" style="font-size:15px;margin-top:10px">Nechaj elektrón spadnúť</div>' + opts('j', JMP.map(function (j) { return j[0]; }), cur) +
     say(seen.length === 0 ? 'Vyber, z ktorého poschodia spadne na druhé. Sleduj farbu fotónu.' : seen.length < 3 ? 'Skok ' + JMP[cur][0] + ' dá vždy presne ' + JMP[cur][2] + ' svetlo. Nikdy inú farbu. Skús ostatné.' : 'Tri čiary dole sú čiarový kód vodíka. Podľa takýchto kódov vieme, z čoho sú hviezdy, hoci sme pri nich nikdy neboli.');
 }, act: function (a, v, s) { s.cur = +v; s.seen = s.seen || []; if (s.seen.indexOf(+v) < 0) s.seen.push(+v); } };
 // 6 oblak
 W.cloud = { html: function (s) { var n = (s.d || []).length; return '<canvas id="cv" width="700" height="400" aria-label="Miesta, kde sa elektrón našiel"></canvas>' + bigrow(n, 'pozretí') + '<div class="two">' + tog('one', 'Pozri sa raz', null) + tog('many', 'Pozri sa 200×', null, 1) + '</div>' +
     say(n === 0 ? 'Zakaždým, keď sa pozrieš, nájdeš elektrón na jednom mieste. Kde, sa vopred nedá vedieť.' : n < 150 ? 'Zatiaľ to vyzerá náhodne. Pozri sa veľakrát.' : 'Toto je atóm: nie dráha, ale oblak šancí. Kde je hustý, tam elektrón nájdeš často. Ďaleko od jadra skoro nikdy.'); },
-  run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'); x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 400); x.fillStyle = '#C8FF3E'; x.globalAlpha = .75; (s.d || []).forEach(function (p) { x.beginPath(); x.arc(350 + p[0], 200 + p[1], 4, 0, 7); x.fill(); }); x.globalAlpha = 1; x.fillStyle = '#FF5CA8'; x.beginPath(); x.arc(350, 200, 9, 0, 7); x.fill(); },
+  run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'), D = s.d || [], from = Math.min(s.sh || 0, D.length), t0 = 0;
+    // nové pozretia sa objavujú postupne, každé najprv zablikne
+    function f(t) { if (!t0) t0 = t; var a = (t - t0) / 1000, n = Math.min(D.length, from + Math.floor(a / 1.6 * Math.max(1, D.length - from)));
+      x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 400); x.fillStyle = '#C8FF3E'; x.globalAlpha = .75;
+      for (var i = 0; i < n; i++) { x.beginPath(); x.arc(350 + D[i][0], 200 + D[i][1], 4, 0, 7); x.fill(); }
+      x.globalAlpha = 1; if (a < 1.9) for (i = Math.max(from, n - 6); i < n; i++) { x.strokeStyle = '#fff'; x.lineWidth = 2; x.beginPath(); x.arc(350 + D[i][0], 200 + D[i][1], 10, 0, 7); x.stroke(); }
+      x.fillStyle = '#FF5CA8'; x.beginPath(); x.arc(350, 200, 9, 0, 7); x.fill();
+      if (n < D.length || a < 2.2) raf = requestAnimationFrame(f); else s.sh = D.length; }
+    stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { s.d = s.d || []; for (var i = 0; i < (a === 'one' ? 1 : 200); i++) { var r = -(Math.log(Math.random()) + Math.log(Math.random()) + Math.log(Math.random())) * 26, t = Math.random() * 6.283; if (r < 195) s.d.push([r * Math.cos(t) * 1.6, r * Math.sin(t)]); } } };
 // 7 poschodia sa plnia
 var EL = ['vodík', 'hélium', 'lítium', 'berýlium', 'bór', 'uhlík', 'dusík', 'kyslík', 'fluór', 'neón', 'sodík', 'horčík', 'hliník', 'kremík', 'fosfor', 'síra', 'chlór', 'argón'];
