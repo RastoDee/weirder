@@ -106,6 +106,12 @@ mechanics, Obsah writes the texts, Kresby draws.
   `s.fresh`) 20 measurements one by one, the magnet snaps to 0 or 1, a dot joins the heap of 0s or 1s, the result sentence
   after the last; D23 at step 4 the two bits fly from Alice to Bob; D26 the car-sized hole shrinks to a flash and repeats.
 
+- Toys of days 27, 30, 32 set in motion (13 Dec, his Y, texts unchanged): D27 the nuclei named in the sentence fly in
+  (4 H → He, 3 He → C, C + He → O, two unnamed → Fe), a flash, the new element (`s.go`); gold after a red explosion;
+  D30 the joining line draws itself, then the force lights up; D32 the new branches grow from the old ends, dots after.
+  With this the toy review of 13 Dec is done: group A (live experiments) 4, 8, 9, 18, 19, 24, 25; group B (set in
+  motion) 5, 6, 10, 12, 16, 20, 22, 23, 26, 27, 30, 32; left as they are 7, 11, 13, 14, 15, 17, 21, 28, 29, 33; 31 texts.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
