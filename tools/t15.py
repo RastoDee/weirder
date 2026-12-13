@@ -1737,4 +1737,8 @@ T15 = [
   "Bob podľa nich otočí svoju časticu. Má presne to nastavenie, aké mal qubit u Alice. Qubit nikam neletel a kópia nevznikla.",
   "Following them, Bob turns his particle. It has exactly the setting the qubit had at Alice's. The qubit went nowhere and no copy was made.",
   "Danach dreht Bob sein Teilchen. Es hat genau die Einstellung, die das Qubit bei Alice hatte. Das Qubit reiste nirgendwohin, keine Kopie entstand."),
+ ("Za celý vek vesmíru by sa nepomýlili ani o sekundu",
+  "Za celý vek vesmíru, 13,8 miliardy rokov, by sa nepomýlili ani o sekundu. Fyzici nimi zistili o čase niečo, čomu sa ťažko verí.",
+  "Over the whole age of the universe, 13.8 billion years, they would not be off by even a second. With them physicists found out something about time that is hard to believe.",
+  "Im ganzen Alter des Universums, 13,8 Milliarden Jahre, gingen sie nicht einmal eine Sekunde falsch. Mit ihnen fanden Physiker über die Zeit etwas heraus, das man kaum glauben mag."),
 ]
