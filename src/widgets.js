@@ -213,8 +213,25 @@ W.fuse = { html: function (s) { var i = s.i || 0, f = FU[i];
 // 28 pretočenie vesmíru
 var RW = [[0, '13,8 miliardy rokov', 'Dnes. Galaxie sú ďaleko od seba a vzďaľujú sa.'], [25, '9 miliárd rokov', 'Vzniká Slnko a Zem. Vesmír je menší a hustejší.'], [50, '1 miliarda rokov', 'Prvé galaxie. Všetko je natlačené oveľa bližšie.'], [75, '200 miliónov rokov', 'Rozsvecujú sa prvé hviezdy. Predtým bola tma.'], [97, '380-tisíc rokov', 'Ďalej nevidno. Vesmír bol žeravá nepriehľadná hmla. Jej svetlo letí k nám dodnes zo všetkých smerov ako slabé mikrovlny.']];
 W.rewind = SL('Pretoč čas dozadu', 0, function (v) {
-  var k = 1 - v * .0086, g = '<rect x="0" y="0" width="320" height="190" rx="14" fill="rgb(' + Math.round(10 + v * 2.2) + ',' + Math.round(10 + v * 1.1) + ',' + Math.round(15 + v * .2) + ')"/>', st = RW[0];
-  for (var i = 0; i < 46; i++) { var a = i * 2.39996, r = 14 + 150 * Math.sqrt(i / 46); g += '<circle cx="' + (160 + r * Math.cos(a) * k * 1.05).toFixed(1) + '" cy="' + (95 + r * Math.sin(a) * k * .6).toFixed(1) + '" r="' + (v > 75 ? 3 : 5) + '" fill="' + (v > 75 ? '#FFD23E' : '#fff') + '" opacity="' + (v > 96 ? .5 : 1) + '"/>'; }
+  // okno je stále rovnako veľký kúsok vesmíru: galaxie sa k sebe len približujú a okno sa zapĺňa hustejšie, žiadny stred
+  var k = Math.exp(-Math.min(v, 75) * .017), W0 = 320 * k, H0 = 190 * k, st = RW[0];
+  var warm = Math.max(0, Math.min(1, (v - 60) / 15)), fade = Math.max(0, Math.min(1, (88 - v) / 8)), fog = Math.max(0, Math.min(1, (v - 91) / 6));
+  var col = 'rgb(255,' + Math.round(255 - warm * 45) + ',' + Math.round(255 - warm * 193) + ')', rad = (v >= 75 ? 1.6 : 4.6 * Math.sqrt(k) * (1 - warm * .35)).toFixed(2);
+  var g = '<rect x="0" y="0" width="320" height="190" rx="14" fill="#0A0A0F"/>';
+  if (fade > 0) {
+    var nx = Math.ceil((160 / W0) + .5), ny = Math.ceil((95 / H0) + .5);
+    for (var tx = -nx; tx <= nx; tx++) for (var ty = -ny; ty <= ny; ty++) {
+      var sd = ((tx + 50) * 7919 + (ty + 50) * 104729) % 233280;
+      for (var i = 0; i < 40; i++) {
+        sd = (sd * 9301 + 49297) % 233280; var px = ((i % 8) + sd / 233280) / 8;
+        sd = (sd * 9301 + 49297) % 233280; var py = ((i >> 3) + sd / 233280) / 5;
+        var x = 160 + (tx - .5 + px) * W0, y = 95 + (ty - .5 + py) * H0;
+        if (x > -3 && x < 323 && y > -3 && y < 193) g += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + rad + '" fill="' + col + '"/>';
+      }
+    }
+    if (fade < 1) g = g.replace('<circle', '<g opacity="' + fade.toFixed(2) + '"><circle') + '</g>';
+  }
+  if (fog > 0) g += '<defs><filter id="rwfog" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 .62  0 0 0 0 .25  0 0 0 1.6 -.35"/></filter></defs><g opacity="' + fog.toFixed(2) + '"><rect x="0" y="0" width="320" height="190" rx="14" fill="#E8662A"/><rect x="0" y="0" width="320" height="190" rx="14" filter="url(#rwfog)"/></g>';
   RW.forEach(function (x) { if (v >= x[0]) st = x; });
   return { svg: g, big: ['<span style="font-size:30px">' + st[1] + '</span>', 'vek<br>vesmíru'], say: st[2] };
 });

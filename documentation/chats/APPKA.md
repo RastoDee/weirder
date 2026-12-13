@@ -52,6 +52,9 @@ mechanics, Obsah writes the texts, Kresby draws.
   „Prečo je to tak“). A small button „Pomalšie“ beside the cross; a sheet from the bottom, the same thing retold in plain
   words: 3–5 numbered steps and one example from life, no 846 px limit. The card's own text stays complete and is not
   lengthened — the sheet is a second try, not a continuation. Approved look: `appka/pomalsie/` in the project files.
+- Day 28 toy `W.rewind` (13 Dec, his Y via Oponentúra „D28 K7 DOHODA“): the window stays full, the dots only get denser
+  going back (no centre, no explosion from one place); at 200 million years tiny yellow dots on dark; then dark (no light);
+  at 380 thousand years (v ≥ 97) no dots, only a glowing orange fog. The background does not brighten gradually.
 
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
