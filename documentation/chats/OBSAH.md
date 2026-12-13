@@ -63,6 +63,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - Never "sever častice": first the tiny magnet, then "severný pól" of that magnet, everywhere. (12 Dec: "Nemôže byť sever častice. Musí to byť konzistentné.")
 - A "room" (izba, day 7) is explained as "možnosť" (the day 4 word), never as "stav". (Y 12 Dec 2026)
 - Forces and waves "sa zrušia" (cancel); never "vyrušia sa" (reads as "disturb"). (Y 12 Dec 2026)
+- Higgs (13 Dec 2026): the Higgs field and boson live on day 14, card 8 ("Pole, ktoré dáva hmotnosť"), as in the book's chapter 13; always with the sentence that most of your weight is not from this field but from the energy in protons and neutrons (day 12). No separate day for it.
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
 
 ## 5. How to test
