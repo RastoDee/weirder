@@ -82,6 +82,10 @@ mechanics, Obsah writes the texts, Kresby draws.
 - Day 25 toy `W.bh` (13 Dec, his Y): light really flies along the path (a white dot with a lime tail, SVG animateMotion,
   repeating); it escapes, bends round, or runs to the horizon and vanishes. The path stays lime (dimmer). Texts unchanged.
 
+- Day 19 toy `W.mri` (13 Dec, his Y): a canvas with tiny red-blue magnets like cards 3–4 (no arrows). They point anywhere
+  and tremble; the big magnet turns most of them one way; after the radio waves (a yellow wave crosses) they tilt, circle
+  like a top, slowly return, and the pink line below fades; repeats every 6 s. Texts unchanged.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
@@ -93,5 +97,4 @@ areas around the notch, sharing) — those need his iPhone.
   the sheet yet (the app has no back-button handling at all). Not seen on a real phone.
 - Check with him how far the current generator covers "after day 33" (difficulty ordering, variety) before building more.
 - Ihrisko phase 2.
-- Day 19 toy draws arrows, the cards now draw magnets (with Kresby).
 - Never verified on a real phone: sharing, vibration, the reminder, safe areas (from the repo README).

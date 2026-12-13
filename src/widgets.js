@@ -180,13 +180,29 @@ W.laser = { html: function (s) { var p = s.p || 0, pump = s.pump;
       raf = requestAnimationFrame(f); }
     stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { if (!s.pump) s.pump = true; else if (!s.p) s.p = 1; else if (s.p < 64) s.p *= 2; else { s.p = 0; s.pump = false; } } };
-// 19 magnetická rezonancia
-W.mri = { html: function (s) { var st = s.st || 0, g = '';
-  for (var i = 0; i < 15; i++) { var cx = 40 + i % 5 * 60, cy = 30 + Math.floor(i / 5) * 42, ang = st === 0 ? i * 137 % 360 : st === 1 ? (i === 3 || i === 11 ? 180 : 0) : 90;
-    g += '<g style="transform-origin:' + cx + 'px ' + cy + 'px;transform:rotate(' + ang + 'deg);transition:transform .6s' + (st === 2 ? ';animation:spin 1.2s linear infinite' : '') + '"><path d="M' + cx + ' ' + (cy + 14) + 'V' + (cy - 14) + 'm-6 7 6-7 6 7" stroke="' + (st ? '#C8FF3E' : '#fff') + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>'; }
-  if (st === 2) { var d = 'M20 168'; for (var k = 0; k < 28; k++) d += 'q5 ' + (-18 * Math.exp(-k / 9)).toFixed(1) + ' 10 0'; g += '<path d="' + d + '" stroke="#FF5CA8" stroke-width="3" stroke-linecap="round"/>'; } else g += '<path d="M20 168h280" stroke="#33333F" stroke-width="3" stroke-linecap="round"/>';
-  return panel(g, 'Jadrá vodíka ako malé magnetky') + tog('st', ['Zapni veľký magnet', 'Pošli rádiový impulz', 'Odznova'][st], null, 1) +
+// 19 magnetická rezonancia: maličké magnety (ako na kartách) najprv mieria hocikam, magnet prístroja ich natočí, rádiové vlny ich naklonia, krúžia a signál doznieva
+W.mri = { html: function (s) { var st = s.st || 0;
+  return '<canvas id="cv" width="700" height="420" aria-label="Jadrá vodíka ako malé magnetky"></canvas>' + tog('st', ['Zapni veľký magnet', 'Pošli rádiový impulz', 'Odznova'][st], null, 1) +
     say(['Jadrá vodíka vo vode tvojho tela sú malé magnetky. Bežne mieria hocikam.', 'V silnom magnete sa ich o trošku viac otočí po smere poľa. Teraz ich treba rozkrútiť.', 'Impulz ich sklopil a teraz krúžia. Pritom vysielajú slabý signál, ružová vlna dole. Z toho, ako rýchlo doznieva, prístroj spozná druh tkaniva.'][st]); },
+  run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'), st = s.st || 0, t0 = 0, M = [], i, sd = 5, TR = [];
+    function rn() { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; }
+    for (i = 0; i < 15; i++) M.push({ x: 110 + i % 5 * 120, y: 70 + Math.floor(i / 5) * 100, a0: rn() * 6.283, al: i % 3 !== 1, w: rn() * 6.283 });
+    function bar(cx, cy, dx, dy) { var L = 32, nx = -dy, ny = dx, k, hw = 15; for (k = 0; k < 2; k++) { var sx = k ? -1 : 1; x.fillStyle = k ? '#4DA3FF' : '#FF5A4D'; x.beginPath(); x.moveTo(cx + nx * hw, cy + ny * hw); x.lineTo(cx + sx * dx * L + nx * hw, cy + sx * dy * L + ny * hw); x.lineTo(cx + sx * dx * L - nx * hw, cy + sx * dy * L - ny * hw); x.lineTo(cx - nx * hw, cy - ny * hw); x.closePath(); x.fill(); } }
+    function f(tm) { if (!t0) t0 = tm; var a = (tm - t0) / 1000, P = 6, c = st === 2 ? a % P : 0, tilt = st === 2 ? 1.45 * Math.exp(-Math.max(0, c - .4) / 1.3) * Math.min(1, c / .4) : 0, sig = 0;
+      x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 420);
+      if (st) { x.strokeStyle = '#26263A'; x.lineWidth = 3; for (i = 0; i < 8; i++) { x.beginPath(); x.moveTo(50 + i * 86, 20); x.lineTo(50 + i * 86, 320); x.stroke(); } }
+      if (st === 2 && c < .9) { x.strokeStyle = '#FFD23E'; x.lineWidth = 5; x.beginPath(); for (var u = 0; u <= 120; u += 3) { var xx = -120 + c * 1000 + u, yy = 170 + 16 * Math.sin(u / 8); u ? x.lineTo(xx, yy) : x.moveTo(xx, yy); } x.stroke(); }
+      M.forEach(function (m) { var dx, dy;
+        if (!st) { var q = m.a0 + .15 * Math.sin(a * 1.3 + m.w); dx = Math.sin(q); dy = -Math.cos(q); }
+        else { var e = Math.min(1, a / .8), up = m.al ? 0 : m.a0, th = st === 1 ? m.a0 + (up - m.a0) * (1 - Math.pow(1 - e, 3)) : up;
+          if (st === 2 && m.al) { var ph = a * 9 + m.w * .2; dx = Math.sin(tilt) * Math.cos(ph); dy = -Math.cos(tilt); sig += Math.sin(tilt) * Math.cos(ph); }
+          else { dx = Math.sin(th); dy = -Math.cos(th); } }
+        bar(m.x, m.y, dx, dy); });
+      // signál dole: ružová čiara, ktorá doznieva
+      if (st === 2) { TR.push(sig / 10); if (TR.length > 160) TR.shift(); } else TR = [];
+      x.strokeStyle = st === 2 ? '#FF5CA8' : '#33333F'; x.lineWidth = 4; x.beginPath(); if (!TR.length) { x.moveTo(30, 370); x.lineTo(670, 370); } else TR.forEach(function (v, k) { var xx = 30 + k * 4, yy = 370 - v * 40; k ? x.lineTo(xx, yy) : x.moveTo(xx, yy); }); x.stroke();
+      raf = requestAnimationFrame(f); }
+    stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { s.st = ((s.st || 0) + 1) % 3; } };
 // 20 supravodič
 W.cold = SL('Teplota', 0, function (v) {
