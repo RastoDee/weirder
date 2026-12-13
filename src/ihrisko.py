@@ -39,7 +39,7 @@ G = [
  (("Vyskúšaj všetky tri veľkosti čiernej diery.", "Try all three sizes of black hole.", "Probiere alle drei Größen von Schwarzen Löchern."), "z.v['0'] && z.v['1'] && z.v['2']", "i"),
  (("Doveď hviezdu až po železo.", "Take the star all the way to iron.", "Bring den Stern bis zum Eisen."), "z.v['5']", "i"),
  (("Pretoč model až k najskoršiemu zobrazenému času.", "Rewind the model to the earliest time shown.", "Spul das Modell bis zur frühesten gezeigten Zeit zurück."), "s.v !== undefined && s.v >= 99", None),
- (("Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.", "Keep adding invisible matter until the galaxy holds together.", "Gib unsichtbare Materie dazu, bis die Galaxie zusammenhält."), "s.v !== undefined && Math.round(s.v / 10) >= 4 && Math.round(s.v / 10) <= 6", None),
+ (("Pridávaj neviditeľnú hmotu, kým galaxia nebude držať pokope.", "Keep adding invisible matter until the galaxy holds together.", "Gib unsichtbare Materie dazu, bis die Galaxie zusammenhält."), "s.v !== undefined && Math.round(s.v / 10) >= 4 && Math.round(s.v / 10) <= 6", None),
  (("Spájaj sily, kým sa dá.", "Join the forces as far as you can.", "Verbinde die Kräfte, so weit es geht."), "z.v['4']", "i"),
  (("Zahraj všetky štyri tóny.", "Play all four tones.", "Spiel alle vier Töne."), "z.v['0'] && z.v['1'] && z.v['2'] && z.v['3']", "m"),
  (("Otvor 10 krabíc v modeli mnohých svetov a pozri sa, koľko je vetiev.", "Open 10 boxes in the many-worlds model and see how many branches there are.", "Öffne 10 Kisten im Viele-Welten-Modell und schau, wie viele Zweige es gibt."), "z.v['10']", "n"),
