@@ -55,6 +55,15 @@ W.box = SL(''' + q(('Čo posielaš na štrbiny', 'What you send at the slits', '
   g += txt(160, 20, nm[st], 15) + txt(160, 182, V > .5 ? ''' + q(('pásiky: áno', 'stripes: yes', 'Streifen: ja')) + r''' : ''' + q(('pásiky: nie', 'stripes: no', 'Streifen: nein')) + r''', 13, V > .5 ? '#C8FF3E' : '#B9B9C6');
   return { svg: g, say: sy[st], label: ''' + q(('Stena, na ktorú dopadajú bodky', 'Wall the dots land on', 'Wand, auf der die Punkte landen')) + r''' };
 });
+// 4. deň: bodky dopadajú jedna po druhej, pásiky (alebo dve kôpky) vznikajú pred očami
+W.box.run = (function (r0) { return function (s) { r0(s); var first = null, t0 = 0;
+  function f(t) { var wp = document.getElementById('wp'); if (!wp) return; var C = wp.querySelectorAll('circle[fill="#FF5CA8"]'), i;
+    if (C[0] !== first) { first = C[0]; t0 = t; }
+    var n = Math.floor((t - t0) / 3600 * C.length * 1.0);
+    for (i = 0; i < C.length; i++) C[i].style.opacity = i < n ? 1 : 0;
+    var lb = wp.querySelectorAll('text'); if (lb.length) lb[lb.length - 1].style.opacity = n >= C.length * .7 ? 1 : 0;
+    raf = requestAnimationFrame(f); }
+  stopAnim(); raf = requestAnimationFrame(f); }; })(W.box.run);
 W.blur = SL(''' + q(('Ako presne chceš vedieť, kde je', 'How precisely you want to know where it is', 'Wie genau du wissen willst, wo es ist')) + r''', 50, function (v) {
   var L = Math.pow(10, 1 - 2 * v / 100), dv = 360 / L, w = 24 + (1 - v / 100) * 236, cx = 160, g = '', r = 11;
   function rnd() { r = (r * 9301 + 49297) % 233280; return r / 233280; }

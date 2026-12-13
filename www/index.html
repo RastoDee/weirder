@@ -1684,6 +1684,15 @@ W.box = SL(_(1760), 0, function (v, s) {
   g += txt(160, 20, nm[st], 15) + txt(160, 182, V > .5 ? _(1770) : _(1771), 13, V > .5 ? '#C8FF3E' : '#B9B9C6');
   return { svg: g, say: sy[st], label: _(1772) };
 });
+// 4. deň: bodky dopadajú jedna po druhej, pásiky (alebo dve kôpky) vznikajú pred očami
+W.box.run = (function (r0) { return function (s) { r0(s); var first = null, t0 = 0;
+  function f(t) { var wp = document.getElementById('wp'); if (!wp) return; var C = wp.querySelectorAll('circle[fill="#FF5CA8"]'), i;
+    if (C[0] !== first) { first = C[0]; t0 = t; }
+    var n = Math.floor((t - t0) / 3600 * C.length * 1.0);
+    for (i = 0; i < C.length; i++) C[i].style.opacity = i < n ? 1 : 0;
+    var lb = wp.querySelectorAll('text'); if (lb.length) lb[lb.length - 1].style.opacity = n >= C.length * .7 ? 1 : 0;
+    raf = requestAnimationFrame(f); }
+  stopAnim(); raf = requestAnimationFrame(f); }; })(W.box.run);
 W.blur = SL(_(146), 50, function (v) {
   var L = Math.pow(10, 1 - 2 * v / 100), dv = 360 / L, w = 24 + (1 - v / 100) * 236, cx = 160, g = '', r = 11;
   function rnd() { r = (r * 9301 + 49297) % 233280; return r / 233280; }

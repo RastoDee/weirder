@@ -90,6 +90,9 @@ mechanics, Obsah writes the texts, Kresby draws.
   wilder; the measured speeds are measured anew every 1.4 s (small and similar in a big box, hundreds to thousands in a
   tiny one). Done as a wrapper `W.blur.run` in `src/v8.py`. Texts unchanged.
 
+- Day 4 toy `W.box` (13 Dec, his Y): the dots land one by one (about 4 s), so the stripes (or one blurred heap) form before
+  the eyes; „pásiky: áno / nie“ appears only at 70 %. A wrapper `W.box.run` in `src/v8.py`. Texts unchanged.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
