@@ -60,14 +60,30 @@ W.blur = SL('Ako presne chceš vedieť, kde je', 50, function (v) {
   return { svg: g,
     say: v > 75 ? 'Miesto poznáš skoro presne. Rýchlosť sa rozliala, môže byť takmer hocijaká.' : v < 25 ? 'Rýchlosť poznáš skoro presne. Zato elektrón môže byť skoro kdekoľvek.' : 'Obe naraz ostré nikdy nebudú. Nie je to slabým prístrojom. Elektrón obe vlastnosti naraz presne nemá.' };
 });
-// 9 tunel
+// 9 tunel: častice naozaj letia na stenu, väčšina sa odrazí, pár sa objaví za ňou; v pozadí vlna, ktorá v stene slabne
 W.throw = { html: function (s) {
-  var t = s.t === undefined ? 1 : s.t, h = s.h || [], n = h.filter(Boolean).length, g = '';
-  for (var i = 0; i < 100; i++) g += '<circle cx="' + (22 + i % 10 * 15) + '" cy="' + (26 + Math.floor(i / 10) * 15) + '" r="5" fill="' + (h[i] ? '#C8FF3E' : '#33333F') + '"/>';
-  g += '<rect x="' + (196 - [4, 9, 16][t]) + '" y="16" width="' + [8, 18, 32][t] + '" height="158" rx="4" fill="#fff"/>' + txt(266, 100, n, 56, '#C8FF3E') + txt(266, 124, 'za stenou', 12, '#B9B9C6');
-  return panel(g, 'Sto častíc pred stenou') + '<div class="sg" style="font-size:15px;margin-top:10px">Hrúbka steny · šance sú ilustračné</div>' + opts('t', ['tenká', 'stredná', 'hrubá'], t) + tog('go', 'Hoď 100 častíc', null, 1) +
+  var t = s.t === undefined ? 1 : s.t, h = s.h || [], n = h.filter(Boolean).length;
+  return '<canvas id="cv" width="700" height="420" aria-label="Sto častíc pred stenou"></canvas>' + '<div class="sg" style="font-size:15px;margin-top:10px">Hrúbka steny · šance sú ilustračné</div>' + opts('t', ['tenká', 'stredná', 'hrubá'], t) + tog('go', 'Hoď 100 častíc', null, 1) +
     say(!h.length ? 'Žiadna z nich nemá dosť energie, aby stenu preletela. Hoď ich aj tak.' : n === 0 ? 'Tentoraz žiadna. Šanca je malá, ale nikdy nulová. Hoď znova.' : 'Zelené sa ocitli za stenou, hoci na ňu nemali. Čím hrubšia stena, tým prudšie šanca padá. V Slnku takto prejde jedno jadro z obrovského množstva, a stačí to.');
-}, act: function (a, v, s) { if (a === 't') s.t = +v; var p = [.22, .07, .01][s.t === undefined ? 1 : s.t]; s.h = []; for (var i = 0; i < 100; i++) s.h.push(Math.random() < p); } };
+}, run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'), t = s.t === undefined ? 1 : s.t, h = s.h || [], WW = [18, 40, 72][t], X0 = 372 - WW / 2, X1 = X0 + WW, t0 = 0, P = [], i, sy = cv.parentNode.querySelector('.say'), shown = !h.length, cnt = 0;
+    var sd = 11; function rn() { sd = (sd * 9301 + 49297) % 233280; return sd / 233280; } for (i = 0; i < 100; i++) P.push({ y: 50 + rn() * 300, d: rn() * 2.6, h: h[i], gx: 24 + i % 10 * 30, gy: 72 + Math.floor(i / 10) * 30, e: 460 + rn() * 120 });
+    if (h.length && sy) sy.style.visibility = 'hidden';
+    function f(tm) { if (!t0) t0 = tm; var a = (tm - t0) / 1000, k, ph = a * 5; x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 420);
+      // vlna: pred stenou plná, v stene slabne, za stenou malá
+      var A = 22, Af = A * Math.exp(-WW / [12, 16, 19][t] * 1.2); x.strokeStyle = 'rgba(140,124,255,.55)'; x.lineWidth = 3; x.beginPath();
+      for (k = 0; k <= 700; k += 4) { var amp = k < X0 ? A : k > X1 ? Af : A * Math.exp(-(k - X0) / WW * Math.log(A / Af)); var yy = 390 + amp * Math.sin(k / 22 - ph); k ? x.lineTo(k, yy) : x.moveTo(k, yy); } x.stroke();
+      x.fillStyle = '#fff'; x.fillRect(X0, 24, WW, 340);
+      cnt = 0;
+      P.forEach(function (p) { var px, py = p.y, col = '#55556A', r = 7, al = 1;
+        if (!h.length) { px = p.gx; py = p.gy; col = '#33333F'; }
+        else { var u = a - p.d; if (u < 0) { px = p.gx * .4 - 10; py = p.gy; col = '#33333F'; al = 0; }
+          else { px = u * 520; if (px < X0 - r) { col = '#B9B9C6'; } else if (p.h) { px = X1 + r + (u - (X0 - r) / 520) * 260; col = '#C8FF3E'; if (px > p.e) px = p.e; cnt++; } else { px = (X0 - r) - (u * 520 - (X0 - r)) * .8; col = '#77778C'; al = Math.max(0, px / X0); } } }
+        if (al <= 0) return; x.globalAlpha = al; x.fillStyle = col; x.beginPath(); x.arc(px, py, r, 0, 7); x.fill(); x.globalAlpha = 1; });
+      x.font = '700 76px Space Grotesk, sans-serif'; x.textAlign = 'right'; x.fillStyle = '#C8FF3E'; x.fillText(cnt, 680, 92); x.font = '700 22px Space Grotesk, sans-serif'; x.fillStyle = '#B9B9C6'; x.fillText('za stenou', 680, 122);
+      if (!shown && a > 3.6) { shown = true; if (sy) sy.style.visibility = ''; }
+      raf = requestAnimationFrame(f); }
+    stopAnim(); raf = requestAnimationFrame(f); },
+  act: function (a, v, s) { if (a === 't') s.t = +v; var p = [.22, .07, .01][s.t === undefined ? 1 : s.t]; s.h = []; for (var i = 0; i < 100; i++) s.h.push(Math.random() < p); } };
 // 10 previazané
 W.pair = { html: function (s) {
   var up = s.up, n = s.n || 0;

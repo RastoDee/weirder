@@ -64,6 +64,11 @@ mechanics, Obsah writes the texts, Kresby draws.
 - Day 31 toy `W.string` (13 Dec, his Y via Oponentúra „D31 K7 DOHODA“): every note has its own sentence and the particle's
   name shows beside the note's number (1 electron, 2 quark, 3 photon, 4 graviton; the pairing is only for show, the 4th text says so).
 
+- Day 9 toy `W.throw` (13 Dec, his Y): a canvas. 100 particles really fly at the wall; most bounce back grey, a few
+  appear behind it green and the counter „za stenou“ rises; underneath a wave runs, full before the wall, fading inside it,
+  small behind it (the picture of card 4). The sentence under the toy appears only after the flight. Texts unchanged.
+  The start of the toy review (13 Dec, his Y): one toy at a time, a preview first, into the app only after his Y.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
