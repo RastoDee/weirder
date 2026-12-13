@@ -344,3 +344,4 @@ Rasto 13. 12.: ku kartám pridať tlačidlo, ktoré tému prerozpráva ľudskou 
 Kandidáti po prechode kariet „Prečo je to tak“ dní 1–33 (NÁVRH, čaká na Rastovo Y):
 - Určite (13), Rasto 13. 12. Y: D3 K5, D4 K5, D8 K5, D11 K5, D16 K5, D19 K5, D20 K5, D21 K5, D22 K5, D23 K5, D24 K5, D25 K4, D26 K4.
 - Možno (7): D7 K5, D9 K4, D12 K5, D17 K5, D20 K4, D28 K4, D31 K4.
+- **24. deň, prísny prechod (Y 13. 12. 2026).** K3 nová posledná veta: „Volajú sa atómové hodiny: namiesto kyvadla v nich čas odmeriavajú atómy.“ (K6 a K8 hovoria „atómové hodiny“ bez vysvetlenia). K5: „Posádka vesmírnej stanice…“ (skratka ISS vypadla s jeho Y; oboje sa nezmestí). Denná úloha (mýtus/pravda, deň 24): „Hodiny na družici GPS nameriajú za deň o 38 milióntin sekundy viac.“ (nie „predbieha“; len SK). SK/EN/DE, všetky sa zmestia.
