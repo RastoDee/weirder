@@ -74,6 +74,11 @@ mechanics, Obsah writes the texts, Kresby draws.
   a beam leaves through the right mirror. New sentence at the first photon (was „Z 0.5 sú 1“): „Prvý fotón letí medzi
   zrkadlami. Keď preletí okolo nabitého atómu, vyláka z neho svoju kópiu.“
 
+- Day 24 toy `W.clocks` (13 Dec, his Y): a canvas. Both clocks run, one turn of the hand = one day, a counter „deň N“;
+  the chosen place's clock runs ahead (grey hand = where the floor clock is, a lime sector = the growing difference, head
+  slow, Everest faster, GPS fastest), loop of 12 days. New labels „deň“ and „rozdiel je zväčšený“ (EN day / difference
+  magnified, DE Tag / Unterschied vergrößert). The big number and the sentences unchanged.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe

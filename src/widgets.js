@@ -221,9 +221,23 @@ W.tele = { html: function (s) { var i = s.i || 0, g = '<rect x="10" y="20" width
   act: function (a, v, s) { s.i = ((s.i || 0) + 1) % 5; } };
 // 24 čas
 var CK = [['Na stole', '0', 'Toto sú tvoje základné hodiny. Všetko ostatné porovnáš s nimi.'], ['Tvoja hlava', '+16', 'bilióntin sekundy za deň. Hlava je ďalej od Zeme než nohy, čas jej plynie o chlp rýchlejšie. Zmerateľné to je už pri rozdiele pár centimetrov.'], ['Mount Everest', '+83', 'miliardtín sekundy za deň. Čím vyššie, tým slabšia gravitácia a rýchlejší čas.'], ['Družica GPS', '+38', 'milióntin sekundy za deň. Výška ju zrýchli o 45, rýchlosť letu spomalí o 7. Bez tejto opravy by ti navigácia ušla o kilometre denne.']];
-W.clocks = { html: function (s) { var i = s.i || 0, c = CK[i], off = [0, 6, 14, 34][i];
-  function face(cx, a, col) { return '<circle cx="' + cx + '" cy="90" r="62" stroke="' + col + '" stroke-width="5"/><path d="M' + cx + ' 90V46" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M' + cx + ' 90L' + (cx + 52 * Math.sin(a / 57.3)).toFixed(1) + ' ' + (90 - 52 * Math.cos(a / 57.3)).toFixed(1) + '" stroke="' + col + '" stroke-width="4" stroke-linecap="round"/>'; }
-  return panel(face(84, 120, '#fff') + face(236, 120 + off, '#C8FF3E') + txt(84, 180, 'stôl', 13) + txt(236, 180, c[0].toLowerCase(), 13, '#C8FF3E'), 'Dvoje hodín') + bigrow(c[1], i ? c[2].split('.')[0] : 'rozdiel') + opts('c', CK.map(function (k) { return k[0]; }), i) + say(i ? c[2].substring(c[2].indexOf('.') + 2) : c[2]); },
+W.clocks = { html: function (s) { var i = s.i || 0, c = CK[i];
+  return '<canvas id="cv" width="700" height="420" aria-label="Dvoje hodín"></canvas>' + bigrow(c[1], i ? c[2].split('.')[0] : 'rozdiel') + opts('c', CK.map(function (k) { return k[0]; }), i) + say(i ? c[2].substring(c[2].indexOf('.') + 2) : c[2]); },
+  run: function (s) { var cv = document.getElementById('cv'); if (!cv) return; var x = cv.getContext('2d'), i = s.i || 0, c = CK[i], G = [0, .004, .012, .03][i], t0 = 0, DAY = 1.2, LOOP = 12;
+    function face(cx, a, col, ghost) { var cy = 190, r = 120, k; x.lineWidth = 8; x.strokeStyle = col; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.stroke();
+      for (k = 0; k < 12; k++) { var q = k / 12 * 6.283; x.lineWidth = 4; x.strokeStyle = '#55556A'; x.beginPath(); x.moveTo(cx + Math.sin(q) * (r - 18), cy - Math.cos(q) * (r - 18)); x.lineTo(cx + Math.sin(q) * (r - 8), cy - Math.cos(q) * (r - 8)); x.stroke(); }
+      if (ghost !== undefined && a - ghost > .002) { x.fillStyle = 'rgba(200,255,62,.35)'; x.beginPath(); x.moveTo(cx, cy); x.arc(cx, cy, r - 24, ghost * 6.283 - 1.5708, a * 6.283 - 1.5708); x.closePath(); x.fill();
+        x.lineWidth = 6; x.strokeStyle = 'rgba(255,255,255,.45)'; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.sin(ghost * 6.283) * (r - 26), cy - Math.cos(ghost * 6.283) * (r - 26)); x.stroke(); }
+      x.lineWidth = 9; x.lineCap = 'round'; x.strokeStyle = col; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + Math.sin(a * 6.283) * (r - 26), cy - Math.cos(a * 6.283) * (r - 26)); x.stroke();
+      x.fillStyle = '#fff'; x.beginPath(); x.arc(cx, cy, 9, 0, 7); x.fill(); }
+    function f(tm) { if (!t0) t0 = tm; var d = ((tm - t0) / 1000 / DAY) % LOOP, base = d, ah = d + G * d;
+      x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 420);
+      face(180, base, '#fff'); face(520, ah, '#C8FF3E', i ? base : undefined);
+      x.textAlign = 'center'; x.font = '700 26px Space Grotesk, sans-serif'; x.fillStyle = '#fff'; x.fillText('stôl', 180, 350); x.fillStyle = '#C8FF3E'; x.fillText(c[0].toLowerCase(), 520, 350);
+      x.font = '700 22px Space Grotesk, sans-serif'; x.fillStyle = '#B9B9C6'; x.fillText('deň' + ' ' + (Math.floor(d) + 1), 350, 40);
+      if (i) x.fillText('rozdiel je zväčšený', 520, 392);
+      raf = requestAnimationFrame(f); }
+    stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { s.i = +v; } };
 // 25 čierna diera: skutočná dráha svetla
 function ray(b) { var u = 1 / 30, du = Math.sqrt(Math.max(0, 1 / (b * b) - u * u * (1 - u))), ph = Math.asin(b / 30), pts = [], h = .01, cap = false;
