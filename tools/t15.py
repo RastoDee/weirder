@@ -1609,4 +1609,12 @@ T15 = [
   "-krát. Čím bližšie magnet mieri k 0 hore, tým častejšie vyjde nula. Natoč ho a zmeraj znova.",
   "×. The closer the magnet points to 0 at the top, the more often zero comes up. Turn it and measure again.",
   "×. Je näher der Magnet zur 0 oben zeigt, desto öfter kommt die Null. Dreh ihn und miss noch einmal."),
+ ("Heslá sa na to už pripravujú",
+  "Nové šifry už máš v mobile",
+  "Your phone has new codes",
+  "Dein Handy hat neue Codes"),
+ ("Veľký kvantový počítač by vedel prelomiť",
+  "Veľký kvantový počítač by prelomil šifry, ktoré dnes chránia platby a správy. Ešte neexistuje, no zašifrovanú správu si niekto môže odložiť už dnes a rozlúštiť ju o roky. Preto sa šifry menia už teraz. V roku 2024 vyšli prvé tri nové, ktoré by podľa všetkého neprelomil ani kvantový počítač. Podobné už používajú aplikácie Signal a iMessage aj prehliadač Chrome.",
+  "A big quantum computer would break the codes that guard payments and messages today. It does not exist yet, but someone can store an encrypted message now and crack it years later. So codes are being changed already. In 2024 the first three new ones came out that, as far as we know, even a quantum computer could not break. Signal, iMessage and Chrome already use similar ones.",
+  "Ein großer Quantencomputer würde die Codes knacken, die heute Zahlungen und Nachrichten schützen. Noch gibt es ihn nicht, doch man kann eine verschlüsselte Nachricht heute speichern und Jahre später knacken. Darum wechselt man die Codes schon jetzt. 2024 erschienen die ersten drei neuen, die wohl nicht einmal ein Quantencomputer knacken könnte. Ähnliche nutzen schon Signal, iMessage und Chrome."),
 ]
