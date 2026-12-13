@@ -1697,6 +1697,20 @@ W.blur = SL(_(146), 50, function (v) {
   return { svg: g, label: _(1775),
     say: v > 75 ? _(1776) : v < 25 ? _(1777) : _(1778) };
 });
+// 8. deň: elektróny v krabici naozaj lietajú; čím menšia krabica, tým divokejšie, a zmerané rýchlosti sa stále menia
+W.blur.run = (function (r0) { return function (s) { r0(s); var D = [], last = 0, tc = 0;
+  function f(t) { var wp = document.getElementById('wp'); if (!wp) return; var v = s.v === undefined ? 50 : s.v, Lb = Math.pow(10, 1 - 2 * v / 100), dv = 360 / Lb, w = 24 + (1 - v / 100) * 236, x0 = 160 - w / 2 + 3, x1 = 160 + w / 2 - 3, m = Math.min(7, .35 * Math.sqrt(dv)), i;
+    var C = wp.querySelectorAll('circle[r="2.4"]');
+    for (i = 0; i < C.length; i++) { var d = D[i]; if (!d) { d = D[i] = { x: +C[i].getAttribute('cx'), y: +C[i].getAttribute('cy'), a: Math.random() * 6.283, g: .3 + Math.random() } }
+      var sp = m * d.g, vx = Math.cos(d.a) * sp, vy = Math.sin(d.a) * sp; d.x += vx; d.y += vy;
+      if (d.x < x0) { d.x = x0 + (x0 - d.x); d.a = Math.PI - d.a; } if (d.x > x1) { d.x = x1 - (d.x - x1); d.a = Math.PI - d.a; }
+      if (d.x < x0 || d.x > x1) d.x = x0 + Math.random() * (x1 - x0);
+      if (d.y < 22) { d.y = 44 - d.y; d.a = -d.a; } if (d.y > 80) { d.y = 160 - d.y; d.a = -d.a; }
+      C[i].setAttribute('cx', d.x.toFixed(1)); C[i].setAttribute('cy', d.y.toFixed(1)); }
+    if (t - tc > 1400) { tc = t; var T = wp.querySelectorAll('text[fill="#FF5CA8"]');
+      for (i = 0; i < T.length; i++) { var gs = (Math.random() + Math.random() + Math.random() + Math.random() - 2) / .58, q = Math.abs(gs) * dv * .8, n = q >= 100 ? Math.round(q / 10) * 10 : Math.max(1, Math.round(q)); T[i].textContent = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); } }
+    raf = requestAnimationFrame(f); }
+  stopAnim(); raf = requestAnimationFrame(f); }; })(W.blur.run);
 W.pair = { html: function (s) {
   var up = s.up, n = s.n || 0;
   function mag(cx, dir, op) {

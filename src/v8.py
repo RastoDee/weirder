@@ -68,6 +68,20 @@ W.blur = SL(''' + q(('Ako presne chceš vedieť, kde je', 'How precisely you wan
   return { svg: g, label: ''' + q(('Elektrón v krabici', 'Electron in a box', 'Elektron in einer Kiste')) + r''',
     say: v > 75 ? ''' + q(('Krabica je malá ako atóm: miesto vieš presne. Rýchlosť však zakaždým vyjde iná, aj tisíce kilometrov za sekundu.', 'The box is as small as an atom: you know the place exactly. But the speed comes out different every time, even thousands of kilometres per second.', 'Die Kiste ist so klein wie ein Atom: Den Ort kennst du genau. Aber die Geschwindigkeit fällt jedes Mal anders aus, sogar Tausende Kilometer pro Sekunde.')) + r''' : v < 25 ? ''' + q(('Krabica je veľká: miesto vieš len nepresne. Zmerané rýchlosti sú malé a podobné.', 'The box is big: you know the place only roughly. The measured speeds are small and similar.', 'Die Kiste ist groß: Den Ort kennst du nur ungefähr. Die gemessenen Geschwindigkeiten sind klein und ähnlich.')) + r''' : ''' + q(('Zmenšuj krabicu a sleduj zmerané rýchlosti. Čím presnejšie miesto, tým viac sa rýchlosti líšia.', 'Shrink the box and watch the measured speeds. The more exact the place, the more the speeds differ.', 'Mach die Kiste kleiner und schau auf die gemessenen Geschwindigkeiten. Je genauer der Ort, desto mehr unterscheiden sie sich.')) + r''' };
 });
+// 8. deň: elektróny v krabici naozaj lietajú; čím menšia krabica, tým divokejšie, a zmerané rýchlosti sa stále menia
+W.blur.run = (function (r0) { return function (s) { r0(s); var D = [], last = 0, tc = 0;
+  function f(t) { var wp = document.getElementById('wp'); if (!wp) return; var v = s.v === undefined ? 50 : s.v, Lb = Math.pow(10, 1 - 2 * v / 100), dv = 360 / Lb, w = 24 + (1 - v / 100) * 236, x0 = 160 - w / 2 + 3, x1 = 160 + w / 2 - 3, m = Math.min(7, .35 * Math.sqrt(dv)), i;
+    var C = wp.querySelectorAll('circle[r="2.4"]');
+    for (i = 0; i < C.length; i++) { var d = D[i]; if (!d) { d = D[i] = { x: +C[i].getAttribute('cx'), y: +C[i].getAttribute('cy'), a: Math.random() * 6.283, g: .3 + Math.random() } }
+      var sp = m * d.g, vx = Math.cos(d.a) * sp, vy = Math.sin(d.a) * sp; d.x += vx; d.y += vy;
+      if (d.x < x0) { d.x = x0 + (x0 - d.x); d.a = Math.PI - d.a; } if (d.x > x1) { d.x = x1 - (d.x - x1); d.a = Math.PI - d.a; }
+      if (d.x < x0 || d.x > x1) d.x = x0 + Math.random() * (x1 - x0);
+      if (d.y < 22) { d.y = 44 - d.y; d.a = -d.a; } if (d.y > 80) { d.y = 160 - d.y; d.a = -d.a; }
+      C[i].setAttribute('cx', d.x.toFixed(1)); C[i].setAttribute('cy', d.y.toFixed(1)); }
+    if (t - tc > 1400) { tc = t; var T = wp.querySelectorAll('text[fill="#FF5CA8"]');
+      for (i = 0; i < T.length; i++) { var gs = (Math.random() + Math.random() + Math.random() + Math.random() - 2) / .58, q = Math.abs(gs) * dv * .8, n = q >= 100 ? Math.round(q / 10) * 10 : Math.max(1, Math.round(q)); T[i].textContent = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); } }
+    raf = requestAnimationFrame(f); }
+  stopAnim(); raf = requestAnimationFrame(f); }; })(W.blur.run);
 W.pair = { html: function (s) {
   var up = s.up, n = s.n || 0;
   function mag(cx, dir, op) {

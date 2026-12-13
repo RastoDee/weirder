@@ -86,6 +86,10 @@ mechanics, Obsah writes the texts, Kresby draws.
   and tremble; the big magnet turns most of them one way; after the radio waves (a yellow wave crosses) they tilt, circle
   like a top, slowly return, and the pink line below fades; repeats every 6 s. Texts unchanged.
 
+- Day 8 toy `W.blur` (13 Dec, his Y): the dots in the box really fly and bounce off the walls; the smaller the box, the
+  wilder; the measured speeds are measured anew every 1.4 s (small and similar in a big box, hundreds to thousands in a
+  tiny one). Done as a wrapper `W.blur.run` in `src/v8.py`. Texts unchanged.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
