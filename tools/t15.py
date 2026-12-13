@@ -1641,4 +1641,8 @@ T15 = [
   "Vo filmoch človek zmizne a objaví sa inde. Čo z toho fyzici naozaj vedia?",
   "In films a person vanishes and appears somewhere else. How much of that can physicists really do?",
   "In Filmen verschwindet ein Mensch und taucht woanders auf. Was davon können Physiker wirklich?"),
+ ("V laboratóriách sa robí už tridsať rokov",
+  "Fyzici ju robia takmer tridsať rokov, dnes aj medzi Zemou a satelitom. Neprenáša sa pri nej však to, čo vo filmoch.",
+  "Physicists have been doing it for almost thirty years, today even between the Earth and a satellite. But what it carries across is not what the films show.",
+  "Physiker machen sie seit fast dreißig Jahren, heute sogar zwischen Erde und Satellit. Übertragen wird dabei aber nicht das, was Filme zeigen."),
 ]
