@@ -9,7 +9,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 
 ## 2. State today
 - **iOS:** the app record "weirder." exists in App Store Connect (bundle id `app.weirder`, created by him on 1 Dec 2026).
-  TestFlight builds run on his iPhone. The newest upload: 12 Dec 2026, build 40, days 1–21 after review and strict pass, day 22 cards 1–3 from review round 4
+  TestFlight builds run on his iPhone. The newest upload: 13 Dec 2026, build 41, days 1–29 after the strict
+  pass, day 30 and day 31 cards 1–4 from review round 4, new toys of days 28 and 29 (weirder commit `eaa1e97`). Before it: build 40, days 1–21 after review and strict pass, day 22 cards 1–3 from review round 4
   (weirder commit `adbab2e`). Before it: build 39, days 1–14 after the strict second pass
   (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
   (`c955ec8`).
