@@ -83,7 +83,7 @@ Zo života: Dvoch podozrivých vypočúvajú v oddelených miestnostiach a otáz
 
 V čom je pomalšie: každý krok úvahy zvlášť (prečo druhá častica musí mať opak, prečo sa dve tlačidlá zhodnú, odkiaľ je tretina); na karte je to v šiestich vetách za sebou.
 
-## D16 K5 – Prečo pole nikdy nestojí
+## D16 K5 – Prečo pole nikdy nestojí (ODLOŽENÉ 13. 12.: príliš blízko karte; schválená verzia s guľôčkou v miske je v src/pomalsie_texty.py)
 1. Z 8. dňa: nič nemôže mať naraz presné miesto aj presnú rýchlosť. Elektrón v malej krabici preto nikdy nestojí úplne pokojne.
 2. Pole nie je častica, ale platí preň podobné pravidlo. Predstav si ho ako hladinu vody: na každom mieste má nejakú výšku a tá výška sa nejako rýchlo mení.
 3. Úplne pokojná hladina by mala presnú výšku, nulu, a zároveň presnú rýchlosť zmeny, tiež nulu. Dve presné veci naraz, a práve to príroda nedovolí.
