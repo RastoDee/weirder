@@ -1589,4 +1589,8 @@ T15 = [
   "Zatiaľ vyhráva najmä vo vedeckých úlohách",
   "So far it wins mainly at scientific tasks",
   "Bisher siegt er vor allem in der Forschung"),
+ ("Obyčajný počítač ukladá každú nulu alebo jednotku do jedného vypínača zo 17. dňa. Kvantový",
+  "Obyčajný počítač ukladá všetko ako nuly a jednotky. Jedna nula alebo jednotka sa volá bit a drží ju jeden vypínač zo 17. dňa. Kvantový počítač má namiesto vypínača qubit, čiže kvantový bit. Môže to byť jedna častica, maličký magnet. Severný pól hore znamená 0, dole 1. Qubit však môže mieriť aj šikmo, a vtedy je nulou aj jednotkou naraz. To je superpozícia zo 4. dňa.",
+  "An ordinary computer stores everything as zeros and ones. A single zero or one is called a bit, and one switch from day 17 holds it. A quantum computer has a qubit instead, short for quantum bit. It can be a single particle, a tiny magnet. North pole up means 0, down means 1. But a qubit can also point at a slant, and then it is zero and one at once. That is the superposition from day 4.",
+  "Ein normaler Computer speichert alles als Nullen und Einsen. Eine einzelne Null oder Eins heißt Bit, und ein Schalter vom 17. Tag hält sie. Ein Quantencomputer hat stattdessen ein Qubit, also ein Quantenbit. Das kann ein einzelnes Teilchen sein, ein winziger Magnet. Nordpol oben heißt 0, unten 1. Ein Qubit kann aber auch schräg zeigen und ist dann Null und Eins zugleich. Das ist die Superposition vom 4. Tag."),
 ]
