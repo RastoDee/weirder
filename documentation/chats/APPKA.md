@@ -61,6 +61,9 @@ mechanics, Obsah writes the texts, Kresby draws.
   4–6 it holds, 7–10 the stars fall inwards. Every 6 s (or when the number changes) the galaxy starts again whole.
   Ihrisko goal: „Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.“ (4–6×). Preview: `appka/d29_k7/` in the project files.
 
+- Day 31 toy `W.string` (13 Dec, his Y via Oponentúra „D31 K7 DOHODA“): every note has its own sentence and the particle's
+  name shows beside the note's number (1 electron, 2 quark, 3 photon, 4 graviton; the pairing is only for show, the 4th text says so).
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe

@@ -62,7 +62,15 @@
 "Takto by to dopadlo, keby v galaxii bolo len to, čo vidíme. Hviezdy na okraji letia prirýchlo a gravitácia ich neudrží. Pridávaj neviditeľnú hmotu, kým galaxia nebude držať pokope.": "This is what would happen if the galaxy held only what we see. Stars at the edge move too fast and gravity cannot hold them. Keep adding invisible matter until the galaxy holds together.",
 "Stále málo. Hviezdy z okraja ešte odlietajú.": "Still too little. Stars at the edge are still flying off.",
 "Drží. Neviditeľnej hmoty treba asi päťkrát viac než viditeľnej. Toľko jej vychádza aj astronómom v skutočných galaxiách. Je to temná hmota: nesvieti a nikto nevie, z čoho je.": "It holds. It takes about five times more invisible matter than visible. Astronomers find the same in real galaxies. It is dark matter: it does not shine and nobody knows what it is made of.",
-"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Too much. At this speed the stars would fall inwards."
+"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Too much. At this speed the stars would fall inwards.",
+"Struna kmitá najjednoduchším spôsobom. V teórii strún by každý tón bol iná častica: tento napríklad elektrón. Vyskúšaj ďalšie tóny.": "The string vibrates in the simplest way. In string theory each note would be a different particle: this one, say, an electron. Try the other notes.",
+"Tá istá struna, iný tón. Toto by bol napríklad kvark.": "The same string, a different note. This would be, say, a quark.",
+"Ďalší tón, ďalšia častica: napríklad fotón, kúsok svetla.": "Another note, another particle: say a photon, a piece of light.",
+"A jeden z tónov by bol gravitón, kúsok gravitačnej vlny. Ktorý tón patrí ktorej častici, je tu len na ukážku. Skutočné struny by boli také malé, že ich dnes nevieme overiť žiadnym pokusom.": "And one of the notes would be a graviton, a piece of a gravitational wave. Which note belongs to which particle is only for show here. Real strings would be so small that no experiment today can check them.",
+"elektrón": "electron",
+"kvark": "quark",
+"fotón": "photon",
+"gravitón": "graviton"
 },
 "de": {
 "kvantová cesta": "weirder",
@@ -126,6 +134,14 @@
 "Takto by to dopadlo, keby v galaxii bolo len to, čo vidíme. Hviezdy na okraji letia prirýchlo a gravitácia ich neudrží. Pridávaj neviditeľnú hmotu, kým galaxia nebude držať pokope.": "So ginge es aus, wenn in der Galaxie nur das wäre, was wir sehen. Die Sterne am Rand fliegen zu schnell, die Gravitation hält sie nicht. Gib unsichtbare Materie dazu, bis die Galaxie zusammenhält.",
 "Stále málo. Hviezdy z okraja ešte odlietajú.": "Noch zu wenig. Sterne am Rand fliegen noch davon.",
 "Drží. Neviditeľnej hmoty treba asi päťkrát viac než viditeľnej. Toľko jej vychádza aj astronómom v skutočných galaxiách. Je to temná hmota: nesvieti a nikto nevie, z čoho je.": "Sie hält. Es braucht etwa fünfmal mehr unsichtbare Materie als sichtbare. So viel finden auch Astronomen in echten Galaxien. Das ist Dunkle Materie: Sie leuchtet nicht und niemand weiß, woraus sie besteht.",
-"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Zu viel. Bei diesem Tempo würden die Sterne nach innen fallen."
+"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Zu viel. Bei diesem Tempo würden die Sterne nach innen fallen.",
+"Struna kmitá najjednoduchším spôsobom. V teórii strún by každý tón bol iná častica: tento napríklad elektrón. Vyskúšaj ďalšie tóny.": "Die Saite schwingt auf die einfachste Art. In der Stringtheorie wäre jeder Ton ein anderes Teilchen: dieser zum Beispiel ein Elektron. Probier die anderen Töne.",
+"Tá istá struna, iný tón. Toto by bol napríklad kvark.": "Dieselbe Saite, ein anderer Ton. Das wäre zum Beispiel ein Quark.",
+"Ďalší tón, ďalšia častica: napríklad fotón, kúsok svetla.": "Noch ein Ton, noch ein Teilchen: zum Beispiel ein Photon, ein Stück Licht.",
+"A jeden z tónov by bol gravitón, kúsok gravitačnej vlny. Ktorý tón patrí ktorej častici, je tu len na ukážku. Skutočné struny by boli také malé, že ich dnes nevieme overiť žiadnym pokusom.": "Und einer der Töne wäre ein Graviton, ein Stück Gravitationswelle. Welcher Ton zu welchem Teilchen gehört, ist hier nur zur Anschauung. Echte Saiten wären so klein, dass sie heute kein Versuch prüfen kann.",
+"elektrón": "Elektron",
+"kvark": "Quark",
+"fotón": "Photon",
+"gravitón": "Graviton"
 }
 }
