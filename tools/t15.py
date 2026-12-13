@@ -1709,4 +1709,12 @@ T15 = [
   "Bob podľa číslic svoju časticu otočí. Pri 0 0 by ju nechal tak. Jeho častica má teraz presne to nastavenie, aké mal qubit u Alice. Qubit nikam neletel a kópia nevznikla.",
   "Following the digits, Bob turns his particle. With 0 0 he would leave it. His particle now has exactly the setting the qubit had at Alice's. The qubit went nowhere and no copy was made.",
   "Nach den Ziffern dreht Bob sein Teilchen. Bei 0 0 ließe er es so. Sein Teilchen hat jetzt genau die Einstellung, die das Qubit bei Alice hatte. Das Qubit reiste nirgendwohin, keine Kopie entstand."),
+ ("Qubit z 22. dňa nesie nastavenie. Keď ho pošleš káblom",
+  "Qubit z 22. dňa nesie nastavenie. Keď ho pošleš káblom a cestou sa stratí, je preč, lebo sa nedá skopírovať. Previazané dvojice sa však dajú vyrábať stále rovnaké: keď sa jedna cestou stratí, pošle sa ďalšia. Až keď má každá strana svoju časticu z dvojice, nastavenie qubitu sa teleportuje. V roku 2022 takto v holandskom Delfte spojili tri zariadenia do malej siete.",
+  "A qubit from day 22 carries a setting. If you send it down a cable and it gets lost, it is gone, because it cannot be copied. But entangled pairs can be made the same again and again: if one is lost on the way, another is sent. Only when each side has its particle of a pair is the qubit's setting teleported. In 2022 three devices in Delft, the Netherlands, were linked this way.",
+  "Ein Qubit vom 22. Tag trägt eine Einstellung. Geht es im Kabel verloren, ist es weg, denn kopieren lässt es sich nicht. Verschränkte Paare lassen sich aber immer gleich herstellen: Geht eins verloren, schickt man ein neues. Erst wenn jede Seite ihr Teilchen des Paars hat, wird die Einstellung teleportiert. 2022 verband man so in Delft in den Niederlanden drei Geräte."),
+ ("Takto sa budú spájať kvantové počítače",
+  "Takto sa budú spájať kvantové počítače",
+  "How quantum computers will link up",
+  "So werden Quantencomputer verbunden"),
 ]
