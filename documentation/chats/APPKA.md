@@ -55,6 +55,11 @@ mechanics, Obsah writes the texts, Kresby draws.
 - Day 28 toy `W.rewind` (13 Dec, his Y via Oponentúra „D28 K7 DOHODA“): the window stays full, the dots only get denser
   going back (no centre, no explosion from one place); at 200 million years tiny yellow dots on dark; then dark (no light);
   at 380 thousand years (v ≥ 97) no dots, only a glowing orange fog. The background does not brighten gradually.
+- Day 29 toy `W.galaxy` (13 Dec, his Y via Oponentúra „D29 K7 DOHODA“): an animated canvas. The stars always start
+  at the measured speed (a flat speed curve that fits 5× dark matter) and the player never changes it. The slider adds
+  invisible matter 0–10× of the visible (a purple halo grows): 0 the galaxy falls apart, 1–3 outer stars still fly off,
+  4–6 it holds, 7–10 the stars fall inwards. Every 6 s (or when the number changes) the galaxy starts again whole.
+  Ihrisko goal: „Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.“ (4–6×). Preview: `appka/d29_k7/` in the project files.
 
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for

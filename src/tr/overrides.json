@@ -55,7 +55,14 @@
 "Sedí. Každá molekula kmitá vlastným rytmom a svetlo ho prezradí.": "Right. Every molecule vibrates in its own rhythm, and the light gives it away.",
 "Nula vyšla": "Zero came up",
 "-krát, jednotka": "×, one",
-"-krát. Podarilo sa. Jedno meranie neovplyvníš, šancu áno. To isté robí kvantový počítač: pred meraním nastaví qubity tak, aby správna odpoveď vyšla takmer isto.": "×. You did it. One measurement is beyond your control, the chance is not. A quantum computer does the same: before measuring, it sets its qubits so the right answer is almost certain."
+"-krát. Podarilo sa. Jedno meranie neovplyvníš, šancu áno. To isté robí kvantový počítač: pred meraním nastaví qubity tak, aby správna odpoveď vyšla takmer isto.": "×. You did it. One measurement is beyond your control, the chance is not. A quantum computer does the same: before measuring, it sets its qubits so the right answer is almost certain.",
+"Galaxia, ktorej hviezdy obiehajú okolo stredu": "A galaxy whose stars orbit its centre",
+"viac neviditeľnej hmoty": "more invisible matter",
+"než viditeľnej": "than visible",
+"Takto by to dopadlo, keby v galaxii bolo len to, čo vidíme. Hviezdy na okraji letia prirýchlo a gravitácia ich neudrží. Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.": "This is what would happen if the galaxy held only what we see. Stars at the edge move too fast and gravity cannot hold them. Keep adding invisible matter until the galaxy holds together.",
+"Stále málo. Hviezdy z okraja ešte odlietajú.": "Still too little. Stars at the edge are still flying off.",
+"Drží. Treba asi päťkrát viac hmoty, než vidíme. Presne toľko jej vychádza astronómom v skutočných galaxiách. Nesvieti a nikto nevie, z čoho je.": "It holds. You need about five times more matter than we see. That is just what astronomers find in real galaxies. It does not shine and nobody knows what it is made of.",
+"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Too much. At this speed the stars would fall inwards."
 },
 "de": {
 "kvantová cesta": "weirder",
@@ -112,6 +119,13 @@
 "Sedí. Každá molekula kmitá vlastným rytmom a svetlo ho prezradí.": "Das stimmt. Jedes Molekül schwingt in seinem eigenen Rhythmus, und das Licht verrät ihn.",
 "Nula vyšla": "Null kam",
 "-krát, jednotka": "×, Eins",
-"-krát. Podarilo sa. Jedno meranie neovplyvníš, šancu áno. To isté robí kvantový počítač: pred meraním nastaví qubity tak, aby správna odpoveď vyšla takmer isto.": "×. Geschafft. Eine Messung steuerst du nicht, die Chance schon. So arbeitet ein Quantencomputer: Vorher stellt er die Qubits so ein, dass die richtige Antwort fast sicher ist."
+"-krát. Podarilo sa. Jedno meranie neovplyvníš, šancu áno. To isté robí kvantový počítač: pred meraním nastaví qubity tak, aby správna odpoveď vyšla takmer isto.": "×. Geschafft. Eine Messung steuerst du nicht, die Chance schon. So arbeitet ein Quantencomputer: Vorher stellt er die Qubits so ein, dass die richtige Antwort fast sicher ist.",
+"Galaxia, ktorej hviezdy obiehajú okolo stredu": "Eine Galaxie, deren Sterne um ihr Zentrum kreisen",
+"viac neviditeľnej hmoty": "mehr unsichtbare Materie",
+"než viditeľnej": "als sichtbare",
+"Takto by to dopadlo, keby v galaxii bolo len to, čo vidíme. Hviezdy na okraji letia prirýchlo a gravitácia ich neudrží. Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.": "So ginge es aus, wenn in der Galaxie nur das wäre, was wir sehen. Die Sterne am Rand fliegen zu schnell, die Gravitation hält sie nicht. Gib unsichtbare Materie dazu, bis die Galaxie zusammenhält.",
+"Stále málo. Hviezdy z okraja ešte odlietajú.": "Noch zu wenig. Sterne am Rand fliegen noch davon.",
+"Drží. Treba asi päťkrát viac hmoty, než vidíme. Presne toľko jej vychádza astronómom v skutočných galaxiách. Nesvieti a nikto nevie, z čoho je.": "Sie hält. Es braucht etwa fünfmal mehr Materie, als wir sehen. Genau so viel finden Astronomen in echten Galaxien. Sie leuchtet nicht und niemand weiß, woraus sie besteht.",
+"Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Zu viel. Bei diesem Tempo würden die Sterne nach innen fallen."
 }
 }

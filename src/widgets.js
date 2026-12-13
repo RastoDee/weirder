@@ -235,13 +235,27 @@ W.rewind = SL('Pretoč čas dozadu', 0, function (v) {
   RW.forEach(function (x) { if (v >= x[0]) st = x; });
   return { svg: g, big: ['<span style="font-size:30px">' + st[1] + '</span>', 'vek<br>vesmíru'], say: st[2] };
 });
-// 29 váženie galaxie
-W.galaxy = SL('Pridaj neviditeľnú hmotu', 0, function (v) {
-  var k = v / 10, sp = Math.round(90 * Math.sqrt(1 + k)), g = '<circle cx="160" cy="95" r="88" fill="#8C7CFF" opacity="' + (k / 22).toFixed(2) + '"/>';
-  for (var i = 0; i < 70; i++) { var a = i * .5, r = 6 + i * 1.05; g += '<circle cx="' + (160 + r * Math.cos(a) * 1.3).toFixed(1) + '" cy="' + (95 + r * Math.sin(a) * .62).toFixed(1) + '" r="' + (i < 12 ? 4 : 2.6) + '" fill="#fff"/>'; }
-  var ok = sp >= 205 && sp <= 235;
-  return { svg: g + txt(160, 182, 'namerané na okraji: 220 km/s', 12, '#B9B9C6'), big: [sp, 'km/s podľa<br>tvojej galaxie'], say: k < .3 ? 'Len z hviezd a plynu, ktoré vidno, by okraj galaxie letel pomaly. V skutočnosti letí oveľa rýchlejšie a galaxia sa pritom nerozletí.' : ok ? 'Sedí. Treba asi päťkrát viac hmoty, než vidíme. Nesvieti, nedá sa jej dotknúť a nikto nevie, z čoho je. Čísla sú ilustračné.' : sp < 205 ? 'Stále málo. Pridávaj.' : 'To je už priveľa, galaxia by letela rýchlejšie, než meriame.' };
-});
+// 29 váženie galaxie: hviezdy letia nameranou rýchlosťou; bez neviditeľnej hmoty odletia, pri ~5× drží, pri priveľa padajú dnu
+var GX = (function () { var L = [], r0, i; for (i = 0; i < 230; i++) { r0 = .07 + .83 * Math.sqrt((i + .5) / 230); L.push([r0, i * 2.39996 + (i % 2) * 3.1416 + Math.log(r0) * 2.2, (i * 37 % 10) / 10]); } return L; })();
+function gxM(r, N) { var a = .12, c = .12, gn = 1 - c * Math.atan(1 / c); return r * r * r / Math.pow(r * r + a * a, 1.5) + N * (r >= 1 ? 1 : (r - c * Math.atan(r / c)) / gn); }
+function gxN(s) { return Math.round((s.v === undefined ? 0 : s.v) / 10); }
+W.galaxy = { html: function (s) { return '<canvas id="cv" width="700" height="420" aria-label="Galaxia, ktorej hviezdy obiehajú okolo stredu"></canvas><label for="rg" class="sg" style="display:block;margin-top:8px;font-size:15px">Pridaj neviditeľnú hmotu</label><input id="rg" type="range" min="0" max="100" step="10" value="' + (s.v === undefined ? 0 : s.v) + '"><div id="wx"></div>'; },
+  run: function (s) { var cv = document.getElementById('cv'), rg = document.getElementById('rg'); if (!cv || !rg) return; var x = cv.getContext('2d'), N = gxN(s), P = [], T = 0, last = 0, age = 0, TI = .3, LOOP = 6;
+    function vo(r) { return Math.sqrt(gxM(r, 5) / r); }
+    function reset() { P = GX.map(function (g) { var r = g[0], th = g[1] + vo(r) / r * T, v = vo(r); return [r * Math.cos(th), r * Math.sin(th), -v * Math.sin(th), v * Math.cos(th), g[2]]; }); age = 0; }
+    function txt() { document.getElementById('wx').innerHTML = bigrow(N + '×', 'viac neviditeľnej hmoty<br>než viditeľnej') + say(N === 0 ? 'Takto by to dopadlo, keby v galaxii bolo len to, čo vidíme. Hviezdy na okraji letia prirýchlo a gravitácia ich neudrží. Pridávaj neviditeľnú hmotu, kým galaxia nedrží pokope.' : N < 4 ? 'Stále málo. Hviezdy z okraja ešte odlietajú.' : N <= 6 ? 'Drží. Treba asi päťkrát viac hmoty, než vidíme. Presne toľko jej vychádza astronómom v skutočných galaxiách. Nesvieti a nikto nevie, z čoho je.' : 'Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.'); }
+    rg.oninput = function () { s.v = +rg.value; var n = gxN(s); if (n !== N) { N = n; reset(); } txt(); };
+    function f(t) { var dt = last ? Math.min(.05, (t - last) / 1000) : 0; last = t; var h = dt * TI, k, m = Math.ceil(h / .004);
+      for (k = 0; k < m; k++) { var d = h / m; P.forEach(function (p) { var r = Math.hypot(p[0], p[1]); if (r > 3) return; var A = -gxM(r, N) / (r * r * r + 1e-6); p[2] += A * p[0] * d; p[3] += A * p[1] * d; p[0] += p[2] * d; p[1] += p[3] * d; }); }
+      T += h; age += dt; if (age > LOOP) reset();
+      var fade = Math.min(1, age / .5, Math.max(0, (LOOP - age) / .5)), cx = 350, cy = 210, S = 330, Y = .55;
+      x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.fillStyle = '#0A0A0F'; x.fillRect(0, 0, 700, 420);
+      if (N > 0) { x.setTransform(1, 0, 0, Y, 0, cy * (1 - Y)); var gr = x.createRadialGradient(cx, cy, 0, cx, cy, S * 1.15); gr.addColorStop(0, 'rgba(140,124,255,' + (.07 * N).toFixed(2) + ')'); gr.addColorStop(.6, 'rgba(140,124,255,' + (.045 * N).toFixed(2) + ')'); gr.addColorStop(1, 'rgba(140,124,255,0)'); x.fillStyle = gr; x.fillRect(0, -cy, 700, 420 / Y + cy); x.setTransform(1, 0, 0, 1, 0, 0); }
+      var cg = x.createRadialGradient(cx, cy, 0, cx, cy, 46); cg.addColorStop(0, 'rgba(255,240,200,.9)'); cg.addColorStop(1, 'rgba(255,240,200,0)'); x.fillStyle = cg; x.beginPath(); x.ellipse(cx, cy, 46, 46 * Y, 0, 0, 7); x.fill();
+      x.globalAlpha = fade; x.lineCap = 'round';
+      P.forEach(function (p) { var px = cx + p[0] * S, py = cy + p[1] * S * Y; if (px < -20 || px > 720 || py < -20 || py > 440) return; x.strokeStyle = p[4] > .75 ? '#FFE7A8' : p[4] > .5 ? '#CFE3FF' : '#fff'; x.lineWidth = p[4] > .85 ? 6 : 4; x.beginPath(); x.moveTo(px - p[2] * S * .012, py - p[3] * S * Y * .012); x.lineTo(px, py); x.stroke(); });
+      x.globalAlpha = 1; raf = requestAnimationFrame(f); }
+    reset(); txt(); stopAnim(); raf = requestAnimationFrame(f); } };
 // 30 spájanie síl
 var UN = [['Päť síl, ako ich poznali pred dvesto rokmi.', ''], ['Elektrina a magnetizmus sú jedna sila. Spojené v roku 1865, potvrdené.', '#C8FF3E'], ['Pribudla slabá sila. Navrhnuté v 60. rokoch, potvrdené v CERN-e v roku 1983.', '#C8FF3E'], ['So silnou silou to možno ide tiež. Je to hypotéza, dôkaz chýba.', '#FFD23E'], ['Gravitácia odoláva. Nikto zatiaľ nevie, ako ju s ostatnými spojiť.', '#FF5CA8']];
 W.unify = { html: function (s) { var i = s.i || 0, names = ['elektrina', 'magnetizmus', 'slabá sila', 'silná sila', 'gravitácia'], g = '';
