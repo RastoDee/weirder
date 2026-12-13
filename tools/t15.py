@@ -1941,4 +1941,12 @@ T15 = [
   "Do čiernej diery padali hviezdy aj planéty. Dá sa zo žiarenia, ktoré po nej ostane, zistiť, čo do nej spadlo? Spálený list neprečítaš, ale v dyme a popole je to, čo v ňom stálo, stále zapísané. Podľa kvantovej fyziky sa taký zápis nikdy nestratí. Podľa Hawkingovho výpočtu však žiarenie závisí len od hmotnosti čiernej diery, nie od toho, čo do nej spadlo. Fyzici sa o to sporia 50 rokov.",
   "Stars and planets have fallen into the black hole. Can the radiation left behind tell us what fell in? You cannot read a burnt letter, but what it said is still recorded in the smoke and ash. According to quantum physics such a record is never lost. Yet by Hawking's calculation the radiation depends only on the black hole's mass, not on what fell in. Physicists have argued about it for 50 years.",
   "In das Schwarze Loch fielen Sterne und Planeten. Verrät die Strahlung, die übrig bleibt, was hineinfiel? Einen verbrannten Brief kannst du nicht lesen, aber in Rauch und Asche steht noch, was darin stand. Laut Quantenphysik geht so eine Aufzeichnung nie verloren. Nach Hawkings Rechnung hängt die Strahlung aber nur von der Masse des Schwarzen Lochs ab, nicht davon, was hineinfiel. Darüber streiten Physiker seit 50 Jahren."),
+ ("Vo hviezde, ktorá dávno vybuchla",
+  "V dávnej hviezde",
+  "In a long-gone star",
+  "In einem uralten Stern"),
+ ("Vodík v tvojom tele pochádza prevažne",
+  "Vodík tvorí asi desatinu tvojej hmotnosti a pochádza z mladého vesmíru. Skoro všetko ostatné, hlavne kyslík a uhlík, vyrobili hviezdy, ktoré dávno zanikli. Si z hviezdneho prachu, a to nie je básnický obraz.",
+  "Hydrogen makes up about a tenth of your weight and comes from the young universe. Almost everything else, mainly oxygen and carbon, was made by stars that died long ago. You are made of stardust, and that is not a figure of speech.",
+  "Wasserstoff ist etwa ein Zehntel deines Gewichts und stammt aus dem jungen Universum. Fast alles andere, vor allem Sauerstoff und Kohlenstoff, erzeugten längst vergangene Sterne. Du bist aus Sternenstaub, ganz ohne Poesie."),
 ]
