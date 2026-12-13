@@ -1753,4 +1753,8 @@ T15 = [
   "Alica zmeria qubit spolu so svojou časticou z dvojice. Meranie sa pýta len to, či mieria rovnako, alebo opačne. Nastavenie qubitu tým u nej zanikne.",
   "Alice measures the qubit together with her particle of the pair. The measurement asks only whether they point the same way or opposite. The qubit's setting is thereby lost on her side.",
   "Alice misst das Qubit zusammen mit ihrem Teilchen des Paars. Die Messung fragt nur, ob sie gleich oder entgegengesetzt zeigen. Die Einstellung des Qubits geht dabei bei ihr verloren."),
+ ("Bližšie pri Zemi plynie čas o trošku pomalšie",
+  "Nižšie, bližšie k stredu Zeme, plynie čas o trošku pomalšie než vyššie. Tvoja hlava je vyššie než nohy, preto starne rýchlejšie: za celý život asi o pol milióntiny sekundy. V roku 1915 to predpovedal Albert Einstein. Najpresnejšie hodiny ten rozdiel v roku 2022 namerali už pri jednom milimetri výšky.",
+  "Lower down, closer to the centre of the Earth, time runs a little slower than higher up. Your head is higher than your feet, so it ages faster: over a lifetime by about half a millionth of a second. Albert Einstein predicted this in 1915. In 2022 the most precise clocks measured the difference across a single millimetre of height.",
+  "Weiter unten, näher am Mittelpunkt der Erde, vergeht die Zeit etwas langsamer als weiter oben. Dein Kopf ist höher als deine Füße und altert deshalb schneller: im ganzen Leben um etwa eine halbe millionstel Sekunde. Albert Einstein sagte das 1915 voraus. Die genauesten Uhren maßen den Unterschied 2022 schon bei einem Millimeter Höhe."),
 ]
