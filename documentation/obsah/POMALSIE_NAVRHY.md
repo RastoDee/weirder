@@ -14,3 +14,14 @@ Zoznam kariet: OPONENTURA.md, oddiel „Tlačidlo…“ (13 „určite“ má Y,
 Zo života: Vo vlaku si vyhodíš loptu nad seba a chytíš ju. Pre teba letela rovno hore a dole. Človek na nástupišti ju videl letieť dlhým oblúkom, lebo vlak sa medzitým pohol. Lopta pre neho preletela dlhšiu cestu za rovnaký čas, teda letela rýchlejšie. Svetlo rýchlejšie letieť nevie, a tak sa musí natiahnuť čas.
 
 Poznámka: Rasto sa pri karte pýtal „Prečo šikmo? Ako to myslíš?“ – krok 3 a lopta sú odpoveď, ktorá mu pomohla.
+
+## D25 K4 – Prečo ohnutý priestor vyzerá ako sila
+1. Dvaja ľudia stoja na rovníku, kilometer od seba. Obaja vykročia rovno na sever. Ani jeden nezatáča.
+2. Aj tak sa k sebe celý čas približujú. Na severnom póle do seba narazia.
+3. Keby nevedeli, že Zem je guľatá, povedali by: „Niečo nás k sebe ťahá.“
+4. Nič ich neťahá. Približujú sa len preto, že povrch, po ktorom idú, je ohnutý.
+5. Gravitácia je to isté. Mesiac nič neťahá. Letí rovno, lenže priestorom a časom, ktoré Zem ohla. Nám to vyzerá ako sila.
+
+Zo života: (doplniť, napr. dve lietadlá, ktoré letia z rovníka rovno na sever.)
+
+Poznámka: Rasto sa pri karte pýtal „No a čo z toho vyplýva?“ – pomohol krok 3 (ohnutie zvnútra vyzerá ako sila).

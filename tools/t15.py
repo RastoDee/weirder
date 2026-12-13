@@ -368,7 +368,7 @@ T15 = [
  ("Na 13. deň bola gravitácia sila, ktorá priťahuje.",
   "Na 13. deň bola gravitácia sila, ktorá priťahuje. Einstein ukázal, čo je za tým: hmota a energia ohýbajú priestor aj čas. Predstav si dvoch ľudí na rovníku, kilometer od seba. Obaja kráčajú rovno na sever a nikto nezatáča. Aj tak sa na póle stretnú, lebo Zem je guľatá, a nič ich k sebe neťahalo. Rovnako idú veci po najrovnejšej ceste v ohnutom priestore a čase. Nám to vyzerá ako priťahovanie.",
   "On day 13 gravity was a force that pulls. Einstein showed what lies behind it: matter and energy bend space and time. Picture two people on the equator, a kilometre apart. Both walk straight north and neither turns. Still they meet at the pole, because the Earth is round, and nothing pulled them together. In the same way, things travel along the straightest path in bent space and time. To us it looks like pulling.",
-  "Am 13. Tag war Gravitation eine Kraft, die anzieht. Einstein zeigte, was dahintersteckt: Masse und Energie krümmen Raum und Zeit. Zwei Menschen am Äquator, einen Kilometer auseinander, gehen geradeaus nach Norden, keiner biegt ab. Trotzdem treffen sie sich am Pol, weil die Erde rund ist. Nichts zog sie zueinander. Genauso folgen Dinge dem geradesten Weg durch gekrümmten Raum und Zeit. Für uns sieht das wie Anziehung aus."),
+  "Am 13. Tag war Gravitation eine Kraft, die anzieht. Einstein zeigte, was dahintersteckt: Materie krümmt Raum und Zeit. Zwei Menschen am Äquator, einen Kilometer auseinander, gehen gerade nach Norden. Trotzdem kommen sie sich näher und treffen sich am Pol. Sie würden sagen, eine Kraft ziehe sie zusammen. Da ist keine, nur der Boden ist gekrümmt. So auch der Mond: Nichts zieht ihn, er fliegt gerade, aber durch Raum und Zeit, die die Erde krümmt."),
  ("Ani čierna diera nie je navždy.",
   "Z jej vnútra neunikne nič, ani svetlo.",
   "Nothing escapes from inside it, not even light.",
@@ -1833,4 +1833,8 @@ T15 = [
   "Hodiny na družici GPS nameriajú za deň o 38 milióntin sekundy viac.",
   None,
   None),
+ ("Na 13. deň bola gravitácia sila, ktorá priťahuje.",
+  "Na 13. deň bola gravitácia sila, ktorá priťahuje. Einstein ukázal, čo je za tým: hmota ohýba priestor aj čas okolo seba. Predstav si dvoch ľudí na rovníku, kilometer od seba. Obaja kráčajú rovno na sever a nezatáčajú, a predsa sa približujú, až sa na póle stretnú. Povedali by, že ich k sebe ťahá nejaká sila. Žiadna tam nie je, len povrch Zeme je ohnutý. Tak je to aj s Mesiacom: nič ho neťahá, letí rovno, ale priestorom a časom, ktoré Zem ohla.",
+  "On day 13 gravity was a force that pulls. Einstein showed what lies behind it: matter bends space and time around it. Picture two people on the equator, a kilometre apart. Both walk straight north without turning, and yet they draw closer until they meet at the pole. They would say some force is pulling them together. There is none, only the Earth's surface is curved. The Moon is the same: nothing pulls it, it flies straight, but through space and time that the Earth has bent.",
+  "Am 13. Tag war Gravitation eine Kraft, die anzieht. Einstein zeigte, was dahintersteckt: Materie krümmt Raum und Zeit. Zwei Menschen am Äquator, einen Kilometer auseinander, gehen gerade nach Norden. Trotzdem kommen sie sich näher und treffen sich am Pol. Sie würden sagen, eine Kraft ziehe sie zusammen. Da ist keine, nur der Boden ist gekrümmt. So auch der Mond: Nichts zieht ihn, er fliegt gerade, aber durch Raum und Zeit, die die Erde krümmt."),
 ]
