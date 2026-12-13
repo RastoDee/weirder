@@ -15,7 +15,7 @@ Zo života: Vo vlaku si vyhodíš loptu nad seba a chytíš ju. Pre teba letela 
 
 Poznámka: Rasto sa pri karte pýtal „Prečo šikmo? Ako to myslíš?“ – krok 3 a lopta sú odpoveď, ktorá mu pomohla.
 
-## D25 K4 – Prečo ohnutý priestor vyzerá ako sila
+## D25 K4 – Prečo ohnutý priestor vyzerá ako sila (ODLOŽENÉ 13. 12.: opakovalo kartu; schválená verzia s kozmonautmi a voľným pádom je v src/pomalsie_texty.py)
 1. Dvaja ľudia stoja na rovníku, kilometer od seba. Obaja vykročia rovno na sever. Ani jeden nezatáča.
 2. Aj tak sa k sebe celý čas približujú. Na severnom póle do seba narazia.
 3. Keby nevedeli, že Zem je guľatá, povedali by: „Niečo nás k sebe ťahá.“
