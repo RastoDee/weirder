@@ -1809,4 +1809,8 @@ T15 = [
   "Bez tejto opravy by ťa navigácia zaviedla inam",
   "Without this fix GPS gets lost",
   "Ohne Korrektur irrt das Navi"),
+ ("Čiernu dieru najprv predpovedali rovnice",
+  "Čierne diery vyšli z Einsteinových rovníc už v roku 1916. Sám Einstein neveril, že naozaj existujú. O sto rokov neskôr sme jednu odfotili.",
+  "Black holes came out of Einstein's equations as early as 1916. Einstein himself did not believe they really exist. A hundred years later we photographed one.",
+  "Schwarze Löcher ergaben sich schon 1916 aus Einsteins Gleichungen. Einstein selbst glaubte nicht, dass es sie wirklich gibt. Hundert Jahre später haben wir eines fotografiert."),
 ]
