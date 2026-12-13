@@ -1665,4 +1665,8 @@ T15 = [
   "Neprenáša sa častica, ale jej nastavenie",
   "What travels is not the particle but its setting",
   "Nicht das Teilchen reist, sondern seine Einstellung"),
+ ("Hľadáš správny kľúč z ôsmich. Kľúče sú a",
+  "Hľadáš správny kľúč z ôsmich. Kľúče sú ako osem miest na stene z 3. dňa a stĺpik ukazuje, aká silná je tam vlna. Na začiatku je všade rovnaká (1). Zámok vyskúša všetky kľúče naraz a vlnu pri správnom obráti, stĺpik mieri dolu (2). Počítač potom zoslabí to, čo je rovnaké ako väčšina, a zosilní to, čo sa líši. Obrátená vlna narastie, ostatné sa zmenšia (3). Po dvoch kolách meranie ukáže správny kľúč takmer isto.",
+  None,
+  None),
 ]
