@@ -4,7 +4,7 @@ Rasto 13. 12. 2026: texty „Pomalšie“ sa píšu priebežne popri oponentúre
 
 Zoznam kariet: OPONENTURA.md, oddiel „Tlačidlo…“ (13 „určite“ má Y, 7 „možno“).
 
-## D24 K5 – Prečo pohyb spomaľuje čas
+## D24 K5 – Prečo pohyb spomaľuje čas (ODLOŽENÉ 13. 12.: opakovalo kartu; schválená verzia s vlakom ako hlavným príbehom je v src/pomalsie_texty.py)
 1. Predstav si hodiny zo svetla. Svetlo v nich skáče medzi dvoma zrkadlami hore a dole. Jeden skok je jedno tiknutie.
 2. Keď hodiny stoja pri tebe, svetlo letí rovno hore. To je najkratšia cesta.
 3. Keď hodiny letia popri tebe, horné zrkadlo sa medzitým posunie. Svetlo ho musí dohoniť, a tak ho vidíš letieť šikmo.
