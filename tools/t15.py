@@ -2253,4 +2253,12 @@ T15 = [
   "Struna gitary vie zahrať rôzne tóny podľa toho, ako kmitá. Podľa tejto teórie sú všetky struny rovnaké a líšia sa len tým, ako kmitajú. Struna, ktorá kmitá jedným spôsobom, je elektrón. Keď kmitá inak, je to kvark. Je to pekná myšlienka. Dôkaz pre ňu neexistuje.",
   "A guitar string can play different notes depending on how it vibrates. According to this theory all the strings are the same and differ only in how they vibrate. A string vibrating one way is an electron. Vibrating another way, it is a quark. It is a lovely idea. There is no proof of it.",
   "Eine Gitarrensaite spielt verschiedene Töne, je nachdem, wie sie schwingt. Nach dieser Theorie sind alle Saiten gleich und unterscheiden sich nur darin, wie sie schwingen. Schwingt eine so, ist sie ein Elektron. Schwingt sie anders, ein Quark. Eine schöne Idee. Einen Beweis gibt es nicht."),
+ ("Strunka nie je bod",
+  "Struna nie je bod",
+  "A string is not a point",
+  "Eine Saite ist kein Punkt"),
+ ("Keď fyzici počítajú gravitáciu medzi časticami",
+  "Včera vyšlo vo výpočte nekonečno. Vzniká takto: čím si bližšie pri hmote, tým silnejšia je jej gravitácia. Pri Zemi to má hranicu, bližšie než po povrch sa nedostaneš. Bodová častica však nemá povrch ani veľkosť. Výpočet musí rátať aj s nulovou vzdialenosťou a tam vyjde nekonečno. Struna nie je bod, má dĺžku. Nič sa pri nej nedeje v jedinom bode, a tak sa nekonečno vo výpočte neobjaví.",
+  "Yesterday the calculation gave infinity. Here is how it arises: the closer you are to matter, the stronger its gravity. With the Earth there is a limit, you cannot get closer than the surface. But a point particle has no surface and no size. The calculation must include zero distance too, and there it gives infinity. A string is not a point, it has length. Nothing about it happens at a single point, so no infinity shows up in the calculation.",
+  "Gestern ergab die Rechnung unendlich. So entsteht es: Je näher du an Materie bist, desto stärker ist ihre Gravitation. Bei der Erde hat das eine Grenze: die Oberfläche. Ein Punktteilchen hat aber weder Oberfläche noch Größe. Die Rechnung muss auch den Abstand null einbeziehen, und dort ergibt sie unendlich. Eine Saite ist kein Punkt, sie hat eine Länge. Nichts an ihr geschieht in einem einzigen Punkt, und so taucht kein Unendlich auf."),
 ]
