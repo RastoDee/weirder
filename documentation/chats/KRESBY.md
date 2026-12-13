@@ -42,6 +42,7 @@ in Obsah first.
 - "Bombastické obrázky" for days 12–33. (5 Dec)
 - Book (private, not in this repo), chapter 17 laser picture: redrawn to match the app's words (floors, electron lifted up, photon lures out its copy, "trochu priepustné zrkadlo"); approved. Source and PNG live in the private book folder `_work\kniha\kresby\`. (12 Dec)
 - Day 24 card 5 ("Aj pohyb čas spomaľuje"): the light clock replaces person + rocket (`d24b`). Left: clock standing, light straight up and down between two mirrors. Right: the same clock flying right (fainter earlier positions), light goes up and down at a slant, a longer path; white arrow = direction of flight. Same picture height, SK/EN/DE 844 px. His Y. (13 Dec)
+- Day 32 card 3 ("Možno sa stanú všetky výsledky"): the world branches into two, not three, to match the text. A closed box with "?" on the left; top branch dead cat + blue person, bottom branch living cat + green person (same order as the text, same figures and colours as card 5). Drawn in `src/days.js`. Same height, SK/EN/DE 844 px. His Y. (13 Dec)
 
 ## 5. How to test
 - `python3 tools/sheet.py sk 22 23` → `/tmp/sheet/d22_sk.png`: every card of the day on one sheet.

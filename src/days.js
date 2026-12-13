@@ -145,7 +145,7 @@ var SPEC = [
   { q: 'Existujú iné vesmíry?', star: 'Paralelné svety', links: [4, 22], tag: 'Výklad, zatiaľ sa nedá overiť',
     hook: ['Krabica je otvorená a mačka je živá', 'Čo sa stalo s tou druhou možnosťou? Podľa jedného výkladu nič. Stále tu je.'],
     wow: ['Možno sa stanú všetky výsledky', 'Podľa výkladu mnohých svetov sa pri každom meraní svet rozvetví. V každej vetve je jeden výsledok a jedna verzia teba. Rovnice to dovoľujú. Vetvy sa navzájom nevidia, takže sa to zatiaľ nedá overiť.'],
-    art: function () { return svg('<path d="M30 120h70q30 0 50-50t60-50h50M100 120q30 0 50 0t60 0h50M100 120q30 0 50 50t60 50h50" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="270" cy="20" r="9" fill="#C8FF3E"/><circle cx="270" cy="120" r="9" fill="#C8FF3E"/><circle cx="270" cy="220" r="9" fill="#C8FF3E"/>', 'Svet sa vetví'); },
+    art: function () { return svg(dk(6, 86, 68, 68, 12) + tx(40, 133, '?', 40, W3) + li('M74 120h30', W3, 7) + li('M104 120q26 0 42 -34t36 -32', W3, 7) + li('M104 120q26 0 42 34t36 32', W3, 7) + kt(208, 62, .72, L3, 1) + pn(268, 44, .8, B3) + kt(208, 186, .72, W3) + pn(268, 166, .8, G3), 'Svet sa vetví'); },
     toy: ['Otváraj krabice a počítaj svety', 'tree'], conn: 'Mačka zo 4. dňa naposledy. Tento výklad berie superpozíciu doslova a nikdy ju nenechá skončiť. Je to výklad, nie nameraný fakt.', tease: 'Posledná zastávka. Čo z toho všetkého je skutočné?' },
   { q: 'Čo je teda skutočné?', star: 'Otvorená otázka', links: [3, 4, 10], tag: 'Výklad a filozofia',
     hook: ['33 dní a jedna otázka ostala', 'Vieš, čo kvantovka predpovedá. Nevieš, čo hovorí o svete. Nevie to nikto.'],
