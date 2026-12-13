@@ -2025,4 +2025,12 @@ T15 = [
   "Galaxie sú obrovské ostrovy miliárd hviezd, v jednom z nich je aj Slnko. Takmer všetky vzdialené galaxie sa od nás vzďaľujú, a čím sú ďalej, tým rýchlejšie. V roku 1929 to zistil Edwin Hubble. Vidno to na ich svetle: čiarový kód z 5. dňa majú posunutý k červenej.",
   "Galaxies are huge islands of billions of stars, and the Sun is in one of them. Almost all distant galaxies are moving away from us, and the farther they are, the faster. Edwin Hubble discovered this in 1929. You can see it in their light: their barcode from day 5 is shifted towards red.",
   "Galaxien sind riesige Inseln aus Milliarden Sternen, in einer davon liegt auch die Sonne. Fast alle fernen Galaxien entfernen sich von uns, und je weiter weg, desto schneller. 1929 entdeckte das Edwin Hubble. Man sieht es an ihrem Licht: Ihr Strichcode vom 5. Tag ist zum Roten verschoben."),
+ ("Nebol to výbuch na jednom mieste",
+  "Galaxie neletia, rastie priestor",
+  "Galaxies do not fly, space grows",
+  "Der Raum wächst"),
+ ("Nakresli bodky na balón a nafúkni ho.",
+  "Nakresli bodky na balón a nafúkni ho. Každá bodka sa vzďaľuje od všetkých ostatných a žiadna nie je v strede. Čím sú dve bodky od seba ďalej, tým viac gumy medzi nimi rastie, a tým rýchlejšie sa vzďaľujú. Tak je to aj s galaxiami: samy nikam neletia, rastie priestor medzi nimi. Rastúci priestor cestou naťahuje aj vlny ich svetla. Svetlo s dlhšími vlnami je červenšie, preto je svetlo vzdialených galaxií posunuté k červenej.",
+  "Draw dots on a balloon and blow it up. Every dot moves away from all the others and none is at the centre. The farther apart two dots are, the more rubber grows between them, and the faster they separate. Galaxies are the same: they do not fly anywhere, the space between them grows. The growing space also stretches the waves of their light on the way. Light with longer waves is redder, so the light of distant galaxies is shifted towards red.",
+  "Male Punkte auf einen Ballon und blas ihn auf. Jeder Punkt entfernt sich von allen anderen, keiner ist die Mitte. Je weiter zwei Punkte auseinander sind, desto mehr Gummi wächst zwischen ihnen und desto schneller entfernen sie sich. So auch Galaxien: Sie fliegen nirgendwohin, der Raum zwischen ihnen wächst. Er dehnt unterwegs auch die Wellen ihres Lichts. Licht mit längeren Wellen ist röter, darum ist das Licht ferner Galaxien zum Roten verschoben."),
 ]
