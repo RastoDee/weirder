@@ -55,6 +55,15 @@ W.box = SL(''' + q(('Čo posielaš na štrbiny', 'What you send at the slits', '
   g += txt(160, 20, nm[st], 15) + txt(160, 182, V > .5 ? ''' + q(('pásiky: áno', 'stripes: yes', 'Streifen: ja')) + r''' : ''' + q(('pásiky: nie', 'stripes: no', 'Streifen: nein')) + r''', 13, V > .5 ? '#C8FF3E' : '#B9B9C6');
   return { svg: g, say: sy[st], label: ''' + q(('Stena, na ktorú dopadajú bodky', 'Wall the dots land on', 'Wand, auf der die Punkte landen')) + r''' };
 });
+// 22. deň: 20 meraní jedno po druhom; magnet pri každom na okamih skočí na 0 alebo 1 a bodka pribudne na kôpku
+W.qubit.act = (function (a0) { return function (a, v, s) { a0(a, v, s); var q = [], i; for (i = 0; i < s.c0; i++) q.push(0); for (i = 0; i < s.c1; i++) q.push(1); for (i = q.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = q[i]; q[i] = q[j]; q[j] = t; } s.seq = q; s.fresh = 1; }; })(W.qubit.act);
+W.qubit.run = (function (r0) { return function (s) { r0(s); if (!s.fresh || !s.seq) return; s.fresh = 0; var seq = s.seq, t0 = 0, qs = document.getElementById('qs'), NS = 'http://www.w3.org/2000/svg', sv = document.querySelector('#wp svg'); if (!sv) return; var mg = sv.querySelector('g[transform^="rotate"]'), base = mg ? mg.getAttribute('transform') : '', done = -1, n0 = 0, n1 = 0;
+  if (qs) qs.style.visibility = 'hidden';
+  function f(t) { if (!t0) t0 = t; var k = Math.floor((t - t0) / 150), ph = (t - t0) % 150;
+    if (k > done && k < seq.length) { done = k; var b = seq[k], c = document.createElementNS(NS, 'circle'), m = b ? n1++ : n0++; c.setAttribute('cx', 18 + m % 5 * 11); c.setAttribute('cy', (b ? 150 : 30) + Math.floor(m / 5) * 11 * (b ? 1 : 1)); c.setAttribute('r', 4.5); c.setAttribute('fill', b ? '#4DA3FF' : '#FF5A4D'); sv.appendChild(c); }
+    if (mg) mg.setAttribute('transform', k < seq.length && ph < 90 ? 'rotate(' + (seq[k] ? 180 : 0) + ' 160 95)' : base);
+    if (k < seq.length + 2) raf = requestAnimationFrame(f); else { if (mg) mg.setAttribute('transform', base); if (qs) qs.style.visibility = ''; } }
+  stopAnim(); raf = requestAnimationFrame(f); }; })(W.qubit.run);
 // 4. deň: bodky dopadajú jedna po druhej, pásiky (alebo dve kôpky) vznikajú pred očami
 W.box.run = (function (r0) { return function (s) { r0(s); var first = null, t0 = 0;
   function f(t) { var wp = document.getElementById('wp'); if (!wp) return; var C = wp.querySelectorAll('circle[fill="#FF5CA8"]'), i;

@@ -102,6 +102,10 @@ mechanics, Obsah writes the texts, Kresby draws.
   grows from its centre (`s.pv`); D16 the waves vibrate, each in its own rhythm; D20 at −181 °C the magnet rises smoothly
   (only at the change, `s.sc`), field lines after it; the ceramic still changes colour at once („príde naraz“).
 
+- Toys of days 22, 23, 26 set in motion (13 Dec, his Y, texts unchanged): D22 (`src/v8.py`, wrappers of act/run, `s.seq`,
+  `s.fresh`) 20 measurements one by one, the magnet snaps to 0 or 1, a dot joins the heap of 0s or 1s, the result sentence
+  after the last; D23 at step 4 the two bits fly from Alice to Bob; D26 the car-sized hole shrinks to a flash and repeats.
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
