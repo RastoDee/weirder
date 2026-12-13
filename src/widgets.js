@@ -123,10 +123,13 @@ var ZM = [['Ty', '1,7 metra', function () { return cat(me({ x: 72, y: 6, s: .8 }
   ['Atóm', 'desaťmilióntina milimetra', function () { return '<circle cx="160" cy="95" r="80" fill="#C8FF3E" opacity=".12"/><circle cx="160" cy="95" r="52" fill="#C8FF3E" opacity=".2"/><circle cx="160" cy="95" r="26" fill="#C8FF3E" opacity=".35"/><circle cx="160" cy="95" r="4" fill="#FF5CA8"/>'; }],
   ['Jadro', 'stotisíckrát menšie než atóm', function () { var g = ''; [[146, 82, 1], [172, 80, 0], [160, 104, 1], [136, 104, 0], [184, 104, 0], [158, 62, 0], [148, 124, 1], [176, 124, 1]].forEach(function (b) { g += '<circle cx="' + b[0] + '" cy="' + b[1] + '" r="15" fill="' + (b[2] ? '#FF5CA8' : '#fff') + '" stroke="#0A0A0F" stroke-width="3"/>'; }); return g + txt(60, 100, 'protóny', 12, '#FF8FC3') + txt(262, 100, 'neutróny', 12); }],
   ['Protón', 'tri kvarky', function () { return '<circle cx="160" cy="95" r="82" stroke="#FF5CA8" stroke-width="3" stroke-dasharray="3 9"/>' + wav(128, 70, 62, '#B9B9C6', 3) + '<path d="M124 76l30 54M196 76l-30 54" stroke="#B9B9C6" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/><circle cx="120" cy="66" r="22" fill="#C8FF3E"/><circle cx="200" cy="66" r="22" fill="#C8FF3E"/><circle cx="160" cy="138" r="22" fill="#fff"/>' + txt(120, 73, 'u', 22, '#0A0A0F') + txt(200, 73, 'u', 22, '#0A0A0F') + txt(160, 145, 'd', 22, '#0A0A0F'); }]];
-W.zoom = { html: function (s) { var i = s.i || 0, z = ZM[i];
-  return panel('<g class="pop" style="transform-origin:160px 95px">' + z[2]() + '</g>', z[0]) + bigrow('<span style="font-size:40px">' + z[0] + '</span>', z[1]) + tog('in', i < 5 ? 'Priblíž' : 'Od začiatku', null, 1) +
+W.zoom = { html: function (s) { var i = s.i || 0, z = ZM[i], pv = s.pv;
+  // plynulé priblíženie: predošlý obrázok sa zväčší a zmizne, nový vyrastie zo stredu
+  function zg(inner, f, t, b, op) { return '<g transform="translate(160 95)"' + (op ? ' opacity="0"' : '') + '><g><animateTransform attributeName="transform" type="scale" from="' + f + '" to="' + t + '" begin="' + b + 's" dur=".8s" calcMode="spline" keyTimes="0;1" keySplines=".5 0 .5 1" fill="freeze"/><g transform="translate(-160 -95)">' + inner + '</g></g>' + (op ? '<animate attributeName="opacity" from="0" to="1" begin="' + b + 's" dur=".3s" fill="freeze"/>' : '<animate attributeName="opacity" from="1" to="0" begin=".4s" dur=".4s" fill="freeze"/>') + '</g>'; }
+  var pic = pv !== undefined && pv === (i + 5) % 6 && i > 0 ? zg(ZM[pv][2](), 1, 9, 0, 0) + zg(z[2](), .04, 1, .45, 1) : '<g class="pop" style="transform-origin:160px 95px">' + z[2]() + '</g>';
+  return panel(pic, z[0]) + bigrow('<span style="font-size:40px">' + z[0] + '</span>', z[1]) + tog('in', i < 5 ? 'Priblíž' : 'Od začiatku', null, 1) +
     say(i < 5 ? 'Krok ' + (i + 1) + ' zo 6. Každé priblíženie je skok o niekoľko núl.' : 'Hlbšie sa zatiaľ nikto nedostal. Kvarky u a d a elektrón: z týchto troch je všetko, čoho sa kedy kto dotkol.'); },
-  act: function (a, v, s) { s.i = ((s.i || 0) + 1) % 6; } };
+  act: function (a, v, s) { s.pv = s.i || 0; s.i = ((s.i || 0) + 1) % 6; } };
 // 13 sily
 var FQ = [['Jablko padá zo stromu', 0, 'Gravitácia. Ťahá všetko so všetkým.'], ['Magnetka drží na chladničke', 1, 'Elektromagnetická sila. Malá magnetka ňou pretlačí celú Zem.'], ['Ruka ti neprejde cez stôl', 1, 'Elektromagnetická. Elektróny ruky a stola sa odpudzujú.'], ['Jadro atómu drží pokope', 2, 'Silná sila. Lepí protóny, ktoré by sa inak rozleteli.'], ['V Slnku sa protón mení na neutrón', 3, 'Slabá sila. Jediná, čo mení jeden druh častice na iný.']];
 var FN = ['gravitácia', 'elektromagnetická', 'silná', 'slabá'];
@@ -150,8 +153,9 @@ W.anni = { html: function (s) { var n = s.n || 0, go = s.go;
 // 16 prázdno medzi platňami
 W.plates = SL('Vzdialenosť platní', 100, function (v) {
   var d = 24 + v * 1.5, x1 = 160 - d / 2, x2 = 160 + d / 2, g = '', k = Math.max(0, Math.floor(d / 28)), F = Math.round(Math.pow(174 / d, 4));
-  for (var i = 0; i < 6; i++) { g += wav(8, 28 + i * 27, Math.max(14, x1 - 22), '#8C7CFF', 3) + wav(x2 + 12, 28 + i * 27, Math.max(14, 300 - x2), '#8C7CFF', 3); }
-  for (var j = 0; j < Math.min(k, 6); j++) g += wav(x1 + 8, 40 + j * 22, d - 18, '#C8FF3E', 3);
+  function vb(inner, y, k2) { var du = (.5 + (k2 * 37 % 10) / 20).toFixed(2); return '<g>' + inner + '<animateTransform attributeName="transform" type="matrix" values="1 0 0 1 0 0;1 0 0 -1 0 ' + (2 * y) + ';1 0 0 1 0 0" dur="' + du + 's" repeatCount="indefinite"/></g>'; }
+  for (var i = 0; i < 6; i++) { g += vb(wav(8, 28 + i * 27, Math.max(14, x1 - 22), '#8C7CFF', 3), 28 + i * 27, i) + vb(wav(x2 + 12, 28 + i * 27, Math.max(14, 300 - x2), '#8C7CFF', 3), 28 + i * 27, i + 3); }
+  for (var j = 0; j < Math.min(k, 6); j++) g += vb(wav(x1 + 8, 40 + j * 22, d - 18, '#C8FF3E', 3), 40 + j * 22, j + 7);
   g += '<rect x="' + (x1 - 5) + '" y="10" width="8" height="170" rx="3" fill="#fff"/><rect x="' + (x2 - 3) + '" y="10" width="8" height="170" rx="3" fill="#fff"/>';
   return { svg: g, big: ['×' + F, 'sila, ktorá ich<br>tlačí k sebe'], say: v > 70 ? 'Aj úplné prázdno je plné chvenia polí. Medzi platne sa zmestia skoro všetky vlny, zvonku aj zvnútra je to vyrovnané.' : v > 25 ? 'Medzi platne sa už dlhé vlny nezmestia. Zvonku ich je viac než zvnútra a platne to tlačí k sebe.' : 'Zvnútra skoro nič, zvonku všetko. Prázdno tlačí platne k sebe. V laboratóriu to naozaj zmerali.' };
 });
@@ -213,10 +217,10 @@ W.mri = { html: function (s) { var st = s.st || 0;
     stopAnim(); raf = requestAnimationFrame(f); },
   act: function (a, v, s) { s.st = ((s.st || 0) + 1) % 3; } };
 // 20 supravodič
-W.cold = SL('Teplota', 0, function (v) {
-  var T = Math.round(20 - v * 2.16), sc = T <= -181;
-  var g = '<rect x="70" y="128" width="180" height="26" rx="6" fill="' + (sc ? '#8CD3FF' : '#77778C') + '"/><g' + (sc ? ' class="flo"' : '') + '><rect x="120" y="' + (sc ? 70 : 102) + '" width="80" height="26" rx="6" fill="#FF5CA8"/>' + txt(160, sc ? 88 : 120, 'magnet', 12, '#0A0A0F') + '</g>' + txt(160, 146, 'keramika', 12, '#0A0A0F');
-  if (sc) g += '<path d="M110 120q50-30 100 0M96 124q64-48 128 0" stroke="#C8FF3E" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"/>';
+W.cold = SL('Teplota', 0, function (v, s) {
+  var T = Math.round(20 - v * 2.16), sc = T <= -181, up = sc && !s.sc; s.sc = sc;
+  var g = '<rect x="70" y="128" width="180" height="26" rx="6" fill="' + (sc ? '#8CD3FF' : '#77778C') + '"/><g' + (sc ? ' class="flo"' : '') + '><g><rect x="120" y="' + (sc ? 70 : 102) + '" width="80" height="26" rx="6" fill="#FF5CA8"/>' + txt(160, sc ? 88 : 120, 'magnet', 12, '#0A0A0F') + (up ? '<animateTransform attributeName="transform" type="translate" from="0 32" to="0 0" dur="1.2s" calcMode="spline" keyTimes="0;1" keySplines=".3 0 .2 1" fill="freeze"/>' : '') + '</g></g>' + txt(160, 146, 'keramika', 12, '#0A0A0F');
+  if (sc) g += '<path d="M110 120q50-30 100 0M96 124q64-48 128 0" stroke="#C8FF3E" stroke-width="3" stroke-dasharray="3 8" stroke-linecap="round"' + (up ? ' opacity="0"><animate attributeName="opacity" from="0" to="1" begin=".6s" dur=".6s" fill="freeze"/></path>' : '/>');
   return { svg: g, big: [T + ' °C', sc ? 'odpor: nula' : 'odpor: bežný'], say: sc ? 'Pod −181 °C sa elektróny spoja do dvojíc a tečú bez odporu. Pole magnetu do keramiky nevnikne a magnet sa vznáša. Žiadny trik.' : T > -100 ? 'Keramika zatiaľ vedie prúd zle a magnet na nej leží. Chlaď ďalej.' : 'Stále nič. Zmena nepríde postupne, príde naraz.' };
 });
 // 21 podpis molekuly

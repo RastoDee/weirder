@@ -98,6 +98,10 @@ mechanics, Obsah writes the texts, Kresby draws.
   ~2 s, the newest ringed (`s.sh` = how many are already shown); D10 (`src/v8.py`) both magnets spin and stop together,
   the labels appear after the stop.
 
+- Toys of days 12, 16, 20 set in motion (13 Dec, his Y, texts unchanged): D12 the previous picture grows and fades, the next
+  grows from its centre (`s.pv`); D16 the waves vibrate, each in its own rhythm; D20 at −181 °C the magnet rises smoothly
+  (only at the change, `s.sc`), field lines after it; the ceramic still changes colour at once („príde naraz“).
+
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
 the tools is `src/weirder.html` (the web build). Say plainly what headless Chrome cannot show (vibration, notifications, safe
