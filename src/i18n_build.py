@@ -48,6 +48,9 @@ for _f in ('tr/ihrisko.json', 'tr/v8.json', 'tr/pomalsie.json'):
         for lang in ('en', 'de'): OV[lang].update(IP[lang])
 for lang in OV:
     for k, t in OV[lang].items(): TR[lang][k] = t
+# SEL first: the fix files read /tmp/sel.json through fix/_k.py (a fresh machine has none yet)
+lits, units = U.collect(js); SEL = set(units)
+json.dump(sorted(SEL), open('/tmp/sel.json', 'w'), ensure_ascii=False, indent=0)
 FIXK = []
 import glob, importlib.util
 for fp in sorted(glob.glob('fix/fx*.py')):
@@ -76,8 +79,6 @@ def apply(s, lang, miss):
             out.append(U.ATTR.sub(f, t))
     return ''.join(out)
 
-lits, units = U.collect(js); SEL = set(units)
-json.dump(sorted(SEL), open('/tmp/sel.json', 'w'), ensure_ascii=False, indent=0)
 for k in FIXK:
     if k not in SEL: print('  FIX-NOT-FOUND', repr(k[:90]))
 spans = {(a, b) for a, b, s in lits}
