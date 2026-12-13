@@ -332,3 +332,11 @@ Zoznam nálezov: `_work/kontrola_dni_1-14_2026-12-12.md` (PC). Ide sa nález po 
 - **21. deň, prísny prechod (Y 12. 12. 2026).** K4 nadpis: „Atómy v molekule kmitajú ako závažia na pružinách“ (nie „chveje“: chvenie patrí poľu zo 16. dňa, text a hračka hovoria „kmitajú“). Ostatné bez nálezu. Prísny prechod dní 1–21 hotový.
 - **22. deň, prísny prechod (Y 13. 12. 2026).** K5: „Počítač potom zoslabí to, čo je rovnaké ako väčšina, a zosilní to, čo sa líši.“ Len SK. Ostatné bez nálezu.
 - **23. deň, prísny prechod (Y 13. 12. 2026).** K4: „koľkokrát vyšlo hore“ (nie „nula“; karta sa pýta „hore, alebo dole?“). K5: „Qubit svoje nastavenie stratil.“ a hračka krok 3: „Nastavenie qubitu tým u nej zanikne.“ (to isté slovo ako K3, nie „smer“). DE K5 uhladené („Wenn entgegen, zeigen … beide anders als Alices“). SK/EN/DE, všetky sa zmestia.
+
+## Tlačidlo „Ešte raz, pomalšie“ (návrh 13. 12., Rasto súhlasí so zámerom)
+
+Rasto 13. 12.: ku kartám pridať tlačidlo, ktoré tému prerozpráva ľudskou rečou. Dohodnuté: nie ku každej karte, len k ťažkým; okno s 3–5 očíslovanými krokmi a jedným príkladom zo života; hlavný text karty ostáva úplný. Tlačidlo a okno robí vlákno Appka, texty a zoznam kariet oponentúra (každý text na Rastovo Y, SK/EN/DE).
+
+Kandidáti po prechode kariet „Prečo je to tak“ dní 1–33 (NÁVRH, čaká na Rastovo Y):
+- Určite (13): D3 K5, D4 K5, D8 K5, D11 K5, D16 K5, D19 K5, D20 K5, D21 K5, D22 K5, D23 K5, D24 K5, D25 K4, D26 K4.
+- Možno (7): D7 K5, D9 K4, D12 K5, D17 K5, D20 K4, D28 K4, D31 K4.
