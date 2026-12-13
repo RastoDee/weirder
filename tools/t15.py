@@ -1769,4 +1769,8 @@ T15 = [
   "Aj pohyb čas spomaľuje",
   "Motion slows time too",
   "Auch Bewegung bremst die Zeit"),
+ ("V roku 1971 dvaja vedci naložili",
+  "V roku 1971 Joseph Hafele a Richard Keating naložili štyri atómové hodiny do lietadiel a obleteli Zem, raz na východ a raz na západ. V lietadle pôsobí oboje naraz: výška čas zrýchľuje, pohyb ho spomaľuje. Po lete na východ hodiny meškali za hodinami na zemi o 59 miliardtín sekundy, po lete na západ ich predbehli o 273. Na východ sa totiž letí v smere otáčania Zeme, teda rýchlejšie. Obe čísla sedeli s Einsteinovou predpoveďou.",
+  "In 1971 Joseph Hafele and Richard Keating took four atomic clocks on planes around the Earth, once east and once west. On a plane both effects act at once: height speeds time up, motion slows it down. After the flight east the clocks were 59 billionths of a second behind the clocks on the ground, after the flight west 273 ahead. Flying east goes with the Earth's rotation, so it is faster. Both numbers matched Einstein's prediction.",
+  "1971 flogen Joseph Hafele und Richard Keating mit vier Atomuhren um die Erde, einmal ostwärts und einmal westwärts. Im Flugzeug wirkt beides zugleich: Die Höhe beschleunigt die Zeit, die Bewegung bremst sie. Nach dem Flug nach Osten gingen die Uhren 59 Milliardstelsekunden nach, nach dem Flug nach Westen 273 vor. Nach Osten fliegt man nämlich mit der Erddrehung, also schneller. Beide Zahlen passten zu Einsteins Vorhersage."),
 ]
