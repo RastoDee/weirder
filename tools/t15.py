@@ -2469,4 +2469,12 @@ T15 = [
   "Častica mala polohu celý čas a unášala ju vlna. Len sme tú polohu nepoznali.",
   "The particle had a position all along and a wave carried it along. We just did not know the position.",
   "Das Teilchen hatte die ganze Zeit einen Ort, und eine Welle trug es mit. Wir kannten den Ort nur nicht."),
+ ("Aj svetlo sú vlnky poľa",
+  "Pole, ktoré dáva hmotnosť",
+  "The field that gives mass",
+  "Das Feld, das Masse gibt"),
+ ("Aj svetlo má svoje pole, iné než elektróny",
+  "Aj svetlo má svoje pole a fotón z 1. dňa je jeho vlnka. Ďalšie pole dáva elektrónom a kvarkom hmotnosť. Bez neho by elektrón nič nevážil a neudržal by sa v atóme. V roku 1964 to pole predpovedal fyzik Peter Higgs. Jeho vlnku, Higgsov bozón, našli až v roku 2012 v tuneli, ktorý už poznáš. Väčšinu tvojej váhy však nedáva toto pole, ale energia zavretá v protónoch a neutrónoch, ako vieš z 12. dňa.",
+  "Light has its own field too, and the photon from day 1 is one ripple of it. Another field gives electrons and quarks their mass. Without it an electron would weigh nothing and could not stay in an atom. Peter Higgs predicted this field in 1964. Its ripple, the Higgs boson, was found only in 2012, in the tunnel you already know. Yet most of your weight comes not from this field but from the energy locked in protons and neutrons, as on day 12.",
+  "Auch Licht hat ein Feld, das Photon vom 1. Tag ist eine Welle davon. Ein weiteres Feld gibt Elektronen und Quarks ihre Masse. Ohne es würde ein Elektron nichts wiegen und bliebe nicht im Atom. Peter Higgs sagte dieses Feld 1964 voraus. Seine Welle, das Higgs-Boson, fand man erst 2012 im Tunnel, den du kennst. Dein Gewicht kommt aber meist nicht von diesem Feld, sondern von der Energie in Protonen und Neutronen, wie am 12. Tag."),
 ]
