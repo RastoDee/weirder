@@ -1,6 +1,7 @@
 # weirder. – Android (Capacitor)
 #   • každý push do main: debug APK (dá sa nainštalovať ručne, bez tajných kľúčov) ako artefakt
 #   • commit označený [aab]: podpísaný balík pre Google Play (.aab) ako artefakt
+#   • commit označený [apk]: debug APK aj do vydania „android-test“ (stály odkaz na stiahnutie do telefónu)
 name: Android
 
 on:
@@ -11,6 +12,9 @@ on:
 concurrency:
   group: android-${{ github.ref }}
   cancel-in-progress: true
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -32,6 +36,19 @@ jobs:
           ls -la app/build/outputs/apk/debug
       - uses: actions/upload-artifact@v4
         with: { name: weirder-debug-apk, path: android/app/build/outputs/apk/debug/app-debug.apk }
+      - name: Test APK to the android-test release
+        if: ${{ contains(github.event.head_commit.message, '[apk]') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk weirder-test.apk
+          NOTE="weirder. – testovacia verzia pre Android (commit ${GITHUB_SHA::7}, $(date -u +%F)). Nie je to verzia z Google Play."
+          if gh release view android-test >/dev/null 2>&1; then
+            gh release edit android-test --notes "$NOTE" --prerelease
+          else
+            gh release create android-test --title "weirder. Android test" --notes "$NOTE" --prerelease --target "$GITHUB_SHA"
+          fi
+          gh release upload android-test weirder-test.apk --clobber
       - name: Release bundle for Google Play
         if: ${{ contains(github.event.head_commit.message, '[aab]') }}
         working-directory: android
