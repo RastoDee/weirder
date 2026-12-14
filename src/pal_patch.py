@@ -62,9 +62,9 @@ rep("""return '<div class="row" style="margin-top:0"><div><div class="logo sg">k
 i = s.index("""<svg width="58" height="58" viewBox="-14 -6 248 248\""""); j = s.index("</div></div><div class=\"pill sg\"", i)
 s = s[:j] + "</div></div></div><div class=\"pill sg\"" + s[j + len("</div></div><div class=\"pill sg\""):]
 # 14. 12. 2026 (Rasto): testerská verzia „weirder. beta“: 7 ťukov na postavičku na domovskej obrazovke otvorí všetkých 33 dní
-# a nič iné (S.beta). Rastov režim (7 ťukov na nápis weirder., S.all) ostáva, ako je. Pri zapnutí je za nápisom „beta“.
+# a nič iné (S.beta). cursor:pointer: na iPhone (WebKit) inak ťuk na nie-tlačidlo nemusí dôjsť do document. Rastov režim (7 ťukov na nápis weirder., S.all) ostáva, ako je. Pri zapnutí je za nápisom „beta“.
 rep("function unlocked(i) { if (location.hash === '#vsetko' || S.all) return true;", "function unlocked(i) { if (location.hash === '#vsetko' || S.all) return true; if (S.beta && i < 33) return true;")
-rep(".logo{font-size:22px;letter-spacing:-.02em}", ".logo{font-size:22px;letter-spacing:-.02em}body.beta .logo[data-a=\"tap7\"]::after{content:\" beta\";color:#FF5CA8;font-size:15px}")
+rep(".logo{font-size:22px;letter-spacing:-.02em}", ".logo{font-size:22px;letter-spacing:-.02em}.row > div > svg[aria-hidden],.logo[data-a=\"tap7\"]{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}body.beta .logo[data-a=\"tap7\"]::after{content:\" beta\";color:#FF5CA8;font-size:15px}")
 rep("function render() {", "function render() { document.body.classList.toggle('beta', !!S.beta);")
 rep("var el = ev.target.closest('[data-a]'); if (!el) return;", "var pm = ev.target.closest('.row > div > svg[aria-hidden]'); if (pm && !ev.target.closest('[data-a]')) { var bn = Date.now(); V.bp = (V.bp && bn - V.bl < 1500 ? V.bp : 0) + 1; V.bl = bn; if (V.bp < 7) return; V.bp = 0; S.beta = !S.beta; save(); render(); return; } var el = ev.target.closest('[data-a]'); if (!el) return;")
 open('index.html', 'w').write(s)
