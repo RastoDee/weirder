@@ -24,7 +24,7 @@ button{cursor:pointer;border:none;background:none;padding:0}
 #app{max-width:430px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;transition:background .25s}
 main{flex:1;display:flex;flex-direction:column;padding:calc(18px + env(safe-area-inset-top)) calc(20px + env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left))}
 html,body{overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}input{-webkit-user-select:text;user-select:text}
-.logo{font-size:22px;letter-spacing:-.02em}.logo i{color:#C8FF3E;font-style:normal}
+.logo{font-size:22px;letter-spacing:-.02em}body.beta .logo[data-a="tap7"]::after{content:" beta";color:#FF5CA8;font-size:15px}.logo i{color:#C8FF3E;font-style:normal}
 .pill{display:inline-block;border-radius:999px;padding:7px 15px;font-size:15px}
 h1{margin:14px 0 0;font-size:clamp(34px,10.5vw,44px);line-height:.98;letter-spacing:-.03em}
 h1.big{font-size:clamp(40px,12.5vw,54px);line-height:.95;letter-spacing:-.04em}
@@ -160,7 +160,7 @@ function dnum(d) { return Math.floor((new Date(d.getFullYear(), d.getMonth(), d.
 var S = load() || { name: '', bow: BOWS[0], started: false, day0: null, done: [] };
 var V = { view: 'home', day: 0, card: 0, w: {} };
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-function unlocked(i) { if (location.hash === '#vsetko' || S.all) return true; if (i === 0) return true; if (i === 33) return S.done.filter(function (d) { return d < 33; }).length >= 33; if (S.done.indexOf(i - 1) < 0) return false; return S.day0 !== null && dnum(new Date()) - S.day0 >= i; }
+function unlocked(i) { if (location.hash === '#vsetko' || S.all) return true; if (S.beta && i < 33) return true; if (i === 0) return true; if (i === 33) return S.done.filter(function (d) { return d < 33; }).length >= 33; if (S.done.indexOf(i - 1) < 0) return false; return S.day0 !== null && dnum(new Date()) - S.day0 >= i; }
 // ---------- mapa ----------
 function starPos(i) { var a = i * 2.39996, r = 20 + 132 * Math.sqrt((i + .5) / 34); return [175 + r * Math.cos(a) * 1.12, 160 + r * Math.sin(a)]; }
 function map(lit, fresh) {
@@ -1919,7 +1919,7 @@ function slowSheet(v) { var x = SLOW[V.day + ':' + V.card]; if (v !== 'story' ||
     '<h2 class="sg">' + x.h + '</h2><ol>' + x.s.map(function (t, i) { return '<li><b class="sg">' + (i + 1) + '</b><div>' + t + '</div></li>'; }).join('') + '</ol>' +
     '<div class="life"><span class="sg">' + _(1933) + '</span>' + x.z + '</div><div style="height:14px"></div>' +
     '<button class="cta sg" data-a="slowx" style="background:#0A0A0F;color:#C8FF3E">' + _(1934) + '</button></div>'; }
-function render() {
+function render() { document.body.classList.toggle('beta', !!S.beta);
   stopAnim();
   var app = document.getElementById('app'), v; if (V.intro === undefined) { try { V.intro = +sessionStorage.getItem('wd-i') || 0; sessionStorage.removeItem('wd-i'); } catch (e) { V.intro = 0; } } v = !S.started ? (V.intro === 2 ? 'start' : V.intro === 1 ? 'hook' : 'splash') : V.view;
   if (v === 'splash' && !V.spl) { V.spl = 1; setTimeout(function () { if (!S.started && !V.intro) { V.intro = 1; V.enter = true; render(); } }, 3600); }
@@ -1933,7 +1933,7 @@ function render() {
   
 }
 document.addEventListener('click', function (ev) {
-  var el = ev.target.closest('[data-a]'); if (!el) return; var a = el.dataset.a, v = el.dataset.v;
+  var pm = ev.target.closest('.row > div > svg[aria-hidden]'); if (pm && !ev.target.closest('[data-a]')) { var bn = Date.now(); V.bp = (V.bp && bn - V.bl < 1500 ? V.bp : 0) + 1; V.bl = bn; if (V.bp < 7) return; V.bp = 0; S.beta = !S.beta; save(); render(); return; } var el = ev.target.closest('[data-a]'); if (!el) return; var a = el.dataset.a, v = el.dataset.v;
   var nm = document.getElementById('nm'); if (nm) S.name = nm.value.trim();
   if (a === 'slow' || a === 'slowx') { V.slow = a === 'slow'; V.enter = false; var sy = window.scrollY; render(); window.scrollTo(0, sy); return; }
   V.slow = false;

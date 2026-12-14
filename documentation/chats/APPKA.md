@@ -27,6 +27,7 @@ mechanics, Obsah writes the texts, Kresby draws.
   are in it (e.g. day 22 "Natoč qubit presne na 1 a over to 20 meraniami").
 - **Task generator:** `src/gen.js` → `src/gen.build.js` (built in) — `genBoard` makes the daily board from banks of tasks of the
   days already seen (`seen(day)`), seeded so a day's board is stable.
+- **Tester mode „weirder. beta“:** 7 taps on the mascot on the home screen → `S.beta`, days 1–33 open, nothing else.
 - **Test mode:** a hidden switch "Všetky dni sú otvorené · zamknúť späť" (`S.all`); in the web preview also `#vsetko`.
 - **„Ešte raz, pomalšie“:** `src/pomalsie.py` (build step after v8) adds the button „Pomalšie“ in the top row of a card,
   beside the close cross (so the card's height does not change), and a sheet from the bottom with a title, 3–5 numbered
@@ -111,6 +112,13 @@ mechanics, Obsah writes the texts, Kresby draws.
   D30 the joining line draws itself, then the force lights up; D32 the new branches grow from the old ends, dots after.
   With this the toy review of 13 Dec is done: group A (live experiments) 4, 8, 9, 18, 19, 24, 25; group B (set in
   motion) 5, 6, 10, 12, 16, 20, 22, 23, 26, 27, 30, 32; left as they are 7, 11, 13, 14, 15, 17, 21, 28, 29, 33; 31 texts.
+
+- Tester version „weirder. beta“ (14 Dec, his words: „otvorenú verziu pre testerov … presne to isté, ako keby simulácia
+  toho, aby tester vedel prejsť tie všetky dni. Žiadne prídavky“; name „weirder. beta“, „S bodkou“): the same build as
+  TestFlight/the stores; 7 taps on the mascot beside the logo on the home screen open all 33 days (`S.beta`, in
+  `src/pal_patch.py`), and „ beta“ appears after the logo. Nothing else changes: no Reset, the Výzva dňa, the task
+  generator, the Ihrisko repetition and the secret stop behave as for a normal user. 7 more taps close it. His own mode
+  (7 taps on the logo, `S.all`) stays as it was. Kept in the same build, so nothing different can reach the stores by mistake.
 
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
