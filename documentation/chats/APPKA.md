@@ -118,7 +118,7 @@ mechanics, Obsah writes the texts, Kresby draws.
   TestFlight/the stores; 7 taps on the mascot beside the logo on the home screen open all 33 days (`S.beta`, in
   `src/pal_patch.py`), and „ beta“ appears after the logo. Nothing else changes: no Reset, the Výzva dňa, the task
   generator, the Ihrisko repetition and the secret stop behave as for a normal user. 7 more taps close it. His own mode
-  (7 taps on the logo, `S.all`) stays as it was. Kept in the same build, so nothing different can reach the stores by mistake.
+  (7 taps on the logo, `S.all`) stays as it was. Kept in the same build, so nothing different can reach the stores by mistake. In TestFlight from build 44; he confirmed it works on his iPhone („Funguje“, 14 Dec).
 
 ## 5. How to test
 `bash src/all.sh`, then t3w / t4w / t6 as above. For a look: `python3 tools/sheet.py sk <day>` or `tools/tele.py`. The page for
