@@ -18,8 +18,12 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
   (`c955ec8`).
   Not sent to App Store review. To verify at the start: the newest build number in TestFlight.
-- **Android:** a debug APK and, on demand, a signed bundle are built on GitHub. Whether a Google Play listing exists is
-  **not known** — ask him / check before planning a release.
+- **Android (checked 14 Dec 2026):** the Capacitor project `android/` is complete (id `app.weirder`, name "weirder.", icon and
+  launch screen). Every push to main builds a green debug APK (artifact `weirder-debug-apk`, e.g. run 49291050440 on `c4eab7c`
+  = build 44 content plus the iPhone tap fix of `ed90242`). No `[aab]` build has ever run, so no upload key exists in the
+  secrets yet. No Google Play account or listing is known. The sandbox cannot download GitHub artifacts (blob host blocked):
+  fetch them through his PC or a GitHub release.
+  Google Play for a new personal developer account: before production, a closed test with at least 12 testers for 14 days.
 
 ## 3. How it works
 - **TestFlight upload** (signed with Paintiano's App Store Connect keys, so he handles no keys):
@@ -49,6 +53,7 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - "rob test flight s tým, čo máš": a TestFlight build from main as it is, days 1–14 reviewed, later days half-way. (12 Dec)
 - No TestFlight with a half-reviewed day: "Testflight incl 20 den", then "Počkať na koniec 21. dňa" — the next build waits until day 21's review is finished; then "Treba ale počkať na ten prísny check ešte" — also its strict pass. (12 Dec)
 - Day 21 done, main already had day 22 cards 1–2: "Nahrať teraz" — build 40 went out with them. (12 Dec)
+- "Vytvor android app": start the Android version; first a test build with the same content as TestFlight build 44. (14 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
