@@ -9,6 +9,8 @@ rep("function me(extra) { return Object.assign({ fur: '#FFFFFF', bow: S.bow, acc
 var GAIN = { 0: ['rays', '{m} svieti.', 'Máte za sebou fotóny. Odteraz má lúče.'], 7: ['cloud', '{m} sa rozmazáva.', 'Po neurčitosti už nemá ostrý okraj. Miesto aj rýchlosť naraz presne nemá nič.'], 9: ['twin', '{m} má dvojča.', 'Máte za sebou previazanie. Odteraz sú dve a vždy sa tvária naopak.'], 14: ['ring', '{m} má antičasticu.', 'Po dni o antihmote okolo nej krúži ružová antičastica. Stretnúť sa nesmú.'], 21: ['arrow', '{m} má šípku.', 'Po qubite ukazuje smer. Šípka určuje šance, nie výsledok.'], 32: ['stars', '{m} má hviezdny prach.', 'Mapa je celá. Prešli ste ju spolu od displeja po okraj vesmíru.'] };
 function evo() { var e = ''; Object.keys(GAIN).forEach(function (k) { if (S.done && S.done.indexOf(+k) >= 0) e += GAIN[k][0] + ' '; }); return e; }
 function mood() { var L = S.log || {}, t = dnum(new Date()), last = -1; Object.keys(L).forEach(function (k) { if (L[k] > last) last = L[k]; }); return last === t ? 'j' : last >= 0 && t - last >= 2 ? 'z' : 'o'; }
+// vlna cez časticu z oboch strán, do strán slabne: častica je zároveň vlna (14. 12. 2026, namiesto chvostíka)
+var WAVE = (function () { var r = ''; [[48, -1], [172, 1]].forEach(function (q) { for (var k = 0; k <= 80; k++) { var t = k / 80, a = 20 * Math.exp(-Math.pow(1.3 * t, 2)); r += (k ? 'L' : 'M') + (q[0] + q[1] * t * 60).toFixed(1) + ' ' + (112 - a * Math.sin(2 * Math.PI * t * 2) * q[1]).toFixed(1); } }); return r; })();
 function pal(o) {
   o = Object.assign({ x: 0, y: 0, s: 1, eyes: 'o', op: 1, fur: '#FFFFFF', bow: null, acc: '', st: K, full: 0, ev: '' }, o);
   var inv = o.st !== K, col = inv ? K : (o.bow || '#C8FF3E'), hl = inv ? K : '#fff';
@@ -26,7 +28,7 @@ function pal(o) {
   if (ev.indexOf('twin') >= 0) y += '<path d="M160 160l22 22" stroke="#fff" stroke-width="4" stroke-dasharray="2 9"/><circle cx="194" cy="194" r="19" fill="#FF5CA8" stroke-width="5"/><circle cx="188" cy="191" r="3.5" fill="' + K + '" stroke="none"/><circle cx="200" cy="191" r="3.5" fill="' + K + '" stroke="none"/>';
   if (o.eyes === 'z') y += '<text x="168" y="56" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="26" fill="#fff" stroke="none">z</text><text x="188" y="38" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="18" fill="#fff" stroke="none">z</text>';
   return '<g transform="translate(' + o.x + ' ' + o.y + ') scale(' + o.s + ')" opacity="' + o.op + '" stroke="' + o.st + '" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">' + x +
-    '<path d="M62 152q-16 26-32 8t-24 4" fill="none" stroke-width="19"/><path d="M62 152q-16 26-32 8t-24 4" fill="none" stroke="' + col + '" stroke-width="8"/>' +
+    '<path d="' + WAVE + '" fill="none" stroke-width="14"/><path d="' + WAVE + '" fill="none" stroke="' + col + '" stroke-width="6"/>' +
     '<circle cx="110" cy="112" r="64" fill="' + col + '"/><path d="M70 84q10-24 34-28" fill="none" stroke="' + hl + '" stroke-width="7" opacity=".7"/>' +
     '<circle cx="68" cy="126" r="9" fill="#FF8FC3" stroke="none" opacity=".8"/><circle cx="152" cy="126" r="9" fill="#FF8FC3" stroke="none" opacity=".8"/>' + e + m + a + y + '</g>';
 }""")
