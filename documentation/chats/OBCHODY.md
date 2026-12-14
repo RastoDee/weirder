@@ -41,6 +41,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - **Only empty commits** go to `weirder-ci`; never weirder code, never another branch of the Paintiano repo (CLAUDE.md rule 9).
 - **This repo's workflows** (on every push to main): `ios.yml` builds for the simulator (checks that the project compiles,
   no keys); `android.yml` builds a debug APK as an artifact; a commit marked `[aab]` builds the signed `.aab` for Google Play.
+  A commit marked `[apk]` also puts the debug APK into the GitHub pre-release `android-test` (public, because the repo is):
+  his phone link is https://github.com/RastoDee/weirder/releases/download/android-test/weirder-test.apk (always the newest).
 - Native features: share sheet, haptics, local notifications (a reminder the day after at 18:00 and one after three quiet
   days, asked for by the app's own screen first), progress also in native Preferences.
 
@@ -54,6 +56,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - No TestFlight with a half-reviewed day: "Testflight incl 20 den", then "Počkať na koniec 21. dňa" — the next build waits until day 21's review is finished; then "Treba ale počkať na ten prísny check ešte" — also its strict pass. (12 Dec)
 - Day 21 done, main already had day 22 cards 1–2: "Nahrať teraz" — build 40 went out with them. (12 Dec)
 - "Vytvor android app": start the Android version; first a test build with the same content as TestFlight build 44. (14 Dec)
+- He tests on his own Android phone; delivery by a public download link ("A"). Package name `app.weirder` ("ok").
+  Google Play: he already has a developer account, Paintiano is on Android ("to vieš, veď Paintiano je aj na Androide"). (14 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
