@@ -9,7 +9,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 
 ## 2. State today
 - **iOS:** the app record "weirder." exists in App Store Connect (bundle id `app.weirder`, created by him on 1 Dec 2026).
-  TestFlight builds run on his iPhone. The newest upload: 14 Dec 2026, build 43, physics corrections of 17 cards and the D23 K5
+  TestFlight builds run on his iPhone. The newest upload: 14 Dec 2026, build 44, tester mode "weirder. beta" (7 taps on the mascot)
+  (weirder commit `80424dd`). Before it: build 43, physics corrections of 17 cards and the D23 K5
   window, the new companion particle with its wave, the D29 K6 picture (weirder commit `1495dd7`). Before it: build 42, days 1–33 after
   the strict pass, the 13 "Pomalšie" windows, moving toys (weirder commit `7246bbc`). Before it: build 41, days 1–29 after the strict
   pass, day 30 and day 31 cards 1–4 from review round 4, new toys of days 28 and 29 (weirder commit `eaa1e97`). Before it: build 40, days 1–21 after review and strict pass, day 22 cards 1–3 from review round 4
