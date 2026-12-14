@@ -2501,4 +2501,8 @@ T15 = [
   "Biele svetlo je zmiešané z farieb. Keď prejde skleneným hranolom, rozloží sa na dúhu. Svetlo neónovej trubice sa rozloží inak: len na tenké farebné čiary. Každá látka má vlastné čiary, ako čiarový kód na tovare.",
   "White light is a mix of colours. When it passes through a glass prism, it spreads out into a rainbow. The light of a neon tube spreads out differently: into just thin coloured lines. Every substance has its own lines, like the barcode on a product.",
   "Weißes Licht ist aus Farben gemischt. Geht es durch ein Glasprisma, fächert es sich zu einem Regenbogen auf. Das Licht einer Neonröhre fächert sich anders auf: nur in dünne Farblinien. Jeder Stoff hat eigene Linien, wie der Strichcode auf einer Ware."),
+ ("Fyzici svietili laserom na veľa atómov vodíka.",
+  "V roku 2013 fyzici svietili laserom na veľa atómov vodíka. Fotóny z nich vyrážali elektróny a tie dopadali na stenu ako bodky. Z tisícov bodiek sa poskladal obraz elektrónového oblaku. Vyšiel taký, aký predtým vypočítali.",
+  "In 2013 physicists shone a laser at many hydrogen atoms. The photons knocked electrons out of them, and these landed on a wall as dots. Thousands of dots added up to a picture of the electron cloud. It came out just as it had been calculated before.",
+  "2013 richteten Physiker einen Laser auf viele Wasserstoffatome. Die Photonen schlugen Elektronen heraus, die als Punkte auf einer Wand landeten. Aus Tausenden Punkten entstand ein Bild der Elektronenwolke. Es sah so aus, wie man es vorher berechnet hatte."),
 ]
