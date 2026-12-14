@@ -65,6 +65,7 @@ new picture: agree the text, then hand the picture to Kresby.
 - Forces and waves "sa zrušia" (cancel); never "vyrušia sa" (reads as "disturb"). (Y 12 Dec 2026)
 - Higgs (13 Dec 2026): the Higgs field and boson live on day 14, card 8 ("Pole, ktoré dáva hmotnosť"), as in the book's chapter 13; always with the sentence that most of your weight is not from this field but from the energy in protons and neutrons (day 12). No separate day for it.
 - The day 13 changes go to TestFlight together with the next reviewed days, not alone. (6 Dec: "pôjdu s ďalšími dňami")
+- Round 6, physics review (14 Dec): the Physics Professional thread proposes finished card wordings "in the app's style", only cards with a real problem, short (today / proposal / why); Rasto approves with Y, approval must be little work for him ("nechcem, aby z toho bola strašná robota"). Obsah writes them in SK/EN/DE and logs them in OPONENTURA.md, "Kolo 6".
 
 ## 5. How to test
 After `bash src/all.sh`: the fit check for every changed card in sk, en, de; then `python3 tools/t5.py sk en de` (all cards
