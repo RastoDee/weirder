@@ -1,0 +1,34 @@
+{
+ "copyright": "2026 Rastislav Durica",
+ "category": "EDUCATION",
+ "name": "weirder.",
+ "locales": {
+  "sk": {
+   "dir": "sk",
+   "subtitle": "Kvantová fyzika, 5 minút denne",
+   "description": "Vesmír je zvláštnejší, než si myslíš.\nTvoje telo je z hviezd. Keď sa niečoho dotkneš, cítiš odtláčanie elektrónov. Znie to ako vtip, ale je to fyzika a merania to potvrdzujú.\n\nweirder. ťa za 33 dní prevedie najzvláštnejšími objavmi fyziky. Stačí 5 minút denne.\n• Každý deň jedna otázka: Prečo sa neprepadneš cez stoličku? Plynie čas všade rovnako? Čo je čierna diera?\n• 11 kariet s obrázkami: čo je na tom zvláštne, prečo je to tak a ako to vieme\n• Hračka, na ktorej si to sám vyskúšaš, a krátke overenie\n• Po každom dni Ihrisko a denné úlohy, ktoré pokračujú aj po 33. dni\n• Pri ťažších kartách tlačidlo „Pomalšie“, ktoré to vysvetlí krok po kroku\n\nOd kvantovej superpozície a tunelovania cez lasery, čipy a qubity až po čierne diery, Veľký tresk a temnú hmotu. Bez vzorcov a bez reklám, v slovenčine, angličtine a nemčine.",
+   "keywords": "vesmír,čierna diera,atóm,elektrón,qubit,laser,hmota,veľký tresk,hviezdy,veda,kvantum,relativita",
+   "promotionalText": "Prečo sa neprepadneš cez stoličku? Plynie čas všade rovnako? 33 otázok, na ktoré má fyzika zvláštne odpovede.",
+   "privacyPolicyUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/privacy.md",
+   "supportUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/support.md"
+  },
+  "en-US": {
+   "dir": "en",
+   "subtitle": "Quantum physics, 5 min a day",
+   "description": "The universe is weirder than you think.\nYour body is made of stars. When you touch something, you feel electrons pushing back. It sounds like a joke, but it is physics, and measurements confirm it.\n\nweirder. takes you through the strangest discoveries of physics in 33 days. Just 5 minutes a day.\n• One question a day: Why don't you fall through your chair? Does time pass the same everywhere? What is a black hole?\n• 11 illustrated cards: what is strange about it, why it is so and how we know\n• A toy to try it yourself, and a short check\n• After each day a playground and daily tasks that go on after day 33\n• On harder cards a \"Slower\" button that explains it step by step\n\nFrom quantum superposition and tunnelling through lasers, chips and qubits to black holes, the Big Bang and dark matter. No formulas, no ads, in English, German and Slovak.",
+   "keywords": "universe,black hole,atom,electron,qubit,laser,science,big bang,dark matter,space,stars,relativity",
+   "promotionalText": "Why don't you fall through your chair? Does time pass the same everywhere? 33 questions physics answers in strange ways.",
+   "privacyPolicyUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/privacy.md",
+   "supportUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/support.md"
+  },
+  "de-DE": {
+   "dir": "de",
+   "subtitle": "Quantenphysik, 5 Min. täglich",
+   "description": "Das Universum ist seltsamer, als du denkst.\nDein Körper ist aus Sternen. Wenn du etwas berührst, spürst du, wie Elektronen sich abstoßen. Klingt wie ein Witz, ist aber Physik, und Messungen bestätigen es.\n\nweirder. führt dich in 33 Tagen durch die seltsamsten Entdeckungen der Physik. 5 Minuten am Tag reichen.\n• Jeden Tag eine Frage: Warum fällst du nicht durch den Stuhl? Vergeht die Zeit überall gleich? Was ist ein Schwarzes Loch?\n• 11 Karten mit Bildern: was daran seltsam ist, warum es so ist und woher wir es wissen\n• Ein Spielzeug zum Selbst-Ausprobieren und eine kurze Prüfung\n• Nach jedem Tag ein Spielplatz und tägliche Aufgaben, die auch nach Tag 33 weitergehen\n• Bei schwierigeren Karten die Taste „Langsamer“, die es Schritt für Schritt erklärt\n\nVon Quanten-Superposition und Tunneleffekt über Laser, Chips und Qubits bis zu Schwarzen Löchern, Urknall und dunkler Materie. Ohne Formeln, ohne Werbung, auf Deutsch, Englisch und Slowakisch.",
+   "keywords": "Universum,Schwarzes Loch,Atom,Elektron,Qubit,Laser,Wissenschaft,Urknall,Sterne,Weltall,Relativität",
+   "promotionalText": "Warum fällst du nicht durch den Stuhl? Vergeht die Zeit überall gleich? 33 Fragen mit seltsamen Antworten der Physik.",
+   "privacyPolicyUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/privacy.md",
+   "supportUrl": "https://github.com/RastoDee/weirder/blob/main/documentation/obchody/support.md"
+  }
+ }
+}
