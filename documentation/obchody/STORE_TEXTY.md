@@ -71,3 +71,8 @@ Von Quanten-Superposition und Tunneleffekt über Laser, Chips und Qubits bis zu 
 - Cena: zdarma, všetky krajiny
 - Autorské práva: 2026 Rastislav Durica
 - Podpora a zásady súkromia: verejné stránky v tomto repozitári (text na karte 5)
+
+## 5. Zásady súkromia a podpora – Y 18. 12. 2026 (kontakt hello@paintiano.app, jeho voľba)
+- Zásady súkromia: https://github.com/RastoDee/weirder/blob/main/documentation/obchody/privacy.md
+- Podpora: https://github.com/RastoDee/weirder/blob/main/documentation/obchody/support.md
+- Neskôr možno weirder@paintiano.app (založí on); stránky sa dajú meniť bez nového review.
