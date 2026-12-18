@@ -4,7 +4,7 @@ Prečítané: všetkých 33 dní (karty, tipy, overenia a ich odpovede, úvodné
 Podklady: poučenia z knihy (nevysvetlené slová, 2 jazykové recenzie, gramatická korektúra, fyzikálna oponentúra,
 kritické čítanie epilógu) a rešerš „Z čoho kniha vychádza“, zväzok I (filozofia) a II (fyzika).
 Celkový dojem: appka je fyzikálne a jazykovo v dobrom stave. Nálezy sú drobné, ale niektoré sú vecné chyby.
-Nič nie je zmenené: meniť až po Rastovom Y. → = návrh nového SK znenia.
+Stav: Rasto 18. 12. Y na všetko; zapísané (bod 10 bez zmeny), záznam OPONENTURA.md „Kolo 7“. → = nové SK znenie.
 
 ## A. Fyzika a fakty
 1. D27 K5: „Jadro železa drží pokope najpevnejšie zo všetkých“ → „Jadro železa patrí k najpevnejšie zviazaným“. (Najpevnejšie je nikel-62; kniha to už opravila.)
