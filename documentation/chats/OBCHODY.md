@@ -52,6 +52,13 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - Native features: share sheet, haptics, local notifications (a reminder the day after at 18:00 and one after three quiet
   days, asked for by the app's own screen first), progress also in native Preferences.
 
+- **Store page by script** (his choice 18 Dec 2026, "Skriptom cez weirder-ci": an exception to "only empty commits" on
+  `weirder-ci` for these scripts): an empty commit on `weirder-ci` marked `[store-upload]` runs `weirder/asc_store.py` +
+  `asc_age.py`: texts from `documentation/obchody/store.json` (SK, en-US, de-DE), screenshots from `assets/store/{iphone,ipad}/<lg>/`
+  (sets APP_IPHONE_67 and APP_IPAD_PRO_3GEN_129, old ones replaced), category, copyright, newest VALID build, age 4+, free,
+  all territories. `[store-probe]` only reads the state. Nothing is sent to review by these. Not possible by the API: App Privacy
+  and the App Review contact (he fills them in App Store Connect).
+
 ## 4. Decisions (his, newest last)
 - weirder. is iOS and Android only, free, SK/EN/DE; name "weirder.", id `app.weirder`. (30 Nov)
 - A separate `weirder-ci` branch in the Paintiano repo signs and uploads with Paintiano's keys. (1 Dec, "Y")
