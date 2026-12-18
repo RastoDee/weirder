@@ -67,6 +67,10 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - "Môžeme urobiť build … ale už pripraviť treba na review verziu 1.0." — "a samozrejme aj na Google Play.": version 1.0 is
   prepared for review in both stores; nothing is submitted without his explicit yes. (18 Dec)
 
+- 18 Dec 2026: version 1.0 goes to App Store review (texts in `documentation/obchody/STORE_TEXTY.md`, screenshots in
+  `assets/store/`). The hidden switches ("weirder. beta", his 7 taps on the logo) stay in 1.0 ("Nechať, ako sú"): one
+  build for TestFlight and the App Store. Support contact hello@paintiano.app.
+
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
 day in the app.
