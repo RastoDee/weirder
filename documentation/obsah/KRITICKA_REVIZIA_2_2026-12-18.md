@@ -3,7 +3,7 @@
 Rasto 18. 12.: „2. kolo“ = stavy hračiek, Ihrisko a úlohy (Výzva dňa, Pravda/mýtus, Čo je za tým, zoraďovanie), okná „Pomalšie“,
 úvod appky a samostatne EN a DE celej appky. Prečítaných všetkých 1 918 textov appky (SK, EN, DE).
 Celkový dojem: SK hračky a Ihrisko sú v poriadku, nálezy sú drobné. EN aj DE sú dobré a verné, chýba im hlavne jednotnosť slov.
-Nič nie je zmenené: meniť až po Y. → = návrh.
+Stav: Rasto 18. 12. „Y“ na všetko, zapísané (OPONENTURA.md „Kolo 8“). → = návrh.
 
 ## A. SK (hračky, Ihrisko, úlohy, okná, úvod)
 1. D4 hračka (mačka): „…preto sa obe možnosti pri nej nikdy neprejavia.“ → „…nikdy neprejavia naraz.“ (Teraz to znie, že sa neprejaví ani jedna.)

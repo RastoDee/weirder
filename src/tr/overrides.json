@@ -71,9 +71,9 @@
 "kvark": "quark",
 "fotón": "photon",
 "gravitón": "graviton",
-"Prvý fotón letí medzi zrkadlami. Keď preletí okolo nabitého atómu, vyláka z neho svoju kópiu.": "The first photon flies between the mirrors. When it passes a charged atom, it coaxes a copy of itself out of it.",
 "deň": "day",
-"rozdiel je zväčšený": "difference magnified"
+"rozdiel je zväčšený": "difference magnified",
+"Prvý fotón letí medzi zrkadlami. Keď preletí okolo atómu, ktorého elektrón je na vyššom poschodí, vyláka z neho svoju kópiu.": "The first photon flies between the mirrors. When it passes an atom whose electron is on a higher floor, it coaxes a copy of itself out of it."
 },
 "de": {
 "kvantová cesta": "weirder",
@@ -138,16 +138,16 @@
 "Stále málo. Hviezdy z okraja ešte odlietajú.": "Noch zu wenig. Sterne am Rand fliegen noch davon.",
 "Drží. Neviditeľnej hmoty treba asi päťkrát viac než viditeľnej. Toľko jej vychádza aj astronómom v skutočných galaxiách. Je to temná hmota: nesvieti a nikto nevie, z čoho je.": "Sie hält. Es braucht etwa fünfmal mehr unsichtbare Materie als sichtbare. So viel finden auch Astronomen in echten Galaxien. Das ist Dunkle Materie: Sie leuchtet nicht und niemand weiß, woraus sie besteht.",
 "Priveľa. Hviezdy by pri tejto rýchlosti padali dovnútra.": "Zu viel. Bei diesem Tempo würden die Sterne nach innen fallen.",
-"Struna kmitá najjednoduchším spôsobom. V teórii strún by každý tón bol iná častica: tento napríklad elektrón. Vyskúšaj ďalšie tóny.": "Die Saite schwingt auf die einfachste Art. In der Stringtheorie wäre jeder Ton ein anderes Teilchen: dieser zum Beispiel ein Elektron. Probier die anderen Töne.",
-"Tá istá struna, iný tón. Toto by bol napríklad kvark.": "Dieselbe Saite, ein anderer Ton. Das wäre zum Beispiel ein Quark.",
+"Struna kmitá najjednoduchším spôsobom. V teórii strún by každý tón bol iná častica: tento napríklad elektrón. Vyskúšaj ďalšie tóny.": "Der String schwingt auf die einfachste Art. In der Stringtheorie wäre jeder Ton ein anderes Teilchen: dieser zum Beispiel ein Elektron. Probier die anderen Töne.",
+"Tá istá struna, iný tón. Toto by bol napríklad kvark.": "Derselbe String, ein anderer Ton. Das wäre zum Beispiel ein Quark.",
 "Ďalší tón, ďalšia častica: napríklad fotón, kúsok svetla.": "Noch ein Ton, noch ein Teilchen: zum Beispiel ein Photon, ein Stück Licht.",
-"A jeden z tónov by bol gravitón, kúsok gravitačnej vlny. Ktorý tón patrí ktorej častici, je tu len na ukážku. Skutočné struny by boli také malé, že ich dnes nevieme overiť žiadnym pokusom.": "Und einer der Töne wäre ein Graviton, ein Stück Gravitationswelle. Welcher Ton zu welchem Teilchen gehört, ist hier nur zur Anschauung. Echte Saiten wären so klein, dass sie heute kein Versuch prüfen kann.",
+"A jeden z tónov by bol gravitón, kúsok gravitačnej vlny. Ktorý tón patrí ktorej častici, je tu len na ukážku. Skutočné struny by boli také malé, že ich dnes nevieme overiť žiadnym pokusom.": "Und einer der Töne wäre ein Graviton, ein Stück Gravitationswelle. Welcher Ton zu welchem Teilchen gehört, ist hier nur zur Anschauung. Echte Strings wären so klein, dass sie heute kein Versuch prüfen kann.",
 "elektrón": "Elektron",
 "kvark": "Quark",
 "fotón": "Photon",
 "gravitón": "Graviton",
-"Prvý fotón letí medzi zrkadlami. Keď preletí okolo nabitého atómu, vyláka z neho svoju kópiu.": "Das erste Photon fliegt zwischen den Spiegeln. Wenn es an einem geladenen Atom vorbeifliegt, lockt es eine Kopie von sich hervor.",
 "deň": "Tag",
-"rozdiel je zväčšený": "Unterschied vergrößert"
+"rozdiel je zväčšený": "Unterschied vergrößert",
+"Prvý fotón letí medzi zrkadlami. Keď preletí okolo atómu, ktorého elektrón je na vyššom poschodí, vyláka z neho svoju kópiu.": "Das erste Photon fliegt zwischen den Spiegeln. Wenn es an einem Atom vorbeifliegt, dessen Elektron im höheren Stockwerk ist, lockt es eine Kopie von sich hervor."
 }
 }

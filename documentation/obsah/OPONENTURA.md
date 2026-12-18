@@ -449,3 +449,18 @@ Nálezy a presné znenia: `KRITICKA_REVIZIA_2026-12-18.md`. Rasto 18. 12. 17:37:
 (t15.py), bod 10 (Casimir) bez zmeny podľa odporúčania. EN/DE skrátené, kde sa nezmestili: D29 K5 (EN, DE), D20 K4 (EN), D9 K3 (EN),
 tajná zastávka K2 (EN, DE: Schrödingerova veta zhustená). SK presne ako schválené. Kontroly: peek sk/en/de ≤ 846, t5 a t6 bez chýb.
 Ďalej: neprejdené zostávajú stavy hračiek, Ihrisko a úlohy a samostatná kontrola EN/DE.
+
+## Kolo 8: 2. kolo kritického prechodu (hračky, Ihrisko, úlohy, okná, EN, DE) (18. 12. 2026)
+Nálezy: `KRITICKA_REVIZIA_2_2026-12-18.md` a `KRITICKA_REVIZIA_2_EN_DE.md`. Rasto 18. 12. 18:11: „Y“ na všetko (SK aj EN/DE)
+a „Daj 5 minút“: domov „dnešná zastávka · 5 minút“ a úvod „Stačí 5 minút denne“ (SK/EN/DE).
+Zapísané SK body 1–12 v SK/EN/DE (t15.py KEY:, widgets.js + overrides.json, pomalsie_texty.py + tr/pomalsie.json) a zoznamy EN a DE.
+Navyše v DE: D15 K4 Antiwasserstoff ako v SK (už vyrobený), D18 K3 veta „Das erste Photon verliert dabei nichts“ ako v SK.
+Odchýlky kvôli miestu (len EN/DE, SK presne ako schválené):
+- EN D18 K3 „The first photon loses nothing; the electron gives the energy. One becomes two…“, EN D22 K8 bez „already“ v poslednej vete,
+  EN D14 K8, D15 K4, D16 K5, D18 K3 skrátené pri zachovaní zmyslu.
+- DE tajná zastávka K2 ostáva „glaubte das auch“ (dlhšia veta sa nezmestila); DE D25 K3 ostáva „wiegt 6,5 Milliarden Sonnen“;
+  DE D4 K5 koniec „Warum wir nur eines sehen, erklärt der 33. Tag.“; DE D9 K3 „verschmölzen zu wenige für ihr Licht“;
+  DE D16 K6 „Casimir berechnete das 1948, gemessen wurde es 1997.“; DE D15 K3/K4/K5, D14 K8, D6 K3, D31 K5 skrátené.
+- DE „Stufe“ ostáva len v okne Pomalšie o molekule (schod energie, nie poschodie atómu). EN „ %“ v dvoch textoch hračiek je v kóde (medzera pred číslom), nemenené.
+- DE „Das war an Tag “ + číslo (Ihrisko) ostáva, je skladané v kóde.
+Kontroly: t5 sk/en/de bez preplnenia, t6 sk/en/de bez chýb, t3w a t7 bez chýb.
