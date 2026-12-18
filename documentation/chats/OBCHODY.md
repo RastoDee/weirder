@@ -68,6 +68,9 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   prepared for review in both stores; nothing is submitted without his explicit yes. (18 Dec)
 - Google Play pictures in `assets/store/android/`: feature graphic 1024×500 SK/EN/DE (icon, the headline of screenshot 1 and
   the approved subtitle; "Y"), icon 512, phone screenshots = the approved iPhone ones widened to 2:1 with the dark background. (18 Dec)
+- 18 Dec: checked in Play Console (his signed-in browser): his only developer account "paintiano" was **closed by Google on
+  20 Mar 2024 for inactivity**. Google Play needs a new developer account (fee and identity check are his). He does not want
+  to do the GitHub/Play steps himself ("Nevieš to urobiť ty … mne sa to nechce robiť").
 
 - 18 Dec 2026: version 1.0 goes to App Store review (texts in `documentation/obchody/STORE_TEXTY.md`, screenshots in
   `assets/store/`). The hidden switches ("weirder. beta", his 7 taps on the logo) stay in 1.0 ("Nechať, ako sú"): one
