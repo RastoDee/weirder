@@ -53,3 +53,13 @@ weirder. führt dich in 33 Tagen durch die seltsamsten Entdeckungen der Physik. 
 • Bei schwierigeren Karten die Taste „Langsamer“, die es Schritt für Schritt erklärt
 
 Von Quanten-Superposition und Tunneleffekt über Laser, Chips und Qubits bis zu Schwarzen Löchern, Urknall und dunkler Materie. Ohne Formeln, ohne Werbung, auf Deutsch, Englisch und Slowakisch.
+
+## 3. Kľúčové slová (App Store, max 100 znakov) – Y 18. 12. 2026
+- SK: vesmír,čierna diera,atóm,elektrón,qubit,laser,hmota,veľký tresk,hviezdy,veda,kvantum,relativita
+- EN: universe,black hole,atom,electron,qubit,laser,science,big bang,dark matter,space,stars,relativity
+- DE: Universum,Schwarzes Loch,Atom,Elektron,Qubit,Laser,Wissenschaft,Urknall,Sterne,Weltall,Relativität
+
+## 3b. Propagačný text (App Store, max 170 znakov) – Y 18. 12. 2026
+- SK: Prečo sa neprepadneš cez stoličku? Plynie čas všade rovnako? 33 otázok, na ktoré má fyzika zvláštne odpovede.
+- EN: Why don't you fall through your chair? Does time pass the same everywhere? 33 questions physics answers in strange ways.
+- DE: Warum fällst du nicht durch den Stuhl? Vergeht die Zeit überall gleich? 33 Fragen mit seltsamen Antworten der Physik.
