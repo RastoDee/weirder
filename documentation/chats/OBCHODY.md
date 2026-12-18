@@ -78,6 +78,16 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - 18 Dec: checked in Play Console (his signed-in browser): his only developer account "paintiano" was **closed by Google on
   20 Mar 2024 for inactivity**. Google Play needs a new developer account (fee and identity check are his). He does not want
   to do the GitHub/Play steps himself ("Nevieš to urobiť ty … mne sa to nechce robiť").
+- 18 Dec: Paintiano is on Play under the **organization account "Paintiano"** (Google account rasto@paintiano.app, account id
+  7716717981146246094, no 12-tester rule). Claude created **weirder.** there (app.weirder, app id 4975552171699791248, default
+  language en-US, free) and filled all 11 App content declarations: privacy URL, no ads, no login, no ad ID, not government,
+  no financial/health features, trader status as the account, content rating (IARC: PEGI 3 / ESRB E / USK 0, educational),
+  target ages 9–12, 13–15, 16–17, 18+ (Families policy) and the **Teacher Approved** program, data safety "no data collected".
+  Default store listing en-US: texts from STORE_TEXTY.md, icon, feature graphic, 6 phone screenshots (draft). SK and DE
+  listings not added yet (the language menu offers only paid translation; to find).
+  Signing without GitHub secrets: the `[aab]` run builds an unsigned bundle into the release `android-play`; Claude signs it
+  with the upload key and puts it on main (`assets/store/android/play/`), from where the browser uploads it. First bundle
+  versionCode 323 uploaded to the internal testing track (draft, not published, no testers yet).
 
 - 18 Dec 2026: version 1.0 goes to App Store review (texts in `documentation/obchody/STORE_TEXTY.md`, screenshots in
   `assets/store/`). The hidden switches ("weirder. beta", his 7 taps on the logo) stay in 1.0 ("Nechať, ako sú"): one
