@@ -18,7 +18,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   (weirder commit `adbab2e`). Before it: build 39, days 1–14 after the strict second pass
   (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
   (`c955ec8`).
-  Not sent to App Store review. To verify at the start: the newest build number in TestFlight.
+  **Version 1.0 (build 45) sent to App Review on his "odošli" 18 Dec 2026 22:52 (Bratislava), auto-release after approval.**
+  Not in mainland China (his choice: security assessment and AIGC filing required there; `[store-nochina]`).
 - **Android (checked 14 Dec 2026):** the Capacitor project `android/` is complete (id `app.weirder`, name "weirder.", icon and
   launch screen). Every push to main builds a green debug APK (artifact `weirder-debug-apk`, e.g. run 49291050440 on `c4eab7c`
   = build 44 content plus the iPhone tap fix of `ed90242`). No `[aab]` build has ever run, so no upload key exists in the
