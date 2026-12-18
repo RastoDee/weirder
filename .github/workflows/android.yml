@@ -57,9 +57,13 @@ jobs:
           WD_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           WD_VERSION_CODE: ${{ github.run_number }}
         run: |
-          if [ -z "$KS_B64" ] || [ -z "$WD_KEYSTORE_PASSWORD" ]; then echo "chýba kľúč v secrets (ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD)"; exit 1; fi
-          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
-          export WD_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
+          if [ -n "$KS_B64" ] && [ -n "$WD_KEYSTORE_PASSWORD" ]; then
+            echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+            export WD_KEYSTORE_FILE="$RUNNER_TEMP/upload.jks"
+          else
+            unset WD_KEYSTORE_PASSWORD
+            echo "bez kľúča v secrets: nepodpísaný balík, podpíše sa mimo GitHubu (OBCHODY.md)"
+          fi
           ./gradlew --no-daemon bundleRelease
           ls -la app/build/outputs/bundle/release
           echo "versionCode $WD_VERSION_CODE"
@@ -67,3 +71,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: ${{ contains(github.event.head_commit.message, '[aab]') }}
         with: { name: weirder-release-aab, path: android/app/build/outputs/bundle/release/app-release.aab }
+      - name: Release bundle to the android-play release
+        if: ${{ contains(github.event.head_commit.message, '[aab]') }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/bundle/release/app-release.aab weirder-release.aab
+          NOTE="weirder. – balík pre Google Play (commit ${GITHUB_SHA::7}, versionCode ${{ github.run_number }})."
+          if gh release view android-play >/dev/null 2>&1; then gh release edit android-play --notes "$NOTE" --prerelease
+          else gh release create android-play --title "weirder. Google Play bundle" --notes "$NOTE" --prerelease --target "$GITHUB_SHA"; fi
+          gh release upload android-play weirder-release.aab --clobber
