@@ -63,3 +63,11 @@ Von Quanten-Superposition und Tunneleffekt über Laser, Chips und Qubits bis zu 
 - SK: Prečo sa neprepadneš cez stoličku? Plynie čas všade rovnako? 33 otázok, na ktoré má fyzika zvláštne odpovede.
 - EN: Why don't you fall through your chair? Does time pass the same everywhere? 33 questions physics answers in strange ways.
 - DE: Warum fällst du nicht durch den Stuhl? Vergeht die Zeit überall gleich? 33 Fragen mit seltsamen Antworten der Physik.
+
+## 4. Nastavenia App Store Connect – Y 18. 12. 2026
+- Kategória: Vzdelávanie (Education)
+- Vek: 4+ (bez násilia, reklám, nákupov a chatu)
+- Súkromie: „Údaje sa nezbierajú“ (Data Not Collected); postup ostáva len v telefóne
+- Cena: zdarma, všetky krajiny
+- Autorské práva: 2026 Rastislav Durica
+- Podpora a zásady súkromia: verejné stránky v tomto repozitári (text na karte 5)
