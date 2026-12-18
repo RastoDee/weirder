@@ -24,6 +24,11 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   secrets yet. No Google Play account or listing is known. The sandbox cannot download GitHub artifacts (blob host blocked):
   fetch them through his PC or a GitHub release.
   Google Play for a new personal developer account: before production, a closed test with at least 12 testers for 14 days.
+- **Android, 18 Dec 2026:** test APK from main `f2fe1ec` (rounds 7 and 8) in the `android-test` release (commit `434acc8`).
+  The Google Play upload key was made on 18 Dec (alias `upload`, PKCS12, SHA-256 E6:62:EE:C7:…:7F:50:06) and lies only on his PC in
+  `_work\android-kluc\` (with a README). It goes into this repo's Actions secrets `ANDROID_KEYSTORE_B64` and
+  `ANDROID_KEYSTORE_PASSWORD` — he pastes them himself (Claude may not write secrets). Then a commit marked `[aab]` builds the
+  signed bundle. Store texts: shared with the App Store (the TestFlight thread writes them, Google Play reuses them after his Y).
 
 ## 3. How it works
 - **TestFlight upload** (signed with Paintiano's App Store Connect keys, so he handles no keys):
@@ -58,6 +63,8 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - "Vytvor android app": start the Android version; first a test build with the same content as TestFlight build 44. (14 Dec)
 - He tests on his own Android phone; delivery by a public download link ("A"). Package name `app.weirder` ("ok").
   Google Play: he already has a developer account, Paintiano is on Android ("to vieš, veď Paintiano je aj na Androide"). (14 Dec)
+- "Môžeme urobiť build … ale už pripraviť treba na review verziu 1.0." — "a samozrejme aj na Google Play.": version 1.0 is
+  prepared for review in both stores; nothing is submitted without his explicit yes. (18 Dec)
 
 ## 5. How to test
 After an upload: the run is green, the build appears in TestFlight (he sees it on the iPhone). Ask him to check the changed
