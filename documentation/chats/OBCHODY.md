@@ -74,7 +74,7 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
 - "Môžeme urobiť build … ale už pripraviť treba na review verziu 1.0." — "a samozrejme aj na Google Play.": version 1.0 is
   prepared for review in both stores; nothing is submitted without his explicit yes. (18 Dec)
 - Google Play pictures in `assets/store/android/`: feature graphic 1024×500 SK/EN/DE (icon, the headline of screenshot 1 and
-  the approved subtitle; "Y"), icon 512, phone screenshots = the approved iPhone ones widened to 2:1 with the dark background. (18 Dec)
+  the approved subtitle; "Y"), icon 512, phone screenshots = the approved iPhone ones widened to 9:16 (1620×2880, Play needs 16:9 or 9:16) with the dark background. (18 Dec)
 - 18 Dec: checked in Play Console (his signed-in browser): his only developer account "paintiano" was **closed by Google on
   20 Mar 2024 for inactivity**. Google Play needs a new developer account (fee and identity check are his). He does not want
   to do the GitHub/Play steps himself ("Nevieš to urobiť ty … mne sa to nechce robiť").
