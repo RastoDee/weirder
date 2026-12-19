@@ -19,6 +19,9 @@ Not this chat's: the app's contents in `www/index.html` (built by `src/all.sh` f
   (SK/EN/DE) plus the day 15–20 changes of review round 4 so far (weirder commit `58b8a5a`). Before it: build 38, days 13–14
   (`c955ec8`).
   **Version 1.0 (build 45) sent to App Review on his "odošli" 18 Dec 2026 22:52 (Bratislava), auto-release after approval.**
+  19 Dec 2026: Apple asked for information (Guideline 2.1, new app): notes are in App Review Information
+  (`weirder/review_notes.txt` on `weirder-ci`), he replied with a screen-recording link, resubmitted by `[store-resubmit]`
+  (item marked resolved, then submitted): Waiting for Review.
   Not in mainland China (his choice: security assessment and AIGC filing required there; `[store-nochina]`).
 - **Android (checked 14 Dec 2026):** the Capacitor project `android/` is complete (id `app.weirder`, name "weirder.", icon and
   launch screen). Every push to main builds a green debug APK (artifact `weirder-debug-apk`, e.g. run 49291050440 on `c4eab7c`
